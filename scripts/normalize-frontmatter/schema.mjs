@@ -42,3 +42,44 @@ export const TRACEABILITY_FIELDS = Object.freeze([
 ]);
 
 export const CHANNELS = Object.freeze(['douyin', 'baidu', 'baijiahao', 'web']);
+export const CATEGORIES = Object.freeze(['guide', 'promotion', 'news', 'analysis', 'general']);
+export const STATUSES = Object.freeze(['reviewed', 'archived', 'draft']);
+export const RISK_LEVELS = Object.freeze(['high', 'medium', 'low']);
+
+export const DEFAULT_CHANNEL = 'web';
+export const DEFAULT_CATEGORY = 'general';
+export const DEFAULT_STATUS = 'reviewed';
+export const DEFAULT_RISK_LEVEL = 'high';
+
+/** Field order used when serializing frontmatter. */
+export const FIELD_ORDER = Object.freeze([
+  ...REQUIRED_FIELDS,
+  ...TRACEABILITY_FIELDS,
+]);
+
+export class FrontmatterError extends Error {
+  constructor(message, options = {}) {
+    super(message, options);
+    this.name = 'FrontmatterError';
+    if (options.cause !== undefined) this.cause = options.cause;
+  }
+}
+
+/**
+ * Escape a scalar value so it round-trips cleanly through the project's
+ * restricted YAML frontmatter parser.
+ * @param {string} value
+ * @returns {string}
+ */
+export function escapeScalar(value) {
+  if (typeof value !== 'string') {
+    throw new FrontmatterError(`Frontmatter scalar must be a string, got ${typeof value}`);
+  }
+  if (value === '') return '""';
+  // Quote whenever the value could be misparsed as YAML syntax.
+  if (/^[\s"'&*!|>%@`\[\]{}#,?:-]|[\s"'#:{}[\],&*!|>%@`]|(?:^|\s)--|\s$/.test(value)
+      || /^(?:true|false|null|~|\d+(?:\.\d+)?)$/i.test(value)) {
+    return `"${value.replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/\r/g, '\\r').replace(/\n/g, '\\n')}"`;
+  }
+  return value;
+}
