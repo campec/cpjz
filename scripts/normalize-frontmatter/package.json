@@ -1,0 +1,21 @@
+{
+  "name": "normalize-frontmatter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Frontmatter contract, filename parsing, and metadata normalization for the article corpus",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./schema": "./schema.mjs",
+    "./filename-parser": "./filename-parser.mjs",
+    "./metadata": "./metadata.mjs",
+    "./runner": "./normalize-frontmatter.mjs"
+  },
+  "scripts": {
+    "normalize": "node normalize-frontmatter.mjs",
+    "dry-run": "node normalize-frontmatter.mjs --dry-run",
+    "validate": "node normalize-frontmatter.mjs --validate",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
