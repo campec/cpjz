@@ -83,3 +83,48 @@ export function escapeScalar(value) {
   }
   return value;
 }
+
+/**
+ * Parse a scalar emitted by {@link escapeScalar}.
+ * @param {string} raw
+ * @returns {string}
+ */
+export function unescapeScalar(raw) {
+  if (raw.startsWith('"') && raw.endsWith('"') && raw.length >= 2) {
+    const inner = raw.slice(1, -1);
+    return inner
+      .replace(/\\n/g, '\n')
+      .replace(/\\r/g, '\r')
+      .replace(/\\"/g, '"')
+      .replace(/\\\\/g, '\\');
+  }
+  return raw;
+}
+
+/**
+ * Serialize frontmatter fields plus the body into a complete Markdown document.
+ * @param {Record<string, string>} fields
+ * @param {string} body raw body (without frontmatter)
+ * @returns {string}
+ */
+export function serializeFrontmatter(fields, body) {
+  if (!fields || typeof fields !== 'object' || Array.isArray(fields)) {
+    throw new FrontmatterError('Frontmatter fields must be an object');
+  }
+  if (typeof body !== 'string') {
+    throw new FrontmatterError('Article body must be a string');
+  }
+  const keys = [
+    ...FIELD_ORDER.filter((key) => Object.hasOwn(fields, key)),
+    ...Object.keys(fields).filter((key) => !FIELD_ORDER.includes(key)),
+  ];
+  const lines = [FRONTMATTER_DELIMITER];
+  for (const key of keys) {
+    if (!/^[A-Za-z][A-Za-z0-9_]*$/.test(key)) {
+      throw new FrontmatterError(`Invalid frontmatter key: ${key}`);
+    }
+    lines.push(`${key}: ${escapeScalar(fields[key])}`);
+  }
+  lines.push(FRONTMATTER_DELIMITER);
+  return `${lines.join('\n')}\n${body}`;
+}
