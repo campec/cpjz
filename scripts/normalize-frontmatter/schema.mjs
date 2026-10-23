@@ -128,3 +128,49 @@ export function serializeFrontmatter(fields, body) {
   lines.push(FRONTMATTER_DELIMITER);
   return `${lines.join('\n')}\n${body}`;
 }
+
+/**
+ * Parse a single `key: value` line from a frontmatter block.
+ * @param {string} line
+ * @returns {{ key: string, value: string } | null}
+ */
+export function parseFrontmatterLine(line) {
+  if (line.trim() === '' || line.trimStart().startsWith('#')) return null;
+  const match = /^([A-Za-z][A-Za-z0-9_]*)\s*:\s*(.*)$/.exec(line);
+  if (!match) {
+    throw new FrontmatterError(`Malformed frontmatter line: ${line}`);
+  }
+  return { key: match[1], value: unescapeScalar(match[2]) };
+}
+
+/**
+ * Extract the leading frontmatter block from a Markdown document.
+ * Returns null when the document has no frontmatter.
+ * @param {string} document
+ * @returns {{ fields: Record<string, string>, body: string } | null}
+ */
+export function parseFrontmatter(document) {
+  if (typeof document !== 'string') {
+    throw new FrontmatterError('Document must be a string');
+  }
+  const normalized = document.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  if (!normalized.startsWith(`${FRONTMATTER_DELIMITER}\n`)) return null;
+
+  const lines = normalized.split('\n');
+  const closing = lines.indexOf(FRONTMATTER_DELIMITER, 1);
+  if (closing === -1) {
+    throw new FrontmatterError('Unclosed frontmatter delimiter');
+  }
+
+  const fields = {};
+  for (const line of lines.slice(1, closing)) {
+    const parsed = parseFrontmatterLine(line);
+    if (parsed) {
+      if (Object.hasOwn(fields, parsed.key)) {
+        throw new FrontmatterError(`Duplicate frontmatter key: ${parsed.key}`);
+      }
+      fields[parsed.key] = parsed.value;
+    }
+  }
+  return { fields, body: lines.slice(closing + 1).join('\n') };
+}
