@@ -40,3 +40,47 @@ export function normalizeTitle(rawTitle) {
   }
   return title;
 }
+
+/**
+ * Reduce a title to a comparison key ignoring separators, casing, and year prefixes.
+ * Used to detect identical or near-identical titles.
+ * @param {string} title
+ * @returns {string}
+ */
+export function titleComparisonKey(title) {
+  return normalizeTitle(title)
+    .toLowerCase()
+    .replace(NORMALIZATION_PUNCTUATION, '');
+}
+
+/**
+ * Infer distribution channel from a raw or normalized title prefix.
+ * Falls back to `web` when no platform keyword is present.
+ * @param {string} title
+ * @returns {'douyin' | 'baidu' | 'baijiahao' | 'web'}
+ */
+export function inferChannel(title) {
+  if (typeof title !== 'string') {
+    throw new FrontmatterError('Title must be a string to infer channel');
+  }
+  const normalized = normalizeTitle(title);
+  for (const rule of CHANNEL_RULES) {
+    if (rule.pattern.test(normalized)) return rule.channel;
+  }
+  return 'web';
+}
+
+/**
+ * Parse an article filename of the form `<year><title>--<source>.md`.
+ * The last `--` separates title from source; the leading year is stripped from
+ * the title and returned separately.
+ * @param {string} filename basename or relative path ending in `.md`
+ * @returns {{
+ *   year: string,
+ *   title: string,
+ *   originalTitle: string,
+ *   source: string,
+ *   channel: string,
+ *   comparisonKey: string,
+ * }}
+ */
