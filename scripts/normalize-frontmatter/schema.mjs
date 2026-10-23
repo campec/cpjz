@@ -174,3 +174,47 @@ export function parseFrontmatter(document) {
   }
   return { fields, body: lines.slice(closing + 1).join('\n') };
 }
+
+/**
+ * Validate parsed frontmatter against the v1 contract.
+ * @param {Record<string, unknown>} fields
+ * @returns {string[]} list of validation errors (empty when valid)
+ */
+export function validateFrontmatter(fields) {
+  const errors = [];
+  if (!fields || typeof fields !== 'object' || Array.isArray(fields)) {
+    return ['Frontmatter must be an object'];
+  }
+  for (const key of REQUIRED_FIELDS) {
+    const value = fields[key];
+    if (typeof value !== 'string' || value.trim() === '') {
+      errors.push(`Missing or empty required field: ${key}`);
+    }
+  }
+  if (typeof fields.year === 'string' && !/^\d{4}$/.test(fields.year)) {
+    errors.push(`Invalid year: ${fields.year}`);
+  }
+  const enums = { channel: CHANNELS, category: CATEGORIES, status: STATUSES, riskLevel: RISK_LEVELS };
+  for (const [key, allowed] of Object.entries(enums)) {
+    if (typeof fields[key] === 'string' && !allowed.includes(fields[key])) {
+      errors.push(`Invalid ${key} "${fields[key]}"; allowed: ${allowed.join(', ')}`);
+    }
+  }
+  if (typeof fields.canonicalSlug === 'string'
+      && !/^[a-z0-9][a-z0-9-]*$/.test(fields.canonicalSlug)) {
+    errors.push(`Invalid canonicalSlug: ${fields.canonicalSlug}`);
+  }
+  return errors;
+}
+
+/**
+ * Assert that parsed frontmatter satisfies the v1 contract.
+ * @param {Record<string, unknown>} fields
+ * @returns {void}
+ */
+export function assertValidFrontmatter(fields) {
+  const errors = validateFrontmatter(fields);
+  if (errors.length > 0) {
+    throw new FrontmatterError(`Invalid frontmatter: ${errors.join('; ')}`);
+  }
+}
