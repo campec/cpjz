@@ -84,3 +84,41 @@ export function inferChannel(title) {
  *   comparisonKey: string,
  * }}
  */
+export function parseArticleFilename(filename) {
+  if (typeof filename !== 'string' || !filename.endsWith(MARKDOWN_EXT)) {
+    throw new FrontmatterError(`Expected a ${MARKDOWN_EXT} filename, got: ${String(filename)}`);
+  }
+  const stem = path.basename(filename, MARKDOWN_EXT).replace(/^\uFEFF/, '');
+  const separator = stem.lastIndexOf(SOURCE_SEPARATOR);
+  if (separator <= 0 || separator === stem.length - SOURCE_SEPARATOR.length) {
+    throw new FrontmatterError(`Filename must follow "<year><title>--<source>.md": ${filename}`);
+  }
+
+  const rawHead = stem.slice(0, separator).trim();
+  const source = stem.slice(separator + SOURCE_SEPARATOR.length).trim();
+  const leadingYear = /^(\d{4})/.exec(rawHead);
+  if (!leadingYear) {
+    throw new FrontmatterError(`Filename is missing a leading year: ${filename}`);
+  }
+  const year = leadingYear[1];
+  const rawTitle = rawHead.slice(4).trim();
+  if (!rawTitle) {
+    throw new FrontmatterError(`Empty title portion in filename: ${filename}`);
+  }
+  if (!source) {
+    throw new FrontmatterError(`Empty source portion in filename: ${filename}`);
+  }
+  if (source.includes(SOURCE_SEPARATOR)) {
+    throw new FrontmatterError(`Malformed source containing separator: ${filename}`);
+  }
+
+  const title = normalizeTitle(rawTitle);
+  return {
+    year,
+    title,
+    originalTitle: rawTitle,
+    source,
+    channel: inferChannel(title),
+    comparisonKey: titleComparisonKey(title),
+  };
+}
