@@ -122,3 +122,43 @@ export function parseArticleFilename(filename) {
     comparisonKey: titleComparisonKey(title),
   };
 }
+
+/**
+ * Compute a short deterministic ASCII hash for disambiguating slug collisions.
+ * @param {string} value
+ * @returns {string} 8 lowercase hex characters
+ */
+export function shortHash(value) {
+  let hash = 0x811c9dc5;
+  for (const char of value) {
+    hash ^= char.codePointAt(0);
+    hash = Math.imul(hash, 0x01000193) >>> 0;
+  }
+  return hash.toString(16).padStart(8, '0');
+}
+
+/**
+ * Build a stable, ASCII-only slug for an article. Collisions are resolved by
+ * appending a short deterministic hash of the original relative path.
+ * @param {{ year: string, title: string, source: string }} meta
+ * @param {string} [relativePath] used only to disambiguate collisions
+ * @returns {string}
+ */
+export function buildCanonicalSlug(meta, relativePath = '') {
+  if (!meta || typeof meta.title !== 'string' || typeof meta.source !== 'string'
+      || typeof meta.year !== 'string' || !/^\d{4}$/.test(meta.year)) {
+    throw new FrontmatterError('Cannot build canonicalSlug from incomplete metadata');
+  }
+  const key = titleComparisonKey(meta.title);
+  const sourceKey = meta.source
+    .toLowerCase()
+    .replace(/[^a-z0-9\u4e00-\u9fff]+/g, '')
+    .slice(0, 24);
+  let slug = `${meta.year}-${key.slice(0, 48)}-${sourceKey}`;
+  if (slug.length > 96) slug = slug.slice(0, 96);
+  if (!/^[a-z0-9]/.test(slug)) slug = `a-${slug}`;
+  if (relativePath) {
+    return `${slug}-${shortHash(relativePath)}`;
+  }
+  return slug;
+}
