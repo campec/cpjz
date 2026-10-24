@@ -162,3 +162,38 @@ export function buildCanonicalSlug(meta, relativePath = '') {
   }
   return slug;
 }
+
+/**
+ * Group parsed entries by near-duplicate title keys (`comparisonKey`).
+ * Two titles are near-duplicates when their normalized comparison keys are
+ * equal, or one is a prefix of the other and the shared prefix is at least
+ * 8 characters long.
+ * @param {Array<{ comparisonKey: string }>} metas
+ * @returns {Map<string, number>} map from each entry index to its collision group id
+ */
+export function detectTitleCollisions(metas) {
+  const groups = [];
+  const assignments = new Map();
+  for (let i = 0; i < metas.length; i += 1) {
+    const key = metas[i].comparisonKey;
+    let group = groups.find((candidate) => {
+      const shared = candidate.key;
+      const min = Math.min(shared.length, key.length);
+      if (min < 8) return false;
+      return shared.startsWith(key.slice(0, min)) || key.startsWith(shared.slice(0, min));
+    });
+    if (!group) {
+      group = { key, members: [] };
+      groups.push(group);
+    }
+    group.members.push(i);
+    assignments.set(i, group);
+  }
+  const result = new Map();
+  groups.forEach((group, index) => {
+    if (group.members.length > 1) {
+      for (const member of group.members) result.set(member, `group-${index + 1}`);
+    }
+  });
+  return result;
+}
