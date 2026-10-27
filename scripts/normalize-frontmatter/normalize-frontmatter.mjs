@@ -178,3 +178,25 @@ export function writeEnrichedManifest(root) {
   fs.writeFileSync(outputPath, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
   return { totalArticles: entries.length, outputPath };
 }
+
+const invokedDirectly = process.argv[1]
+  && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
+
+if (invokedDirectly) {
+  const root = path.resolve(process.argv[2] ?? path.join(import.meta.dirname, '..', '..'));
+  const dryRun = process.argv.includes('--dry-run');
+  const validateOnly = process.argv.includes('--validate');
+  if (validateOnly) {
+    const report = validateCorpus(root);
+    console.log(`Validated ${report.valid}/${report.total} articles`);
+    for (const error of report.errors) console.error(`  ${error}`);
+    process.exitCode = report.errors.length === 0 ? 0 : 1;
+  } else {
+    const result = normalizeCorpus(root, { dryRun });
+    console.log(`${dryRun ? 'Would normalize' : 'Normalized'} ${result.changed.length}/${result.total} articles`);
+    console.log(`  channels: ${JSON.stringify(result.byChannel)}`);
+    console.log(`  categories: ${JSON.stringify(result.byCategory)}`);
+    console.log(`  riskLevels: ${JSON.stringify(result.byRiskLevel)}`);
+    console.log(`  title collision groups: ${result.collisionGroups}`);
+  }
+}
