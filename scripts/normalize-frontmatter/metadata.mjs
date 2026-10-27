@@ -131,3 +131,30 @@ export function buildFrontmatter({ relativePath, bytes, collisions }) {
   assertValidFrontmatter(fields);
   return fields;
 }
+
+/**
+ * Add or refresh frontmatter on a raw article document without changing its body.
+ * @param {{ relativePath: string, bytes: Buffer, collisions?: Map<string, string> }} input
+ * @returns {{ fields: Record<string, string>, body: string, document: string }}
+ */
+export function normalizeArticle({ relativePath, bytes, collisions }) {
+  const existing = parseFrontmatter(
+    new TextDecoder('utf-8', { fatal: true }).decode(bytes),
+  );
+  const body = (existing ? existing.body : new TextDecoder('utf-8', { fatal: true }).decode(bytes))
+    .replace(/^\uFEFF/, '');
+  const fields = buildFrontmatter({ relativePath, bytes, collisions });
+  return {
+    fields,
+    body,
+    document: serializeFrontmatter(fields, body),
+  };
+}
+
+/**
+ * Build a normalized frontmatter plan for a list of article files.
+ * Detects title collisions across the whole corpus and assigns stable
+ * canonical slugs (with disambiguating hashes only where needed).
+ * @param {Array<{ relativePath: string, bytes: Buffer }>} articles
+ * @returns {Array<{ relativePath: string, fields: Record<string, string>, collisionGroup: string | null }>}
+ */
