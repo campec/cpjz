@@ -129,3 +129,52 @@ export function normalizeCorpus(root, options = {}) {
     byRiskLevel,
   };
 }
+
+/**
+ * Update `data/manifest.json` with frontmatter-derived metadata while keeping
+ * body-only hashes and character counts aligned with the baseline manifest.
+ * @param {string} root
+ * @returns {{ totalArticles: number, outputPath: string }}
+ */
+export function writeEnrichedManifest(root) {
+  const articles = readArticles(root);
+  const plan = planNormalization(articles);
+  const entries = plan.map((item) => {
+    const raw = fs.readFileSync(path.join(root, item.relativePath), 'utf8');
+    const parsed = parseFrontmatter(raw);
+    const body = (parsed ? parsed.body : raw).replace(/^\uFEFF/, '');
+    const baseline = buildEntry(item.relativePath, Buffer.from(body, 'utf8'));
+    return {
+      ...baseline,
+      channel: item.fields.channel,
+      category: item.fields.category,
+      status: item.fields.status,
+      riskLevel: item.fields.riskLevel,
+      canonicalSlug: item.fields.canonicalSlug,
+      originalPath: item.fields.originalPath,
+      sourceHash: item.fields.sourceHash,
+    };
+  });
+
+  const byYear = {};
+  const bySource = {};
+  for (const entry of entries) {
+    byYear[entry.year] = (byYear[entry.year] ?? 0) + 1;
+    bySource[entry.source] = (bySource[entry.source] ?? 0) + 1;
+  }
+  const manifest = {
+    version: 2,
+    generatedAt: `${BASELINE_DATE}T00:00:00.000Z`,
+    hashAlgorithm: 'sha256',
+    charCountMethod: 'unicode-code-points',
+    frontmatterVersion: FRONTMATTER_VERSION,
+    totalArticles: entries.length,
+    byYear: Object.fromEntries(Object.entries(byYear).sort()),
+    bySourceCount: Object.keys(bySource).length,
+    entries,
+  };
+  const outputPath = path.join(root, DEFAULT_MANIFEST);
+  fs.mkdirSync(path.dirname(outputPath), { recursive: true });
+  fs.writeFileSync(outputPath, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
+  return { totalArticles: entries.length, outputPath };
+}
