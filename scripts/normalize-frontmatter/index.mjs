@@ -46,3 +46,12 @@ export {
   normalizeArticle,
   planNormalization,
 } from './metadata.mjs';
+
+export {
+  ARTICLES_DIR,
+  DEFAULT_MANIFEST,
+  normalizeCorpus,
+  readArticles,
+  validateCorpus,
+  writeEnrichedManifest,
+} from './normalize-frontmatter.mjs';
