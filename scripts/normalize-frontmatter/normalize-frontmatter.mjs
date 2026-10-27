@@ -84,3 +84,48 @@ export function validateCorpus(root) {
  *   byRiskLevel: Record<string, number>,
  * }}
  */
+export function normalizeCorpus(root, options = {}) {
+  const articles = readArticles(root);
+  if (articles.length === 0) {
+    throw new FrontmatterError('No articles found; refusing to run normalization');
+  }
+  const plan = planNormalization(articles);
+  const changed = [];
+  const byChannel = {};
+  const byCategory = {};
+  const byRiskLevel = {};
+  const collisionGroups = new Set();
+
+  for (const item of plan) {
+    for (const [key, bucket] of [
+      ['channel', byChannel], ['category', byCategory], ['riskLevel', byRiskLevel],
+    ]) {
+      bucket[item.fields[key]] = (bucket[item.fields[key]] ?? 0) + 1;
+    }
+    if (item.collisionGroup) collisionGroups.add(item.collisionGroup);
+
+    const target = path.join(root, item.relativePath);
+    const original = fs.readFileSync(target, 'utf8');
+    const existing = parseFrontmatter(original);
+    if (existing && JSON.stringify(existing.fields) === JSON.stringify(item.fields)) {
+      continue;
+    }
+    const body = (existing ? existing.body : original).replace(/^\uFEFF/, '');
+    const next = serializeFrontmatter(item.fields, body);
+    assertValidFrontmatter(parseFrontmatter(next).fields);
+    if (!options.dryRun) {
+      fs.writeFileSync(target, next, 'utf8');
+    }
+    changed.push(item.relativePath);
+  }
+
+  return {
+    total: articles.length,
+    changed,
+    unchanged: articles.length - changed.length,
+    collisionGroups: collisionGroups.size,
+    byChannel,
+    byCategory,
+    byRiskLevel,
+  };
+}
