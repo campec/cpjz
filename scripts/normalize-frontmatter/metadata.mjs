@@ -79,3 +79,55 @@ export function inferCategory(title, body) {
  * @param {{ relativePath: string, bytes: Buffer, collisions?: Map<string, string> }} input
  * @returns {Record<string, string>}
  */
+export function buildFrontmatter({ relativePath, bytes, collisions }) {
+  if (typeof relativePath !== 'string' || !relativePath.trim()) {
+    throw new FrontmatterError('Relative path must be a non-empty string');
+  }
+  if (!Buffer.isBuffer(bytes) || bytes.length === 0) {
+    throw new FrontmatterError(`Article file is empty or unreadable: ${relativePath}`);
+  }
+
+  const normalizedPath = relativePath.split('\\').join('/');
+  let document;
+  try {
+    document = new TextDecoder('utf-8', { fatal: true }).decode(bytes);
+  } catch (cause) {
+    throw new FrontmatterError(`Article is not valid UTF-8: ${normalizedPath}`, { cause });
+  }
+
+  const existing = parseFrontmatter(document);
+  const rawBody = existing ? existing.body : document;
+  const body = rawBody.replace(/^\uFEFF/, '');
+  const meta = parseArticleFilename(normalizedPath);
+  const directoryYear = normalizedPath.split('/')[2];
+  if (directoryYear !== meta.year) {
+    throw new FrontmatterError(
+      `Year mismatch for ${normalizedPath}: directory ${directoryYear}, filename ${meta.year}`,
+    );
+  }
+
+  const sourceHash = computeSha256(bytes);
+  const traceability = existing?.fields;
+  const originalPath = traceability?.originalPath || normalizedPath;
+  const originalTitle = traceability?.originalTitle || meta.originalTitle;
+  const originalSource = traceability?.originalSource || meta.source;
+  const recordedHash = traceability?.sourceHash || sourceHash;
+
+  const fields = {
+    title: meta.title,
+    year: meta.year,
+    source: meta.source,
+    channel: meta.channel,
+    category: inferCategory(meta.title, body),
+    status: DEFAULT_STATUS,
+    riskLevel: inferRiskLevel(body),
+    canonicalSlug: buildCanonicalSlug(meta, normalizedPath),
+    originalPath,
+    originalTitle,
+    originalSource,
+    sourceHash: recordedHash,
+    frontmatterVersion: FRONTMATTER_VERSION,
+  };
+  assertValidFrontmatter(fields);
+  return fields;
+}
