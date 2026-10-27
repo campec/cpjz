@@ -45,3 +45,42 @@ export function readArticles(root) {
   }
   return articles;
 }
+
+/**
+ * Validate every article's frontmatter without changing any file.
+ * @param {string} root
+ * @returns {{ total: number, valid: number, errors: string[] }}
+ */
+export function validateCorpus(root) {
+  const articles = readArticles(root);
+  const errors = [];
+  let valid = 0;
+  for (const { relativePath, bytes } of articles) {
+    const content = new TextDecoder('utf-8', { fatal: true }).decode(bytes);
+    const parsed = parseFrontmatter(content);
+    if (!parsed) {
+      errors.push(`${relativePath}: missing frontmatter`);
+      continue;
+    }
+    const fieldErrors = validateFrontmatter(parsed.fields);
+    if (fieldErrors.length === 0) valid += 1;
+    else errors.push(`${relativePath}: ${fieldErrors.join('; ')}`);
+  }
+  return { total: articles.length, valid, errors };
+}
+
+/**
+ * Apply the v1 frontmatter contract to every article in the corpus.
+ * Idempotent: running twice leaves the files byte-for-byte unchanged.
+ * @param {string} root
+ * @param {{ dryRun?: boolean }} [options]
+ * @returns {{
+ *   total: number,
+ *   changed: string[],
+ *   unchanged: number,
+ *   collisionGroups: number,
+ *   byChannel: Record<string, number>,
+ *   byCategory: Record<string, number>,
+ *   byRiskLevel: Record<string, number>,
+ * }}
+ */
