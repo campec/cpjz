@@ -35,3 +35,14 @@ export {
   shortHash,
   titleComparisonKey,
 } from './filename-parser.mjs';
+
+export {
+  HIGH_RISK_SIGNALS,
+  MEDIUM_RISK_SIGNALS,
+  buildFrontmatter,
+  inferCategory,
+  inferRiskLevel,
+  isSameNormalizedTitle,
+  normalizeArticle,
+  planNormalization,
+} from './metadata.mjs';
