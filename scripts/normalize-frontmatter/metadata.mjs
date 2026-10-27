@@ -158,3 +158,44 @@ export function normalizeArticle({ relativePath, bytes, collisions }) {
  * @param {Array<{ relativePath: string, bytes: Buffer }>} articles
  * @returns {Array<{ relativePath: string, fields: Record<string, string>, collisionGroup: string | null }>}
  */
+export function planNormalization(articles) {
+  if (!Array.isArray(articles)) {
+    throw new FrontmatterError('Articles must be an array');
+  }
+  const parsed = articles.map((item) => ({
+    ...item,
+    meta: parseArticleFilename(item.relativePath),
+  }));
+  const collisions = detectTitleCollisions(parsed.map((item) => item.meta));
+
+  // Count slug occurrences before deciding which entries need a disambiguator.
+  const baseSlugs = parsed.map((item) => buildCanonicalSlug(item.meta));
+  const counts = new Map();
+  for (const slug of baseSlugs) counts.set(slug, (counts.get(slug) ?? 0) + 1);
+
+  return parsed.map((item, index) => {
+    const slug = counts.get(baseSlugs[index]) > 1
+      ? buildCanonicalSlug(item.meta, item.relativePath)
+      : baseSlugs[index];
+    const fields = {
+      ...buildFrontmatter({ relativePath: item.relativePath, bytes: item.bytes, collisions }),
+      canonicalSlug: slug,
+    };
+    assertValidFrontmatter(fields);
+    return {
+      relativePath: item.relativePath,
+      fields,
+      collisionGroup: collisions.get(index) ?? null,
+    };
+  });
+}
+
+/**
+ * Convenience helper to compare two titles using the shared normalization rule.
+ * @param {string} a
+ * @param {string} b
+ * @returns {boolean}
+ */
+export function isSameNormalizedTitle(a, b) {
+  return titleComparisonKey(a) === titleComparisonKey(b);
+}
