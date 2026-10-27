@@ -1,0 +1,47 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { BASELINE_DATE } from '../generate-manifest/generate-manifest.mjs';
+import { buildEntry } from '../generate-manifest/article-meta.mjs';
+import {
+  FRONTMATTER_VERSION,
+  FrontmatterError,
+  assertValidFrontmatter,
+  parseFrontmatter,
+  serializeFrontmatter,
+} from './schema.mjs';
+import { planNormalization } from './metadata.mjs';
+
+export const ARTICLES_DIR = 'content/articles';
+export const DEFAULT_MANIFEST = 'data/manifest.json';
+
+/**
+ * Read all article files below `<root>/content/articles/<year>/`.
+ * @param {string} root
+ * @returns {Array<{ relativePath: string, bytes: Buffer }>}
+ */
+export function readArticles(root) {
+  if (typeof root !== 'string' || !fs.existsSync(root)) {
+    throw new FrontmatterError(`Repository root does not exist: ${root}`);
+  }
+  const articlesRoot = path.join(root, ARTICLES_DIR);
+  if (!fs.existsSync(articlesRoot)) {
+    throw new FrontmatterError(`Missing articles directory: ${ARTICLES_DIR}`);
+  }
+  const years = fs.readdirSync(articlesRoot, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && /^\d{4}$/.test(entry.name))
+    .map((entry) => entry.name)
+    .sort();
+  const articles = [];
+  for (const year of years) {
+    const dir = path.join(articlesRoot, year);
+    const filenames = fs.readdirSync(dir, { withFileTypes: true })
+      .filter((entry) => entry.isFile() && entry.name.endsWith('.md'))
+      .map((entry) => entry.name)
+      .sort((a, b) => a.localeCompare(b, 'zh-Hans-CN'));
+    for (const filename of filenames) {
+      const relativePath = path.posix.join(ARTICLES_DIR, year, filename);
+      articles.push({ relativePath, bytes: fs.readFileSync(path.join(dir, filename)) });
+    }
+  }
+  return articles;
+}
