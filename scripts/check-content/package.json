@@ -1,0 +1,14 @@
+{
+  "name": "cpjz-check-content",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Strict content validator with path/line diagnostics and exit codes",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "scripts": {
+    "check": "node index.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
