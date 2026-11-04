@@ -9,9 +9,7 @@ import {
 } from '../../src/content/validate/index.mjs';
 import { CONTENT_ERROR_CODES, ContentError } from '../../src/errors/content-errors.mjs';
 
-/** Minimum and maximum accepted year for article classification. */
-export const MIN_YEAR = 1900;
-export const MAX_YEAR = 2100;
+export { MAX_YEAR, MIN_YEAR };
 
 /** Markdown file extension used by the article corpus. */
 export const MARKDOWN_EXT = '.md';
