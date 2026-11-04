@@ -14,7 +14,8 @@ export { MAX_YEAR, MIN_YEAR };
 /** Markdown file extension used by the article corpus. */
 export const MARKDOWN_EXT = '.md';
 
-export class ArticleMetadataError extends Error {
+/** Unified content error specialized for manifest/metadata operations. */
+export class ArticleMetadataError extends ContentError {
   constructor(message, options = {}) {
     super(message, options);
     this.name = 'ArticleMetadataError';
