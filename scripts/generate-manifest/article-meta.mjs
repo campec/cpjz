@@ -17,7 +17,10 @@ export const MARKDOWN_EXT = '.md';
 /** Unified content error specialized for manifest/metadata operations. */
 export class ArticleMetadataError extends ContentError {
   constructor(message, options = {}) {
-    super(message, options);
+    super(message, {
+      code: CONTENT_ERROR_CODES.INVALID_INPUT,
+      ...options,
+    });
     this.name = 'ArticleMetadataError';
     if (options.cause !== undefined) this.cause = options.cause;
   }
