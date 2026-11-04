@@ -62,7 +62,8 @@ export const FIELD_ORDER = Object.freeze([
   ...TRACEABILITY_FIELDS,
 ]);
 
-export class FrontmatterError extends Error {
+/** Unified content error specialized for frontmatter parsing and validation. */
+export class FrontmatterError extends ContentError {
   constructor(message, options = {}) {
     super(message, options);
     this.name = 'FrontmatterError';
