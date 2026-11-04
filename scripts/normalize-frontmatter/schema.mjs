@@ -65,7 +65,10 @@ export const FIELD_ORDER = Object.freeze([
 /** Unified content error specialized for frontmatter parsing and validation. */
 export class FrontmatterError extends ContentError {
   constructor(message, options = {}) {
-    super(message, options);
+    super(message, {
+      code: CONTENT_ERROR_CODES.INVALID_INPUT,
+      ...options,
+    });
     this.name = 'FrontmatterError';
     if (options.cause !== undefined) this.cause = options.cause;
   }
