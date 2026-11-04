@@ -155,11 +155,6 @@ export function buildEntry(relativePath, bytes) {
   }
 
   const filename = path.posix.basename(normalized);
-  const expectedDir = path.posix.join('content/articles', '');
-  if (!normalized.startsWith(expectedDir)) {
-    throw new ArticleMetadataError(`Article is outside ${expectedDir}: ${normalized}`);
-  }
-
   let content;
   try {
     content = new TextDecoder('utf-8', { fatal: true }).decode(bytes);
