@@ -22,7 +22,6 @@ export class ArticleMetadataError extends ContentError {
       ...options,
     });
     this.name = 'ArticleMetadataError';
-    if (options.cause !== undefined) this.cause = options.cause;
   }
 }
 
