@@ -140,8 +140,11 @@ export function computeSha256(bytes) {
  * @returns {object}
  */
 export function buildEntry(relativePath, bytes) {
-  if (typeof relativePath !== 'string' || !relativePath.trim()) {
-    throw new ArticleMetadataError('Relative path must be a non-empty string');
+  let normalized;
+  try {
+    normalized = validateRelativePath(relativePath);
+  } catch (error) {
+    throw asMetadataError(error, typeof relativePath === 'string' ? relativePath : null, 1);
   }
   if (!Buffer.isBuffer(bytes) || bytes.length === 0) {
     throw new ArticleMetadataError(`Article file is empty or unreadable: ${relativePath}`);
