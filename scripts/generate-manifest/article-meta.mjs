@@ -1,5 +1,13 @@
 import { createHash } from 'node:crypto';
 import path from 'node:path';
+import {
+  MAX_YEAR,
+  MIN_YEAR,
+  decodeUtf8,
+  validateRelativePath,
+  validateYear,
+} from '../../src/content/validate/index.mjs';
+import { CONTENT_ERROR_CODES, ContentError } from '../../src/errors/content-errors.mjs';
 
 /** Minimum and maximum accepted year for article classification. */
 export const MIN_YEAR = 1900;
