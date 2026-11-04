@@ -25,6 +25,18 @@ export class ArticleMetadataError extends ContentError {
   }
 }
 
+/** Preserve code/path/line diagnostics when rethrowing a strict validation error. */
+function asMetadataError(error, fallbackPath = null, fallbackLine = 1) {
+  if (error instanceof ArticleMetadataError) return error;
+  return new ArticleMetadataError(error.rawMessage ?? error.message, {
+    code: error.code ?? CONTENT_ERROR_CODES.INVALID_INPUT,
+    filePath: error.filePath ?? fallbackPath,
+    line: error.line ?? fallbackLine,
+    field: error.field ?? null,
+    cause: error,
+  });
+}
+
 /**
  * Return true if the given string is a plausible 4-digit year.
  * @param {string} value
