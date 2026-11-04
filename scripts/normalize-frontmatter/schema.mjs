@@ -70,7 +70,6 @@ export class FrontmatterError extends ContentError {
       ...options,
     });
     this.name = 'FrontmatterError';
-    if (options.cause !== undefined) this.cause = options.cause;
   }
 }
 
