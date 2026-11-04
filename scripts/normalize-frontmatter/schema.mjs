@@ -1,3 +1,8 @@
+import {
+  CONTENT_ERROR_CODES,
+  ContentError,
+} from '../../src/errors/content-errors.mjs';
+
 /**
  * Frontmatter contract v1 for corpus articles.
  *
