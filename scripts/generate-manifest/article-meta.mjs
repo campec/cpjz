@@ -154,7 +154,6 @@ export function buildEntry(relativePath, bytes) {
     });
   }
 
-  const normalized = relativePath.split(path.sep).join('/');
   const filename = path.posix.basename(normalized);
   const expectedDir = path.posix.join('content/articles', '');
   if (!normalized.startsWith(expectedDir)) {
