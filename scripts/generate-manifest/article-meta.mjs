@@ -43,10 +43,9 @@ function asMetadataError(error, fallbackPath = null, fallbackLine = 1) {
  * @returns {boolean}
  */
 export function isPlausibleYear(value) {
-  return typeof value === 'string'
-    && /^\d{4}$/.test(value)
-    && Number(value) >= MIN_YEAR
-    && Number(value) <= MAX_YEAR;
+  if (typeof value !== 'string' || !/^\d{4}$/.test(value)) return false;
+  const number = Number(value);
+  return number >= MIN_YEAR && number <= MAX_YEAR;
 }
 
 /**
