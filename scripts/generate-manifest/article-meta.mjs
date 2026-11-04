@@ -147,7 +147,11 @@ export function buildEntry(relativePath, bytes) {
     throw asMetadataError(error, typeof relativePath === 'string' ? relativePath : null, 1);
   }
   if (!Buffer.isBuffer(bytes) || bytes.length === 0) {
-    throw new ArticleMetadataError(`Article file is empty or unreadable: ${relativePath}`);
+    throw new ArticleMetadataError('Article file is empty or unreadable', {
+      code: CONTENT_ERROR_CODES.UNREADABLE_FILE,
+      filePath: normalized,
+      line: 1,
+    });
   }
 
   const normalized = relativePath.split(path.sep).join('/');
