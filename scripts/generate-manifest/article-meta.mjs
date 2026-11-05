@@ -162,7 +162,6 @@ export function buildEntry(relativePath, bytes) {
     throw asMetadataError(error, normalized, 1);
   }
 
-  const year = inferYear(filename, content);
   const directoryYear = normalized.split('/')[2];
   if (directoryYear !== year) {
     throw new ArticleMetadataError(
