@@ -163,10 +163,12 @@ export function buildEntry(relativePath, bytes) {
   }
 
   const directoryYear = normalized.split('/')[2];
-  if (directoryYear !== year) {
-    throw new ArticleMetadataError(
-      `Year mismatch for ${normalized}: directory says ${directoryYear}, inferred ${year}`,
-    );
+  let year;
+  try {
+    year = inferYear(filename, content);
+    validateYear(year, normalized, 1, directoryYear);
+  } catch (error) {
+    throw asMetadataError(error, normalized, 1);
   }
 
   const { title, source } = parseTitleAndSource(filename);
