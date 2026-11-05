@@ -157,9 +157,9 @@ export function buildEntry(relativePath, bytes) {
   const filename = path.posix.basename(normalized);
   let content;
   try {
-    content = new TextDecoder('utf-8', { fatal: true }).decode(bytes);
-  } catch (cause) {
-    throw new ArticleMetadataError(`Article is not valid UTF-8: ${normalized}`, { cause });
+    content = decodeUtf8(bytes, normalized, 1);
+  } catch (error) {
+    throw asMetadataError(error, normalized, 1);
   }
 
   const year = inferYear(filename, content);
