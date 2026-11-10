@@ -106,3 +106,15 @@ export class ContentError extends Error {
     };
   }
 }
+
+/** Error raised when one article violates the content contract. */
+export class ContentValidationError extends ContentError {
+  constructor(message, options = {}) {
+    super(message, {
+      code: CONTENT_ERROR_CODES.INVALID_INPUT,
+      ...options,
+    });
+  }
+}
+
+/** Aggregate of multiple content errors, preserving per-file diagnostics. */
