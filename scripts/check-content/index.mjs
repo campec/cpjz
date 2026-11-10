@@ -56,3 +56,9 @@ export function checkContent(root = DEFAULT_ROOT, io = {}) {
     return { exitCode: exitCodeForError(classified), total: 0, valid: 0, errors: [classified.toJSON()] };
   }
 }
+
+/**
+ * CLI entry point. Returns the process exit code without calling process.exit.
+ * @param {string[]} argv
+ * @returns {number}
+ */
