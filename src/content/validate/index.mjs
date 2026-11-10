@@ -83,3 +83,87 @@ export function validateRelativePath(relativePath, location = {}) {
   }
   return normalized;
 }
+
+/** Strictly decode raw bytes as UTF-8, reporting file path and line 1 on failure. */
+export function decodeUtf8(bytes, filePath, line = 1) {
+  if (!Buffer.isBuffer(bytes) && !(bytes instanceof Uint8Array)) {
+    throw fail(CONTENT_ERROR_CODES.INVALID_INPUT, 'Article bytes must be a Buffer', {
+      filePath,
+      line,
+    });
+  }
+  try {
+    return new TextDecoder('utf-8', { fatal: true }).decode(bytes);
+  } catch (cause) {
+    throw fail(CONTENT_ERROR_CODES.INVALID_UTF8, 'Article is not valid UTF-8', {
+      filePath,
+      line,
+      cause,
+    });
+  }
+}
+
+/**
+ * Parse frontmatter with exact 1-based line tracking for each diagnostic.
+ * @param {string} text
+ * @param {string} filePath
+ * @returns {{ fields: Record<string, string>, fieldLines: Record<string, number>, body: string, bodyLine: number }}
+ */
+export function parseFrontmatterWithLines(text, filePath) {
+  const normalized = text.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  const lines = normalized.split('\n');
+  if (lines[0] !== FRONTMATTER_DELIMITER) {
+    throw fail(
+      CONTENT_ERROR_CODES.MISSING_FRONTMATTER,
+      `Missing leading "${FRONTMATTER_DELIMITER}" frontmatter delimiter`,
+      { filePath, line: 1 },
+    );
+  }
+  const closing = lines.indexOf(FRONTMATTER_DELIMITER, 1);
+  if (closing === -1) {
+    throw fail(
+      CONTENT_ERROR_CODES.UNCLOSED_FRONTMATTER,
+      `Unclosed "${FRONTMATTER_DELIMITER}" frontmatter delimiter`,
+      { filePath, line: lines.length },
+    );
+  }
+
+  const fields = {};
+  const fieldLines = {};
+  for (let i = 1; i < closing; i += 1) {
+    const lineNumber = i + 1;
+    const raw = lines[i];
+    if (raw.trim() === '' || raw.trimStart().startsWith('#')) continue;
+    const match = FRONTMATTER_LINE.exec(raw);
+    if (!match) {
+      throw fail(
+        CONTENT_ERROR_CODES.INVALID_FRONTMATTER_LINE,
+        `Malformed frontmatter line: ${raw}`,
+        { filePath, line: lineNumber },
+      );
+    }
+    const [, key, rawValue] = match;
+    if (Object.hasOwn(fields, key)) {
+      throw fail(
+        CONTENT_ERROR_CODES.DUPLICATE_FRONTMATTER_KEY,
+        `Duplicate frontmatter key: ${key}`,
+        { filePath, line: lineNumber, field: key },
+      );
+    }
+    fields[key] = rawValue.startsWith('"') && rawValue.endsWith('"') && rawValue.length >= 2
+      ? rawValue.slice(1, -1)
+        .replace(/\\n/g, '\n')
+        .replace(/\\r/g, '\r')
+        .replace(/\\"/g, '"')
+        .replace(/\\\\/g, '\\')
+      : rawValue;
+    fieldLines[key] = lineNumber;
+  }
+
+  return {
+    fields,
+    fieldLines,
+    body: lines.slice(closing + 1).join('\n'),
+    bodyLine: closing + 2,
+  };
+}
