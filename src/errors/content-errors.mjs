@@ -118,3 +118,47 @@ export class ContentValidationError extends ContentError {
 }
 
 /** Aggregate of multiple content errors, preserving per-file diagnostics. */
+export class ContentErrorList extends Error {
+  constructor(errors = []) {
+    const list = errors.map((error) => (
+      error instanceof ContentError ? error : toContentError(error)
+    ));
+    const summary = `Content validation failed with ${list.length} error(s)`;
+    super(list.length === 0 ? summary : `${summary}:\n${list.map((e) => e.format()).join('\n')}`);
+    this.name = 'ContentErrorList';
+    this.errors = list;
+    this.exitCode = list.length === 0
+      ? CONTENT_EXIT_CODES.OK
+      : Math.max(...list.map((e) => e.exitCode));
+  }
+
+  format() {
+    return this.message;
+  }
+
+  toJSON() {
+    return this.errors.map((error) => error.toJSON());
+  }
+}
+
+/** Determine the process exit code for any thrown error. */
+export function exitCodeForError(error) {
+  if (error instanceof ContentError || error instanceof ContentErrorList) return error.exitCode;
+  return CONTENT_EXIT_CODES.INPUT_ERROR;
+}
+
+/** Convert an arbitrary error (e.g. from fs) into a classified ContentError. */
+export function toContentError(error, context = {}) {
+  if (error instanceof ContentError || error instanceof ContentErrorList) return error;
+  const code = typeof error?.code === 'string'
+    && ['ENOENT', 'EACCES', 'EPERM', 'EISDIR', 'ENOTDIR', 'ELOOP'].includes(error.code)
+    ? CONTENT_ERROR_CODES.UNREADABLE_FILE
+    : CONTENT_ERROR_CODES.INVALID_INPUT;
+  return new ContentError(error instanceof Error ? error.message : String(error), {
+    code,
+    filePath: context.filePath ?? error?.filePath ?? null,
+    line: context.line ?? error?.line ?? null,
+    field: context.field ?? null,
+    cause: error,
+  });
+}
