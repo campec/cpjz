@@ -18,3 +18,41 @@ export const DEFAULT_ROOT = path.resolve(HERE, '..', '..');
  * @param {{ json?: boolean, log?: (line: string) => void, errorLog?: (line: string) => void, write?: (line: string) => void }} [io]
  * @returns {{ exitCode: number, total: number, valid: number, errors: object[] }}
  */
+export function checkContent(root = DEFAULT_ROOT, io = {}) {
+  const log = io.log ?? console.log;
+  const errorLog = io.errorLog ?? console.error;
+  const write = io.write ?? log;
+  try {
+    const report = validateCorpus(root);
+    const serialized = report.errors.map((error) => (
+      error instanceof ContentError ? error.toJSON() : toContentError(error).toJSON()
+    ));
+    if (io.json) {
+      write(`${JSON.stringify({
+        total: report.total,
+        valid: report.valid,
+        errorCount: serialized.length,
+        errors: serialized,
+      }, null, 2)}\n`);
+    } else {
+      log(`Checked ${report.total} article(s): ${report.valid} valid, ${serialized.length} error(s)`);
+      for (const error of report.errors) errorLog(`  ${error.format()}`);
+    }
+    return {
+      exitCode: serialized.length === 0
+        ? CONTENT_EXIT_CODES.OK
+        : CONTENT_EXIT_CODES.VALIDATION_FAILED,
+      total: report.total,
+      valid: report.valid,
+      errors: serialized,
+    };
+  } catch (error) {
+    const classified = toContentError(error);
+    if (io.json) {
+      write(`${JSON.stringify({ total: 0, valid: 0, errorCount: 1, errors: [classified.toJSON()] }, null, 2)}\n`);
+    } else {
+      errorLog(`  ${classified.format()}`);
+    }
+    return { exitCode: exitCodeForError(classified), total: 0, valid: 0, errors: [classified.toJSON()] };
+  }
+}
