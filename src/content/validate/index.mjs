@@ -167,3 +167,105 @@ export function parseFrontmatterWithLines(text, filePath) {
     bodyLine: closing + 2,
   };
 }
+
+/** Validate the year field against the accepted numeric range and directory year. */
+export function validateYear(year, filePath, line, directoryYear = null) {
+  if (typeof year !== 'string' || !/^\d{4}$/.test(year)) {
+    throw fail(CONTENT_ERROR_CODES.INVALID_YEAR, `Invalid year "${String(year)}"; expected 4 digits`, {
+      filePath, line, field: 'year',
+    });
+  }
+  const value = Number(year);
+  if (value < MIN_YEAR || value > MAX_YEAR) {
+    throw fail(
+      CONTENT_ERROR_CODES.INVALID_YEAR,
+      `Year ${year} is outside the accepted range ${MIN_YEAR}-${MAX_YEAR}`,
+      { filePath, line, field: 'year' },
+    );
+  }
+  if (directoryYear !== null && directoryYear !== year) {
+    throw fail(
+      CONTENT_ERROR_CODES.INVALID_YEAR,
+      `Year ${year} does not match directory year ${directoryYear}`,
+      { filePath, line, field: 'year' },
+    );
+  }
+  return year;
+}
+
+/**
+ * Validate a single article's raw bytes against the full content contract.
+ * Collects all field-level errors instead of stopping at the first one.
+ *
+ * @param {{ relativePath: string, bytes: Buffer }} article
+ * @returns {{ relativePath: string, fields: Record<string, string>, body: string, lineCount: number }}
+ * @throws {ContentValidationError}
+ */
+export function validateArticle(article) {
+  if (!article || typeof article !== 'object') {
+    throw fail(CONTENT_ERROR_CODES.INVALID_INPUT, 'Article must be an object');
+  }
+  const relativePath = validateRelativePath(article.relativePath);
+  const directoryYear = relativePath.split('/')[2];
+  const text = decodeUtf8(article.bytes, relativePath, 1);
+  const { fields, fieldLines, body, bodyLine } = parseFrontmatterWithLines(text, relativePath);
+  const errors = [];
+
+  for (const key of REQUIRED_FIELDS) {
+    const value = fields[key];
+    if (typeof value !== 'string' || value.trim() === '') {
+      errors.push(fail(
+        CONTENT_ERROR_CODES.MISSING_REQUIRED_FIELD,
+        `Missing or empty required field: ${key}`,
+        { filePath: relativePath, line: fieldLines[key] ?? bodyLine, field: key },
+      ));
+    }
+  }
+
+  if (typeof fields.year === 'string' && fields.year.trim() !== '') {
+    try {
+      validateYear(fields.year.trim(), relativePath, fieldLines.year ?? bodyLine, directoryYear);
+    } catch (error) {
+      errors.push(error);
+    }
+  }
+
+  for (const [key, allowed] of Object.entries(ENUM_BY_FIELD)) {
+    if (typeof fields[key] === 'string' && fields[key] !== '' && !allowed.includes(fields[key])) {
+      errors.push(fail(
+        CONTENT_ERROR_CODES.INVALID_ENUM_VALUE,
+        `Invalid ${key} "${fields[key]}"; allowed: ${allowed.join(', ')}`,
+        { filePath: relativePath, line: fieldLines[key] ?? bodyLine, field: key },
+      ));
+    }
+  }
+
+  if (typeof fields.canonicalSlug === 'string' && fields.canonicalSlug !== '') {
+    if (!/^[a-z0-9][a-z0-9-]*$/.test(fields.canonicalSlug)) {
+      errors.push(fail(
+        CONTENT_ERROR_CODES.INVALID_CANONICAL_SLUG,
+        `Invalid canonicalSlug: ${fields.canonicalSlug}`,
+        { filePath: relativePath, line: fieldLines.canonicalSlug ?? bodyLine, field: 'canonicalSlug' },
+      ));
+    }
+  }
+
+  if (body.trim() === '') {
+    errors.push(fail(
+      CONTENT_ERROR_CODES.EMPTY_BODY,
+      'Article body is empty',
+      { filePath: relativePath, line: bodyLine },
+    ));
+  }
+
+  if (errors.length === 1) throw errors[0];
+  if (errors.length > 1) throw new ContentErrorList(errors);
+
+  return {
+    relativePath,
+    fields,
+    fieldLines,
+    body,
+    lineCount: text.replace(/\r\n?/g, '\n').split('\n').length,
+  };
+}
