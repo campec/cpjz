@@ -62,3 +62,18 @@ export function checkContent(root = DEFAULT_ROOT, io = {}) {
  * @param {string[]} argv
  * @returns {number}
  */
+export function runCheckContent(argv = process.argv.slice(2)) {
+  const json = argv.includes('--json');
+  const positional = argv.filter((arg) => !arg.startsWith('--'));
+  const root = path.resolve(positional[0] ?? DEFAULT_ROOT);
+  return checkContent(root, { json }).exitCode;
+}
+
+const invokedDirectly = process.argv[1]
+  && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url));
+
+if (invokedDirectly) {
+  process.exitCode = runCheckContent();
+}
+
+export { ContentErrorList, validateCorpus };
