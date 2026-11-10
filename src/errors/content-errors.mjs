@@ -62,3 +62,47 @@ export function formatLocation(filePath, line = null) {
 /**
  * Base error for all content pipeline failures.
  */
+export class ContentError extends Error {
+  constructor(message, options = {}) {
+    const {
+      code = CONTENT_ERROR_CODES.INVALID_INPUT,
+      filePath = null,
+      line = null,
+      field = null,
+      cause,
+      exitCode,
+    } = options;
+    const location = formatLocation(filePath, line);
+    const formatted = `${location ? `${location}: ` : ''}[${code}] ${message}`;
+    super(formatted, cause === undefined ? undefined : { cause });
+    this.name = new.target.name;
+    this.code = code;
+    this.filePath = filePath;
+    this.line = line;
+    this.field = field;
+    this.rawMessage = message;
+    this.exitCode = exitCode ?? EXIT_CODE_BY_CODE[code] ?? CONTENT_EXIT_CODES.VALIDATION_FAILED;
+  }
+
+  get location() {
+    return formatLocation(this.filePath, this.line);
+  }
+
+  /** Return the canonical single-line diagnostic including location and code. */
+  format() {
+    return this.message;
+  }
+
+  /** Return a plain object suitable for JSON reports. */
+  toJSON() {
+    return {
+      code: this.code,
+      filePath: this.filePath,
+      line: this.line,
+      field: this.field,
+      message: this.rawMessage,
+      formatted: this.format(),
+      exitCode: this.exitCode,
+    };
+  }
+}
