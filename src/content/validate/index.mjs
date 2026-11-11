@@ -269,3 +269,63 @@ export function validateArticle(article) {
     lineCount: text.replace(/\r\n?/g, '\n').split('\n').length,
   };
 }
+
+/**
+ * Validate a corpus of articles, including corpus-level duplicate canonicalSlug
+ * detection. Always returns a full report; never silently skips bad files.
+ * @param {Array<{ relativePath: string, bytes: Buffer }>} articles
+ * @returns {{ total: number, valid: number, errors: ContentValidationError[], slugs: Map<string, string> }}
+ */
+export function validateArticles(articles) {
+  if (!Array.isArray(articles)) {
+    throw fail(CONTENT_ERROR_CODES.INVALID_INPUT, 'Articles must be an array');
+  }
+  const errors = [];
+  const slugs = new Map();
+  let passed = 0;
+  let duplicates = 0;
+
+  for (const article of articles) {
+    const relativePath = article?.relativePath ?? null;
+    try {
+      const result = validateArticle(article);
+      passed += 1;
+      const slug = result.fields.canonicalSlug;
+      const previous = slugs.get(slug);
+      if (previous !== undefined) {
+        duplicates += 1;
+        errors.push(fail(
+          CONTENT_ERROR_CODES.DUPLICATE_CANONICAL_SLUG,
+          `Duplicate canonicalSlug "${slug}" (first seen in ${previous})`,
+          {
+            filePath: result.relativePath,
+            line: result.fieldLines.canonicalSlug ?? 1,
+            field: 'canonicalSlug',
+          },
+        ));
+      } else {
+        slugs.set(slug, result.relativePath);
+      }
+    } catch (error) {
+      const list = error instanceof ContentErrorList ? error.errors : [error];
+      errors.push(...list.map((item) => item instanceof ContentError
+        ? item
+        : new ContentValidationError(item.message, {
+          code: CONTENT_ERROR_CODES.INVALID_INPUT,
+          filePath: relativePath,
+          line: 1,
+          cause: item,
+        })));
+    }
+  }
+
+  return { total: articles.length, valid: passed - duplicates, errors, slugs };
+}
+
+/**
+ * Read article files from `<root>/content/articles/<year>/*.md` strictly.
+ * Path traversal attempts inside the directory are recorded as errors rather
+ * than silently ignored; invalid UTF-8 bytes are read raw and validated later.
+ * @param {string} root
+ * @returns {{ articles: Array<{ relativePath: string, bytes: Buffer }>, pathErrors: ContentValidationError[] }}
+ */
