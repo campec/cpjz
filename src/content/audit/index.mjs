@@ -35,3 +35,98 @@ export const DEFAULT_AUDIT_DATE = '2026-11-26';
  * @param {{ generatedAt?: string, rootHash?: string }} [options]
  * @returns {object}
  */
+export function buildAuditReport(decisions, options = {}) {
+  if (!Array.isArray(decisions)) {
+    throw new TypeError('Audit decisions must be an array');
+  }
+  const sorted = [...decisions].sort((a, b) => (
+    a.relativePath.localeCompare(b.relativePath, 'zh-Hans-CN')
+  ));
+  const counts = {
+    total: sorted.length,
+    published: 0,
+    quarantined: 0,
+    rejected: 0,
+    byRiskLevel: { high: 0, medium: 0, low: 0 },
+    byDecision: {},
+    byRule: {},
+  };
+  const publishList = [];
+  const reviewQueue = [];
+  const rejected = [];
+
+  for (const decision of sorted) {
+    counts.byRiskLevel[decision.riskLevel] = (counts.byRiskLevel[decision.riskLevel] ?? 0) + 1;
+    counts.byDecision[decision.decision] = (counts.byDecision[decision.decision] ?? 0) + 1;
+    for (const rule of decision.matchedRules ?? []) {
+      counts.byRule[rule.id] = (counts.byRule[rule.id] ?? 0) + 1;
+    }
+    if (decision.eligible) {
+      counts.published += 1;
+      publishList.push({
+        path: decision.relativePath,
+        title: decision.title,
+        riskLevel: decision.riskLevel,
+        status: decision.status,
+        canonicalSlug: decision.canonicalSlug,
+        originalHash: decision.originalHash,
+      });
+    } else if (decision.decision === GATE_DECISIONS.REJECT) {
+      counts.rejected += 1;
+      rejected.push({
+        path: decision.relativePath,
+        riskLevel: decision.riskLevel,
+        status: decision.status,
+        reasons: decision.reasons,
+        originalHash: decision.originalHash,
+      });
+    } else {
+      counts.quarantined += 1;
+      reviewQueue.push({
+        path: decision.relativePath,
+        title: decision.title,
+        riskLevel: decision.riskLevel,
+        status: decision.status,
+        reasons: decision.reasons,
+        matchedRules: decision.matchedRules,
+        originalHash: decision.originalHash,
+        queuePath: decision.queuePath ?? null,
+        recordPath: decision.recordPath ?? null,
+      });
+    }
+  }
+
+  return {
+    schemaVersion: AUDIT_SCHEMA_VERSION,
+    generatedAt: options.generatedAt ?? `${DEFAULT_AUDIT_DATE}T00:00:00.000Z`,
+    rootHash: options.rootHash ?? null,
+    policy: {
+      publishableStatus: PUBLISHABLE_STATUS,
+      reviewPendingStatus: REVIEW_PENDING_STATUS,
+      archivedStatus: ARCHIVED_STATUS,
+      reviewQueueDir: REVIEW_QUEUE_DIR,
+      reportPath: AUDIT_REPORT_PATH,
+      sourceRetention: 'preserve-original',
+    },
+    counts,
+    publishList,
+    reviewQueue,
+    rejected,
+    articles: sorted.map((decision) => ({
+      path: decision.relativePath,
+      title: decision.title,
+      decision: decision.decision,
+      eligible: decision.eligible,
+      riskLevel: decision.riskLevel,
+      score: decision.score,
+      status: decision.status,
+      declaredStatus: decision.declaredStatus,
+      declaredRiskLevel: decision.declaredRiskLevel,
+      route: decision.route,
+      reasons: decision.reasons,
+      ruleIds: (decision.matchedRules ?? []).map((rule) => rule.id),
+      originalHash: decision.originalHash,
+      canonicalSlug: decision.canonicalSlug,
+    })),
+  };
+}
