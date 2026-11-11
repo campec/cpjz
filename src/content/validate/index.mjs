@@ -329,3 +329,95 @@ export function validateArticles(articles) {
  * @param {string} root
  * @returns {{ articles: Array<{ relativePath: string, bytes: Buffer }>, pathErrors: ContentValidationError[] }}
  */
+export function readArticleFiles(root) {
+  if (typeof root !== 'string' || root.trim() === '') {
+    throw fail(CONTENT_ERROR_CODES.INVALID_ROOT, 'Repository root must be a non-empty string');
+  }
+  if (!fs.existsSync(root) || !fs.statSync(root).isDirectory()) {
+    throw fail(CONTENT_ERROR_CODES.INVALID_ROOT, `Repository root does not exist: ${root}`);
+  }
+  const articlesRoot = path.join(root, ARTICLES_DIR);
+  if (!fs.existsSync(articlesRoot) || !fs.statSync(articlesRoot).isDirectory()) {
+    throw fail(CONTENT_ERROR_CODES.MISSING_ARTICLES_DIR, `Missing articles directory: ${ARTICLES_DIR}`);
+  }
+
+  const articles = [];
+  const pathErrors = [];
+  const years = fs.readdirSync(articlesRoot, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name)
+    .sort();
+
+  for (const year of years) {
+    const dir = path.join(articlesRoot, year);
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => (
+      a.name.localeCompare(b.name, 'zh-Hans-CN')
+    ))) {
+      const relativePath = `${ARTICLES_DIR}/${year}/${entry.name}`;
+      try {
+        validateRelativePath(relativePath);
+      } catch (error) {
+        pathErrors.push(error);
+        continue;
+      }
+      if (!entry.isFile() || !entry.name.endsWith(MARKDOWN_EXT)) continue;
+      const absolutePath = path.join(dir, entry.name);
+      let bytes;
+      try {
+        bytes = fs.readFileSync(absolutePath);
+      } catch (cause) {
+        pathErrors.push(new ContentError(
+          cause instanceof Error ? cause.message : String(cause),
+          {
+            code: CONTENT_ERROR_CODES.UNREADABLE_FILE,
+            filePath: relativePath,
+            line: 1,
+            cause,
+          },
+        ));
+        continue;
+      }
+      articles.push({ relativePath, bytes });
+    }
+  }
+  return { articles, pathErrors };
+}
+
+/**
+ * Validate the entire corpus under `<root>` without mutating any file.
+ * @param {string} root
+ * @returns {{ total: number, valid: number, errors: ContentValidationError[], slugs: Map<string, string> }}
+ */
+export function validateCorpus(root) {
+  const { articles, pathErrors } = readArticleFiles(root);
+  const report = validateArticles(articles);
+  const errors = [...pathErrors, ...report.errors];
+  if (articles.length === 0 && pathErrors.length === 0) {
+    errors.push(fail(CONTENT_ERROR_CODES.EMPTY_CORPUS, 'No articles found', { filePath: ARTICLES_DIR }));
+  }
+  return {
+    total: articles.length + pathErrors.length,
+    valid: report.valid,
+    errors,
+    slugs: report.slugs,
+  };
+}
+
+/**
+ * Validate the corpus and throw a single aggregate error when any failure exists.
+ * @param {string} root
+ * @returns {{ total: number, valid: number, slugs: Map<string, string> }}
+ */
+export function assertValidCorpus(root) {
+  const report = validateCorpus(root);
+  if (report.errors.length > 0) throw new ContentErrorList(report.errors);
+  return report;
+}
+
+export {
+  CONTENT_ERROR_CODES,
+  CONTENT_EXIT_CODES,
+  ContentError,
+  ContentErrorList,
+  ContentValidationError,
+};
