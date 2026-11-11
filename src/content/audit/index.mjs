@@ -130,3 +130,10 @@ export function buildAuditReport(decisions, options = {}) {
     })),
   };
 }
+
+/**
+ * Execute the full audit pipeline for a repository root.
+ * @param {string} root
+ * @param {{ write?: boolean, queue?: boolean, generatedAt?: string }} [options]
+ * @returns {{ report: object, decisions: object[], queueResult: object|null, reportPath: string|null }}
+ */
