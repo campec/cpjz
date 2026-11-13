@@ -53,3 +53,69 @@ export const GATE_DECISIONS = Object.freeze({
  *   canonicalSlug: string|null,
  * }}
  */
+export function evaluatePublishGate(article) {
+  if (!article || typeof article !== 'object' || Array.isArray(article)) {
+    throw new TypeError('Gate article must be an object');
+  }
+  const relativePath = validateRelativePath(article.relativePath);
+  const fields = article.fields && typeof article.fields === 'object' ? article.fields : {};
+  const body = typeof article.body === 'string' ? article.body : '';
+  const title = typeof article.title === 'string'
+    ? article.title
+    : (typeof fields.title === 'string' ? fields.title : '');
+
+  const classification = classifyRisk({ title, body });
+  const declaredStatus = typeof fields.status === 'string' && fields.status !== ''
+    ? fields.status : null;
+  const declaredRiskLevel = typeof fields.riskLevel === 'string' && fields.riskLevel !== ''
+    ? fields.riskLevel : null;
+
+  const effectiveStatus = deriveReviewStatus(classification.riskLevel, {
+    status: declaredStatus ?? undefined,
+  });
+  const reasons = [];
+  let decision = GATE_DECISIONS.PUBLISH;
+
+  if (classification.requiresReview) {
+    reasons.push(`RISK_${classification.riskLevel.toUpperCase()}: ${classification.ruleIds.join(', ')}`);
+  }
+  if (declaredStatus === ARCHIVED_STATUS || effectiveStatus === ARCHIVED_STATUS) {
+    reasons.push('STATUS_ARCHIVED: archived articles are not publishable');
+    decision = GATE_DECISIONS.REJECT;
+  } else if (effectiveStatus !== PUBLISHABLE_STATUS) {
+    reasons.push(`STATUS_${effectiveStatus.toUpperCase()}: article has not passed review`);
+    decision = GATE_DECISIONS.QUARANTINE;
+  } else if (declaredStatus === null || declaredStatus === REVIEW_PENDING_STATUS) {
+    reasons.push('STATUS_UNREVIEWED: missing or pending review status');
+    decision = GATE_DECISIONS.QUARANTINE;
+  } else if (classification.requiresReview) {
+    decision = GATE_DECISIONS.QUARANTINE;
+  }
+  if (declaredRiskLevel && declaredRiskLevel !== classification.riskLevel) {
+    reasons.push(
+      `RISK_MISMATCH: declared "${declaredRiskLevel}", classified "${classification.riskLevel}"`,
+    );
+    if (decision === GATE_DECISIONS.PUBLISH) decision = GATE_DECISIONS.QUARANTINE;
+  }
+
+  const originalHash = Buffer.isBuffer(article.bytes)
+    ? computeSha256(article.bytes)
+    : null;
+
+  return {
+    relativePath,
+    title,
+    decision,
+    eligible: decision === GATE_DECISIONS.PUBLISH,
+    riskLevel: classification.riskLevel,
+    score: classification.score,
+    status: effectiveStatus,
+    declaredStatus,
+    declaredRiskLevel,
+    route: decision === GATE_DECISIONS.PUBLISH ? PUBLISH_LIST_ROUTE : REVIEW_QUEUE_DIR,
+    reasons,
+    matchedRules: classification.matchedRules,
+    originalHash,
+    canonicalSlug: typeof fields.canonicalSlug === 'string' ? fields.canonicalSlug : null,
+  };
+}
