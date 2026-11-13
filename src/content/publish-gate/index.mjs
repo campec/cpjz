@@ -150,3 +150,61 @@ export function normalizeGateInput(article) {
  *   summary: { total: number, published: number, quarantined: number, rejected: number, byRiskLevel: Record<string, number> },
  * }}
  */
+export function partitionPublishCandidates(articles) {
+  if (!Array.isArray(articles)) {
+    throw new TypeError('Articles must be an array');
+  }
+  const publishable = [];
+  const quarantined = [];
+  const rejected = [];
+  const byRiskLevel = { high: 0, medium: 0, low: 0 };
+  const seenPaths = new Set();
+
+  for (const article of articles) {
+    const decision = evaluatePublishGate(article);
+    if (seenPaths.has(decision.relativePath)) {
+      throw new TypeError(`Duplicate article path in gate input: ${decision.relativePath}`);
+    }
+    seenPaths.add(decision.relativePath);
+    byRiskLevel[decision.riskLevel] += 1;
+    if (decision.eligible) publishable.push(decision);
+    else if (decision.decision === GATE_DECISIONS.REJECT) rejected.push(decision);
+    else quarantined.push(decision);
+  }
+
+  const publishPaths = new Set(publishable.map((item) => item.relativePath));
+  for (const item of [...quarantined, ...rejected]) {
+    if (publishPaths.has(item.relativePath)) {
+      throw new Error(`Publish gate invariant violation: ${item.relativePath}`);
+    }
+  }
+
+  return {
+    publishable,
+    quarantined,
+    rejected,
+    summary: {
+      total: articles.length,
+      published: publishable.length,
+      quarantined: quarantined.length,
+      rejected: rejected.length,
+      byRiskLevel,
+    },
+  };
+}
+
+/**
+ * Build the publish manifest entries allowed past the gate.
+ * @param {Array<object>} articles
+ * @returns {Array<{ path: string, title: string, riskLevel: string, status: string, canonicalSlug: string|null, originalHash: string|null }>}
+ */
+export function buildPublishList(articles) {
+  return partitionPublishCandidates(articles).publishable.map((item) => ({
+    path: item.relativePath,
+    title: item.title,
+    riskLevel: item.riskLevel,
+    status: item.status,
+    canonicalSlug: item.canonicalSlug,
+    originalHash: item.originalHash,
+  }));
+}
