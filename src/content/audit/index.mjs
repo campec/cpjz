@@ -178,3 +178,43 @@ export function auditCorpus(root, options = {}) {
   }
   return { report, decisions, queueResult, reportPath };
 }
+
+/**
+ * Verify that every queued article and audit report entry still matches the
+ * original bytes on disk (no silent deletion or mutation).
+ * @param {string} root
+ * @param {{ report?: object }} [options]
+ * @returns {{ ok: boolean, checked: number, problems: string[] }}
+ */
+export function verifyAuditIntegrity(root, options = {}) {
+  const report = options.report ?? (() => {
+    const filePath = path.join(root, AUDIT_REPORT_PATH);
+    return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  })();
+  const problems = [];
+  let checked = 0;
+  for (const entry of report.articles ?? []) {
+    const sourcePath = path.join(root, entry.path.split('/').join(path.sep));
+    if (!fs.existsSync(sourcePath)) {
+      problems.push(`Missing original article: ${entry.path}`);
+      continue;
+    }
+    const hash = computeSha256(fs.readFileSync(sourcePath));
+    const expected = entry.originalHash ?? null;
+    if (expected && hash !== expected) {
+      problems.push(`Hash mismatch for original article: ${entry.path}`);
+    }
+    checked += 1;
+    if (entry.queuePath) {
+      const queuedPath = path.join(root, entry.queuePath.split('/').join(path.sep));
+      if (!fs.existsSync(queuedPath)) {
+        problems.push(`Missing review-queue copy: ${entry.queuePath}`);
+      } else if (computeSha256(fs.readFileSync(queuedPath)) !== hash) {
+        problems.push(`Review-queue copy differs from original: ${entry.queuePath}`);
+      }
+    }
+  }
+  return { ok: problems.length === 0, checked, problems };
+}
+
+export { deriveReviewStatus };
