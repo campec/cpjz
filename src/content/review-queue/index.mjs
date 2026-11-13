@@ -61,3 +61,31 @@ function queuePaths(root, decision) {
  * @param {{ queuedAt?: string, queuePath?: string, recordPath?: string }} [meta]
  * @returns {object}
  */
+export function buildQueueRecord(decision, meta = {}) {
+  if (!decision || typeof decision !== 'object' || typeof decision.relativePath !== 'string') {
+    throw new TypeError('Queue decision must include relativePath');
+  }
+  const record = {};
+  for (const field of QUEUE_FIELDS) {
+    record[field] = field === 'ruleIds'
+      ? (decision.matchedRules ?? []).map((rule) => rule.id)
+      : decision[field];
+  }
+  return {
+    ...record,
+    queuedAt: meta.queuedAt ?? null,
+    queuePath: meta.queuePath ?? null,
+    recordPath: meta.recordPath ?? null,
+    originalPreserved: true,
+    matchedRules: decision.matchedRules ?? [],
+  };
+}
+
+/**
+ * Persist quarantined articles into the review queue without modifying sources.
+ * Idempotent: existing queue entries with identical content are left untouched.
+ * @param {string} root repository root
+ * @param {Array<object>} decisions gate decisions for quarantined items
+ * @param {{ fs?: typeof import('node:fs'), now?: () => string }} [io]
+ * @returns {{ queued: number, entries: Array<object> }}
+ */
