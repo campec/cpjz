@@ -125,3 +125,28 @@ export function evaluatePublishGate(article) {
  * @param {{ relativePath: string, bytes: Buffer }} article
  * @returns {{ relativePath: string, title: string, body: string, fields: Record<string, string>, bytes: Buffer }}
  */
+export function normalizeGateInput(article) {
+  if (!article || !Buffer.isBuffer(article.bytes)) {
+    throw new TypeError('Article bytes must be a Buffer');
+  }
+  const relativePath = validateRelativePath(article.relativePath);
+  const text = new TextDecoder('utf-8', { fatal: true }).decode(article.bytes);
+  const parsed = parseFrontmatter(text);
+  const body = (parsed ? parsed.body : text).replace(/^\uFEFF/, '');
+  const fields = parsed ? parsed.fields : {};
+  const filename = relativePath.split('/').pop();
+  const title = fields.title ?? filename.replace(/\.md$/, '');
+  return { relativePath, title, body, fields, bytes: article.bytes };
+}
+
+/**
+ * Partition a corpus into publishable, quarantined, and rejected buckets.
+ * Enforces the core invariant that no risky or unreviewed item is publishable.
+ * @param {Array<object>} articles
+ * @returns {{
+ *   publishable: object[],
+ *   quarantined: object[],
+ *   rejected: object[],
+ *   summary: { total: number, published: number, quarantined: number, rejected: number, byRiskLevel: Record<string, number> },
+ * }}
+ */
