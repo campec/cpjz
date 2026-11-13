@@ -119,3 +119,9 @@ export function evaluatePublishGate(article) {
     canonicalSlug: typeof fields.canonicalSlug === 'string' ? fields.canonicalSlug : null,
   };
 }
+
+/**
+ * Normalize a raw article record (with optional frontmatter) into the gate shape.
+ * @param {{ relativePath: string, bytes: Buffer }} article
+ * @returns {{ relativePath: string, title: string, body: string, fields: Record<string, string>, bytes: Buffer }}
+ */
