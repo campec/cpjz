@@ -137,3 +137,44 @@ export function buildAuditReport(decisions, options = {}) {
  * @param {{ write?: boolean, queue?: boolean, generatedAt?: string }} [options]
  * @returns {{ report: object, decisions: object[], queueResult: object|null, reportPath: string|null }}
  */
+export function auditCorpus(root, options = {}) {
+  if (typeof root !== 'string' || root.trim() === '') {
+    throw new TypeError('Repository root must be a non-empty string');
+  }
+  const { articles } = readArticleFiles(root);
+  const decisions = articles.map((article) => evaluatePublishGate(normalizeGateInput(article)));
+  const partition = partitionPublishCandidates(decisions);
+  const publishList = buildPublishList(decisions);
+
+  // Defense in depth: the publish list must never contain a quarantined path.
+  const quarantinedPaths = new Set(partition.quarantined.map((item) => item.relativePath));
+  for (const item of publishList) {
+    if (quarantinedPaths.has(item.path)) {
+      throw new Error(`Publish gate invariant violation: ${item.path}`);
+    }
+  }
+
+  let queueResult = null;
+  if (options.queue !== false) {
+    queueResult = enqueueForReview(root, partition.quarantined, {
+      now: () => options.generatedAt ?? `${DEFAULT_AUDIT_DATE}T00:00:00.000Z`,
+    });
+    const byPath = new Map(queueResult.entries.map((entry) => [entry.relativePath, entry]));
+    for (const decision of decisions) {
+      const queued = byPath.get(decision.relativePath);
+      if (queued) {
+        decision.queuePath = queued.queuePath;
+        decision.recordPath = queued.recordPath;
+      }
+    }
+  }
+
+  const report = buildAuditReport(decisions, { generatedAt: options.generatedAt });
+  let reportPath = null;
+  if (options.write !== false) {
+    reportPath = path.join(root, AUDIT_REPORT_PATH);
+    fs.mkdirSync(path.dirname(reportPath), { recursive: true });
+    fs.writeFileSync(reportPath, `${JSON.stringify(report, null, 2)}\n`, 'utf8');
+  }
+  return { report, decisions, queueResult, reportPath };
+}
