@@ -143,3 +143,19 @@ export function enqueueForReview(root, decisions, io = {}) {
   }
   return { queued: entries.length, entries };
 }
+
+/**
+ * List review-queue JSON records from disk in deterministic order.
+ * @param {string} root
+ * @param {{ fs?: typeof import('node:fs') }} [io]
+ * @returns {object[]}
+ */
+export function listQueueRecords(root, io = {}) {
+  const fsImpl = io.fs ?? fs;
+  const dir = path.join(root, REVIEW_QUEUE_DIR);
+  if (!fsImpl.existsSync(dir)) return [];
+  return fsImpl.readdirSync(dir)
+    .filter((name) => name.endsWith('.json'))
+    .sort()
+    .map((name) => JSON.parse(fsImpl.readFileSync(path.join(dir, name), 'utf8')));
+}
