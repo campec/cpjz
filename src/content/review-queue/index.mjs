@@ -89,3 +89,57 @@ export function buildQueueRecord(decision, meta = {}) {
  * @param {{ fs?: typeof import('node:fs'), now?: () => string }} [io]
  * @returns {{ queued: number, entries: Array<object> }}
  */
+export function enqueueForReview(root, decisions, io = {}) {
+  if (typeof root !== 'string' || root.trim() === '') {
+    throw new TypeError('Repository root must be a non-empty string');
+  }
+  if (!Array.isArray(decisions)) {
+    throw new TypeError('Review decisions must be an array');
+  }
+  const fsImpl = io.fs ?? fs;
+  const now = io.now ?? (() => new Date().toISOString());
+  const entries = [];
+  const reserved = new Set();
+
+  for (const decision of decisions) {
+    if (!decision || decision.route !== REVIEW_QUEUE_DIR) {
+      throw new TypeError('Only quarantine-routed decisions can be enqueued');
+    }
+    const paths = queuePaths(root, decision);
+    if (reserved.has(paths.id)) {
+      throw new Error(`Review-queue identifier collision: ${paths.id}`);
+    }
+    reserved.add(paths.id);
+
+    const sourcePath = path.join(root, decision.relativePath.split('/').join(path.sep));
+    const sourceBytes = fsImpl.readFileSync(sourcePath);
+    const sourceHash = computeSha256(sourceBytes);
+    if (decision.originalHash && decision.originalHash !== sourceHash) {
+      throw new Error(`Source bytes changed since gate evaluation: ${decision.relativePath}`);
+    }
+
+    fsImpl.mkdirSync(paths.dir, { recursive: true });
+    let wroteArticle = false;
+    if (!fsImpl.existsSync(paths.articlePath)
+        || computeSha256(fsImpl.readFileSync(paths.articlePath)) !== sourceHash) {
+      fsImpl.writeFileSync(paths.articlePath, sourceBytes);
+      wroteArticle = true;
+    }
+
+    const record = buildQueueRecord(decision, {
+      queuedAt: now(),
+      queuePath: paths.relativeArticlePath,
+      recordPath: paths.relativeRecordPath,
+    });
+    record.originalHash = sourceHash;
+    const serialized = `${JSON.stringify(record, null, 2)}\n`;
+    let wroteRecord = false;
+    if (!fsImpl.existsSync(paths.recordPath)
+        || fsImpl.readFileSync(paths.recordPath, 'utf8') !== serialized) {
+      fsImpl.writeFileSync(paths.recordPath, serialized, 'utf8');
+      wroteRecord = true;
+    }
+    entries.push({ ...record, wroteArticle, wroteRecord });
+  }
+  return { queued: entries.length, entries };
+}
