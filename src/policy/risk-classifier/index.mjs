@@ -140,3 +140,74 @@ export function normalizeForDetection(text) {
   const compact = normalized.replace(/[^\p{L}\p{N}]/gu, '');
   return { normalized, compact };
 }
+
+function requireText(value, label) {
+  if (value === undefined || value === null) return '';
+  if (typeof value !== 'string') {
+    throw new RiskPolicyError(`${label} must be a string`, { field: label });
+  }
+  return value;
+}
+
+/**
+ * Classify an article using the shared risk rule catalog.
+ * @param {{ title?: string, body?: string }} input
+ * @returns {{
+ *   riskLevel: 'high'|'medium'|'low',
+ *   score: number,
+ *   requiresReview: boolean,
+ *   matchedRules: Array<{ id: string, level: 'high'|'medium', field: string, evidence: string, description: string, weight: number }>,
+ *   ruleIds: string[],
+ * }}
+ */
+export function classifyRisk(input = {}) {
+  if (!input || typeof input !== 'object' || Array.isArray(input)) {
+    throw new RiskPolicyError('Classification input must be an object');
+  }
+  const title = requireText(input.title, 'title');
+  const body = requireText(input.body, 'body');
+  const fields = {
+    title: normalizeForDetection(title),
+    body: normalizeForDetection(body),
+  };
+
+  const matchedRules = [];
+  const seen = new Set();
+  const ruleTotals = new Map();
+  let score = 0;
+  let riskLevel = 'low';
+
+  for (const rule of RISK_RULES) {
+    const targets = rule.field === 'any' ? ['title', 'body'] : [rule.field];
+    for (const field of targets) {
+      const text = fields[field][rule.source];
+      const match = rule.pattern.exec(text);
+      if (!match) continue;
+      const key = `${rule.id}:${field}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      const evidence = match[0].slice(0, MAX_EVIDENCE_LENGTH);
+      matchedRules.push({
+        id: rule.id,
+        level: rule.level,
+        field,
+        evidence,
+        description: rule.description,
+        weight: RISK_WEIGHTS[rule.level],
+      });
+      score += RISK_WEIGHTS[rule.level];
+      if (rule.level === 'high'
+          || (riskLevel === 'low' && rule.level === 'medium')) {
+        riskLevel = rule.level === 'high' ? 'high' : 'medium';
+      }
+    }
+  }
+
+  return {
+    riskLevel,
+    score,
+    requiresReview: REVIEW_REQUIRED_LEVELS.includes(riskLevel),
+    matchedRules,
+    ruleIds: matchedRules.map((rule) => rule.id),
+  };
+}
