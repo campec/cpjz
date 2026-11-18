@@ -122,3 +122,21 @@ export const RISK_RULES = Object.freeze([
     description: 'Commercial promotion or software download callout',
   },
 ]);
+
+/** Clamp matched evidence length so audit reports stay bounded. */
+const MAX_EVIDENCE_LENGTH = 60;
+
+/**
+ * Produce an obfuscation-tolerant projection of a text for rule matching.
+ * @param {string} text
+ * @returns {{ normalized: string, compact: string }}
+ */
+export function normalizeForDetection(text) {
+  const normalized = text
+    .normalize('NFKC')
+    .replace(/[\p{M}\p{Cf}\uFEFF]/gu, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const compact = normalized.replace(/[^\p{L}\p{N}]/gu, '');
+  return { normalized, compact };
+}
