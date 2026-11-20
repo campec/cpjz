@@ -211,3 +211,26 @@ export function classifyRisk(input = {}) {
     ruleIds: matchedRules.map((rule) => rule.id),
   };
 }
+
+/**
+ * Derive the review status for a given risk level.
+ *
+ * High and medium risk always stay `draft` until a human explicitly approves
+ * them; low risk defaults to `reviewed` unless the caller marks it as an
+ * explicitly unreviewed draft.
+ * @param {'high'|'medium'|'low'} riskLevel
+ * @param {{ status?: string }} [options]
+ * @returns {'draft'|'reviewed'|'archived'}
+ */
+export function deriveReviewStatus(riskLevel, options = {}) {
+  if (!RISK_LEVELS.includes(riskLevel)) {
+    throw new RiskPolicyError(`Invalid riskLevel "${String(riskLevel)}"`, {
+      code: CLASSIFIER_ERROR_CODES.INVALID_RISK_LEVEL,
+      field: 'riskLevel',
+    });
+  }
+  if (options?.status === ARCHIVED_STATUS) return ARCHIVED_STATUS;
+  if (REVIEW_REQUIRED_LEVELS.includes(riskLevel)) return REVIEW_PENDING_STATUS;
+  if (options?.status === REVIEW_PENDING_STATUS) return REVIEW_PENDING_STATUS;
+  return PUBLISHABLE_STATUS;
+}
