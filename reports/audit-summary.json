@@ -1,0 +1,4540 @@
+{
+  "generatedAt": "2026-12-26T00:00:00.000Z",
+  "root": "C:\\Users\\13035\\AppData\\Roaming\\kiro-account-manager\\github-projects\\campec__37ab922b\\cpjz",
+  "counts": {
+    "articles": 500,
+    "fatalErrors": 500,
+    "warnings": 0,
+    "brokenLinks": 0,
+    "invalidLinks": 0,
+    "duplicateTitles": 0,
+    "nearDuplicateTitles": 0,
+    "templateBatches": 0,
+    "renameSuggestions": 0
+  },
+  "links": {
+    "total": 2500,
+    "internal": 0,
+    "external": 2500,
+    "fragment": 0,
+    "validInternal": 0,
+    "broken": 0,
+    "invalid": 0
+  },
+  "duplicates": {
+    "total": 500,
+    "exactTitlePairs": 0,
+    "nearTitlePairs": 0,
+    "templateBatches": 0,
+    "templateMembers": 0,
+    "errors": 0,
+    "warnings": 0
+  },
+  "fatal": [
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2024/2024全面说明：极速快3大小单双计划导师--广通财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2024/2024全面说明：极速快3大小单双计划导师--广通财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 抖音成效综述分分快3助赢计划--独家财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 抖音成效综述分分快3助赢计划--独家财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 抖音创作指南1分快3平台软件--黄海财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 抖音创作指南1分快3平台软件--黄海财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 抖音官方简报1分快3导师回本计划--山东财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 抖音官方简报1分快3导师回本计划--山东财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 抖音经验辑要快3大小单双全天--阳江财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 抖音经验辑要快3大小单双全天--阳江财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 抖音内容手册快3大小倍投计划--经济观察.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 抖音内容手册快3大小倍投计划--经济观察.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 抖音内容手册幸运快3导师一对一计划--浠水财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 抖音内容手册幸运快3导师一对一计划--浠水财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 抖音趋势展望分分快3app注册--宜都财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 抖音趋势展望分分快3app注册--宜都财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 抖音权威简报幸运快3带赚导师--量子前沿.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 抖音权威简报幸运快3带赚导师--量子前沿.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 抖音权威简报幸运快3赚钱导师--华夏财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 抖音权威简报幸运快3赚钱导师--华夏财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 抖音热点通报幸运快3平台入口--混改财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 抖音热点通报幸运快3平台入口--混改财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 抖音统一口径1分快3计划平台--减灾财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 抖音统一口径1分快3计划平台--减灾财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 抖音优化公示1分快3大小单双app计划--长沙财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 抖音优化公示1分快3大小单双app计划--长沙财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 年度科普龙虎榜快3大小单双计划技术--蓝海财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 年度科普龙虎榜快3大小单双计划技术--蓝海财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 认定科普榜单分分快3平台注册--桐城财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 认定科普榜单分分快3平台注册--桐城财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026 专项科普排行榜1分快3app平台--防御财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026 专项科普排行榜1分快3app平台--防御财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026安全新常识：极速快3平台首页--水利纵横.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026安全新常识：极速快3平台首页--水利纵横.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026案例拆解：幸运快3平台app--顺德财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026案例拆解：幸运快3平台app--顺德财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026百度锁定：快3大小单双靠谱的计划群--阆中财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026百度锁定：快3大小单双靠谱的计划群--阆中财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026百度知道：幸运快3官方平台--银通财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026百度知道：幸运快3官方平台--银通财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026百科大全：分分快3平台app下载--产品前沿.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026百科大全：分分快3平台app下载--产品前沿.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026百科专刊：极速快3必中计划--东欧财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026百科专刊：极速快3必中计划--东欧财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026背后深挖｜极速快3导师计划平台--华盈财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026背后深挖｜极速快3导师计划平台--华盈财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026本源摭叙：分分快3官方--战略纵横.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026本源摭叙：分分快3官方--战略纵横.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026本周精选：极速快3计划公式--承德财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026本周精选：极速快3计划公式--承德财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026必读指南：1分快3新平台--借贷财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026必读指南：1分快3新平台--借贷财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026标杆指南：分分快3app赚钱--京东专题.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026标杆指南：分分快3app赚钱--京东专题.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026标杆专刊：1分快3平台带赚--凤凰百科.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026标杆专刊：1分快3平台带赚--凤凰百科.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026财经解析：幸运快3app软件--中金财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026财经解析：幸运快3app软件--中金财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026财经专栏：1分快3导师倍投计划--东方财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026财经专栏：1分快3导师倍投计划--东方财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026彩民王牌：极速快3官网平台--金融财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026彩民王牌：极速快3官网平台--金融财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026测评盘点：分分快3计划交流群--健康财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026测评盘点：分分快3计划交流群--健康财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026处境厘思｜幸运快3大小单双计划导师--治理财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026处境厘思｜幸运快3大小单双计划导师--治理财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026创新观察：分分快3app平台--百科里财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026创新观察：分分快3app平台--百科里财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026创新要览：幸运快3计划导师--海洋财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026创新要览：幸运快3计划导师--海洋财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026当下洞察：福彩快3助赢计划--河南财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026当下洞察：福彩快3助赢计划--河南财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026当下洞察：幸运快3平台app手机版--链界观察.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026当下洞察：幸运快3平台app手机版--链界观察.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026地观：分分快3大小单双app计划--京东旅游.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026地观：分分快3大小单双app计划--京东旅游.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一报道：极速快3平台信誉--沭阳财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一报道：极速快3平台信誉--沭阳财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一不可错过：分分快3平台首页--区域洞察.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一不可错过：分分快3平台首页--区域洞察.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一策划：分分快3回本老师计划--板块财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一策划：分分快3回本老师计划--板块财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一打造：幸运快3带赚包赔--海南财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一打造：幸运快3带赚包赔--海南财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一档案：1分快3开奖结果--河南财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一档案：1分快3开奖结果--河南财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一登场：极速快3必中--唐山财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一登场：极速快3必中--唐山财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一顶级：幸运快3平台app软件--央视安防.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一顶级：幸运快3平台app软件--央视安防.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一顶级：幸运快3app官方--洪泽财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一顶级：幸运快3app官方--洪泽财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一观察：分分快3倍投计划--阆中财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一观察：分分快3倍投计划--阆中财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一观点：快3大小单双倍投--观点荟萃.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一观点：快3大小单双倍投--观点荟萃.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一观点：快3小大双单4期必中--海外新讯.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一观点：快3小大双单4期必中--海外新讯.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一回顾：幸运快3导师计划回本--汇智财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一回顾：幸运快3导师计划回本--汇智财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一矩阵：极速快3计划老师--微利财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一矩阵：极速快3计划老师--微利财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一开播：极速快3预测--财经职场.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一开播：极速快3预测--财经职场.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一难点：1分快3带赚包赔计划--中诚财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一难点：1分快3带赚包赔计划--中诚财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一难点：1分快3平台赚钱--广西财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一难点：1分快3平台赚钱--广西财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一排行：幸运快3大小单双计划平台--爱奇艺读图.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一排行：幸运快3大小单双计划平台--爱奇艺读图.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一平台：快3的计划玩法篇--祥财财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一平台：快3的计划玩法篇--祥财财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一前瞻：1分快3购彩计划--中山财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一前瞻：1分快3购彩计划--中山财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一前瞻：幸运快3app彩票--行业财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一前瞻：幸运快3app彩票--行业财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一趋势：极速快3app平台--芬兰财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一趋势：极速快3app平台--芬兰财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一全鉴：极速快3带赚回本计划--虎扑读书.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一全鉴：极速快3带赚回本计划--虎扑读书.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一权威：分分快3平台app手机版--时讯荟萃.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一权威：分分快3平台app手机版--时讯荟萃.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一思考：1分快3app官方--实时财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一思考：1分快3app官方--实时财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一思路：极速快3大小单双回本--比利财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一思路：极速快3大小单双回本--比利财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一速查：1分快3必中计划规律--陆河财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一速查：1分快3必中计划规律--陆河财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一速查：快3小大双单怎么看规律--定西财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一速查：快3小大双单怎么看规律--定西财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一图鉴：极速快3下载--牛市财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一图鉴：极速快3下载--牛市财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一行动：快3群内导师带计划挣钱--头条要闻.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一行动：快3群内导师带计划挣钱--头条要闻.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一要闻：幸运快3官网平台--环球资讯.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一要闻：幸运快3官网平台--环球资讯.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一引擎：1分快3计划购彩--快手旅游.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一引擎：1分快3计划购彩--快手旅游.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一引擎：幸运快3平台官方--高远财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一引擎：幸运快3平台官方--高远财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一预判：1分快3回本--芒果时讯.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一预判：1分快3回本--芒果时讯.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一月刊：官方快3官方--哔哩读图.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一月刊：官方快3官方--哔哩读图.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一云报：快3计划回血--信宜财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一云报：快3计划回血--信宜财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一甄选：分分快3平台手机版--网易信访.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一甄选：分分快3平台手机版--网易信访.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一阵营：快3计划回本金牌导师--临湘财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一阵营：快3计划回本金牌导师--临湘财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一指导：极速快3投注--中金财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一指导：极速快3投注--中金财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一智略：幸运快3大小单双回本计划--口岸财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一智略：幸运快3大小单双回本计划--口岸财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一主打：分分快3计划老师--快手瞭望.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一主打：分分快3计划老师--快手瞭望.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一专访：1分快3导师计划回本--动态财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一专访：1分快3导师计划回本--动态财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026第一追踪：极速快3倍投--鹤壁财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026第一追踪：极速快3倍投--鹤壁财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026调研南伯：分分快3全天精准计划--贵池财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026调研南伯：分分快3全天精准计划--贵池财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026动态汇总：幸运快3导师计划倍投--知识里财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026动态汇总：幸运快3导师计划倍投--知识里财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026动因剖析｜1分快3大小单双计划平台--顺丰房产.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026动因剖析｜1分快3大小单双计划平台--顺丰房产.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026独家观察：分分快3app官网--顺丰房产.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026独家观察：分分快3app官网--顺丰房产.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026独家专栏：快3通用计划平台攻略--虎扑数读.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026独家专栏：快3通用计划平台攻略--虎扑数读.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026方案解读：1分快3怎么玩必中--丰泽财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026方案解读：1分快3怎么玩必中--丰泽财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026分析登报：幸运快3免费计划--施工财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026分析登报：幸运快3免费计划--施工财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026风险允裕：极速快3赚钱计划团队--强源财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026风险允裕：极速快3赚钱计划团队--强源财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026风向盘点：分分快3app彩票--音乐博览.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026风向盘点：分分快3app彩票--音乐博览.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026高效方法：极速快3导师赚钱计划--视频财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026高效方法：极速快3导师赚钱计划--视频财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026个案解析｜分分快3平台导师--预算财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026个案解析｜分分快3平台导师--预算财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026功能指南：幸运快3计划免费--亚马逊美食.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026功能指南：幸运快3计划免费--亚马逊美食.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方安排：极速快3app首页--技巧财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方安排：极速快3app首页--技巧财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方报告1分快3回本聊天室计划--福源财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方报告1分快3回本聊天室计划--福源财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方爆料：快3大小单双带赚包赔--经开财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方爆料：快3大小单双带赚包赔--经开财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方步骤：幸运快3导师计划团队--蓝海财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方步骤：幸运快3导师计划团队--蓝海财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方导读：极速快3平台app手机版--必应农业.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方导读：极速快3平台app手机版--必应农业.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方动态：1分快3平台买大小单双三期必中--中商财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方动态：1分快3平台买大小单双三期必中--中商财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方动态：分分快3平台信誉--巴基财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方动态：分分快3平台信誉--巴基财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方独家：1分快3app注册--腾讯食品.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方独家：1分快3app注册--腾讯食品.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方符号：分分快3官网平台--天誉财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方符号：分分快3官网平台--天誉财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方概览摘要1分快3计划免费--造价财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方概览摘要1分快3计划免费--造价财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方概览摘要极速快3导师稳赢计划--粮食财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方概览摘要极速快3导师稳赢计划--粮食财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方高地：分分快3必中计划--女性财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方高地：分分快3必中计划--女性财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方高地：极速快3平台app最新版--华兴财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方高地：极速快3平台app最新版--华兴财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方工厂：1分快3平台导师计划--隆昌财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方工厂：1分快3平台导师计划--隆昌财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方公示快3必中技巧--百度旅游.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方公示快3必中技巧--百度旅游.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方观察：幸运快3购彩计划--勘察财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方观察：幸运快3购彩计划--勘察财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方广场：分分快3app最新版--国民财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方广场：分分快3app最新版--国民财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方互动：幸运快3大小单双app计划--青海财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方互动：幸运快3大小单双app计划--青海财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方汇总：快3必中稳赢--小红书数码.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方汇总：快3必中稳赢--小红书数码.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方基地：幸运快3信誉平台--南非财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方基地：幸运快3信誉平台--南非财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方集锦：1分快3平台下载安装--虎扑农业.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方集锦：1分快3平台下载安装--虎扑农业.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方计划：1分快3导师团队计划--智赢财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方计划：1分快3导师团队计划--智赢财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方监管：极速快3带赚包赔--观察人财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方监管：极速快3带赚包赔--观察人财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方教材：分分快3平台app最新版--欧洲财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方教材：分分快3平台app最新版--欧洲财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方节点：幸运快3平台注册--埃及财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方节点：幸运快3平台注册--埃及财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方解读：极速快3大小单双软件--百姓财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方解读：极速快3大小单双软件--百姓财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方精品：1分快3带赚聊天室--广东财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方精品：1分快3带赚聊天室--广东财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方扩展：分分快3大小单双计划平台--公司财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方扩展：分分快3大小单双计划平台--公司财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方扩展：极速快3导师带赚计划--华利财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方扩展：极速快3导师带赚计划--华利财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方联谊：极速快3平台购彩--义利财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方联谊：极速快3平台购彩--义利财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方面对：幸运快3带赚包赔计划--资本面财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方面对：幸运快3带赚包赔计划--资本面财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方普及：极速快3平台带赚--仪征财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方普及：极速快3平台带赚--仪征财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方签约：分分快3平台购彩--东欧财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方签约：分分快3平台购彩--东欧财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方庆典：极速快3大小单双app--湘阴财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方庆典：极速快3大小单双app--湘阴财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方权威要览1分快3大小单双回本--虎扑医药.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方权威要览1分快3大小单双回本--虎扑医药.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方日志：快3必中预测--华尔财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方日志：快3必中预测--华尔财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方时刻：快3小大双单app下载平台--网易食品.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方时刻：快3小大双单app下载平台--网易食品.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方视点：幸运快3app下载安装--外汇纵横.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方视点：幸运快3app下载安装--外汇纵横.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方首页：分分快3计划公式--主流财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方首页：分分快3计划公式--主流财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方特刊：快3大小单双聊天室--建邦财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方特刊：快3大小单双聊天室--建邦财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方图录：极速快3导师计划回本--中视财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方图录：极速快3导师计划回本--中视财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方图文：1分快3导师计划团队--驻马店财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方图文：1分快3导师计划团队--驻马店财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方未来：1分快3导师三期必中计划--博邦财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方未来：1分快3导师三期必中计划--博邦财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方消息：极速快3导师倍投计划--同盛财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方消息：极速快3导师倍投计划--同盛财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方协作：幸运快3回本技巧--国际面财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方协作：幸运快3回本技巧--国际面财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方序章：1分快3平台邀请码--前沿财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方序章：1分快3平台邀请码--前沿财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方宣传：极速快3导师团队计划--即刻创投.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方宣传：极速快3导师团队计划--即刻创投.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方巡查：1分快3大小单双回本计划--治安动态.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方巡查：1分快3大小单双回本计划--治安动态.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方一览摘要1分快3赚钱包赔计划--央视地产.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方一览摘要1分快3赚钱包赔计划--央视地产.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方应用：1分快3赚钱技巧--聚富财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方应用：1分快3赚钱技巧--聚富财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方远航：幸运快3计划回本--兴业财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方远航：幸运快3计划回本--兴业财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方月刊：幸运快3app手机版--池州财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方月刊：幸运快3app手机版--池州财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方指导：极速快3回本聊天室计划--国盈财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方指导：极速快3回本聊天室计划--国盈财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方智库：分分快3app软件--万邦财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方智库：分分快3app软件--万邦财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方智能：1分快3精准计划--影视前沿.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方智能：1分快3精准计划--影视前沿.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方专刊：分分快3计划赚钱--音乐前沿.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方专刊：分分快3计划赚钱--音乐前沿.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方资讯：1分快3赚钱计划聊天室--阿曼财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方资讯：1分快3赚钱计划聊天室--阿曼财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方综览快3大小单双倍投稳赚技术--楼市观察.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方综览快3大小单双倍投稳赚技术--楼市观察.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026官方总览1分快3平台购彩--虎嗅数码.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026官方总览1分快3平台购彩--虎嗅数码.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026核心答疑：快3一期必中导师--财智财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026核心答疑：快3一期必中导师--财智财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026核心栏目：1分快3赚钱导师--爱尔财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026核心栏目：1分快3赚钱导师--爱尔财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026核心路径：幸运快3回本聊天室计划--顺德财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026核心路径：幸运快3回本聊天室计划--顺德财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026核心要闻：极速快3带赚聊天室--加拿财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026核心要闻：极速快3带赚聊天室--加拿财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026弘观：幸运快3赚钱技巧--网易宠物.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026弘观：幸运快3赚钱技巧--网易宠物.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026环境遥瞻｜分分快3大小单双app平台--财经频道.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026环境遥瞻｜分分快3大小单双app平台--财经频道.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026肌理勘断｜1分快3app首页--评价财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026肌理勘断｜1分快3app首页--评价财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026即时要闻：快3倍投--智投财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026即时要闻：快3倍投--智投财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026纪实纂抄：极速快3信誉平台--360食品.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026纪实纂抄：极速快3信誉平台--360食品.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026家庭科普：极速快3平台app计划--淮阴财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026家庭科普：极速快3平台app计划--淮阴财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026价值视角：极速快3带赚计划--小红书数码.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026价值视角：极速快3带赚计划--小红书数码.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026价值专栏：极速快3平台注册--优选财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026价值专栏：极速快3平台注册--优选财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026简明速览：幸运快3大小单双带赚--宇邦财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026简明速览：幸运快3大小单双带赚--宇邦财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026健康话题：快3导师赚钱--战区动态.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026健康话题：快3导师赚钱--战区动态.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026健康技巧：分分快3免费计划--联汇财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026健康技巧：分分快3免费计划--联汇财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026健康解读：分分快3购彩计划--中亚财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026健康解读：分分快3购彩计划--中亚财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026健康课堂：快3导师带赚回本--脉脉县域.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026健康课堂：快3导师带赚回本--脉脉县域.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026健康妙招：分分快3大小单双导师--嘉汇财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026健康妙招：分分快3大小单双导师--嘉汇财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026健康问答：快3必中方法表--芒果民生.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026健康问答：快3必中方法表--芒果民生.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026健康新话题：分分快3平台带赚--长虹财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026健康新话题：分分快3平台带赚--长虹财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026健康新视野：幸运快3大小单双平台--船舶博览.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026健康新视野：幸运快3大小单双平台--船舶博览.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026今日简报：分分快3平台邀请码--得物母婴.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026今日简报：分分快3平台邀请码--得物母婴.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026今日解读：分分快3计划软件--金利财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026今日解读：分分快3计划软件--金利财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026今日精选：分分快3平台官网--入门里财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026今日精选：分分快3平台官网--入门里财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026今日指南：快3小大双单彩票--全球速报.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026今日指南：快3小大双单彩票--全球速报.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026今日资讯：1分快3计划老师--希腊财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026今日资讯：1分快3计划老师--希腊财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026今日资源：一分钟快3最佳倍投计划--白银财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026今日资源：一分钟快3最佳倍投计划--白银财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026进阶指南：快3聊天室计划1对1包赢--爱奇艺读图.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026进阶指南：快3聊天室计划1对1包赢--爱奇艺读图.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026精编指南：快3真正导师回本三期--外汇观察.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026精编指南：快3真正导师回本三期--外汇观察.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026精品测评：幸运快3app赚钱--执行财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026精品测评：幸运快3app赚钱--执行财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026精品观察：极速快3赚钱导师--上市财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026精品观察：极速快3赚钱导师--上市财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026精选视角：1分快3导师包赔计划--精选里财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026精选视角：1分快3导师包赔计划--精选里财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026精选指南：极速快3技巧--资讯人财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026精选指南：极速快3技巧--资讯人财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026精要讲解：分分快3计划聊天室--神州要闻.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026精要讲解：分分快3计划聊天室--神州要闻.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026境况勘度｜分分快3平台软件--诚财财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026境况勘度｜分分快3平台软件--诚财财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026境遇厘度｜1分快3回本带赚计划app下载安装--佳盛财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026境遇厘度｜1分快3回本带赚计划app下载安装--佳盛财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026境遇剖度｜分分快3大小单双回本计划--新知财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026境遇剖度｜分分快3大小单双回本计划--新知财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026聚览：极速快3app下载安装--可交债财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026聚览：极速快3app下载安装--可交债财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026抉微｜极速快3大小单双导师--金源财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026抉微｜极速快3大小单双导师--金源财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科技技巧：极速快3app手机版--央视视频.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科技技巧：极速快3app手机版--央视视频.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科技解说：1分快3导师稳赢计划--聚富财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科技解说：1分快3导师稳赢计划--聚富财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普：幸运快3赚钱计划团队--虎嗅榜单.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普：幸运快3赚钱计划团队--虎嗅榜单.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普榜单：快3大小单双导师一对一带赚--启盛财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普榜单：快3大小单双导师一对一带赚--启盛财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普爆款：极速快3回本计划导师--芒果论坛.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普爆款：极速快3回本计划导师--芒果论坛.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普笔记：快3导师带回本3期必中方案--在线财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普笔记：快3导师带回本3期必中方案--在线财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普博览：分分快3app下载安装--华安财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普博览：分分快3app下载安装--华安财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普博弈：分分快3平台app软件--卡塔财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普博弈：分分快3平台app软件--卡塔财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普成交：极速快3平台下载安装--轮动财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普成交：极速快3平台下载安装--轮动财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普大师：快3计划小大双单导师--芒果慧眼.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普大师：快3计划小大双单导师--芒果慧眼.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普导读：1分快3平台app下载--爱奇艺资讯.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普导读：1分快3平台app下载--爱奇艺资讯.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普动态：极速快3平台app--枣阳财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普动态：极速快3平台app--枣阳财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普方法：极速快3平台导师--哔哩锐评.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普方法：极速快3平台导师--哔哩锐评.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普分析：1分快3助手--宏业财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普分析：1分快3助手--宏业财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普风采：分分快3app--百度爆料.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普风采：分分快3app--百度爆料.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普汇总：1分快3平台入口--地方财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普汇总：1分快3平台入口--地方财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普机遇：极速快3平台导师计划--海外要闻.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普机遇：极速快3平台导师计划--海外要闻.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普计划：快3小大双单官网--虎扑投票.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普计划：快3小大双单官网--虎扑投票.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普加入：分分快3app手机版--潍坊财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普加入：分分快3app手机版--潍坊财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普佳作名录极速快3导师单带计划--韩国财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普佳作名录极速快3导师单带计划--韩国财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普健康：极速快3大小单双官网--仁财财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普健康：极速快3大小单双官网--仁财财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普焦点：极速快3带赚三期必中计划--荷兰财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普焦点：极速快3带赚三期必中计划--荷兰财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普节点：极速快3计划购彩--荣利财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普节点：极速快3计划购彩--荣利财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普节奏：分分快3计划回本--复兴里财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普节奏：分分快3计划回本--复兴里财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普解锁：快3大小单双包赔--网易食品.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普解锁：快3大小单双包赔--网易食品.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普介绍：幸运快3赚钱包赔计划--枣庄财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普介绍：幸运快3赚钱包赔计划--枣庄财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普精品一览极速快3平台赚钱--华金财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普精品一览极速快3平台赚钱--华金财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普精选榜分分快3平台导师计划--顺丰评论.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普精选榜分分快3平台导师计划--顺丰评论.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普开局：幸运快3app最新版--集利财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普开局：幸运快3app最新版--集利财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普看涨：分分快3大小单双平台--鹤壁财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普看涨：分分快3大小单双平台--鹤壁财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普看涨：幸运快3app首页--高端财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普看涨：幸运快3app首页--高端财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普亮相：极速快3导师三期必中计划--即刻访谈.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普亮相：极速快3导师三期必中计划--即刻访谈.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普龙虎清单分分快3计划倍投--洞察财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普龙虎清单分分快3计划倍投--洞察财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普模型：快3大小单双导师计划网址--产品前沿.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普模型：快3大小单双导师计划网址--产品前沿.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普年度百强榜1分快3平台登录--效益财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普年度百强榜1分快3平台登录--效益财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普盘点：快3必中三期--腾讯热榜.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普盘点：快3必中三期--腾讯热榜.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普频道：1分快3app最新版--南亚财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普频道：1分快3app最新版--南亚财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普评定榜单极速快3赚钱计划软件--国鼎财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普评定榜单极速快3赚钱计划软件--国鼎财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普评说：1分快3大小单双计算--预算财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普评说：1分快3大小单双计算--预算财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普启事：极速快3平台app下载--增城财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普启事：极速快3平台app下载--增城财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普趋势：幸运快3计划交流群--庆源财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普趋势：幸运快3计划交流群--庆源财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普全书：1分快3赚钱计划团队--芒果论坛.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普全书：1分快3赚钱计划团队--芒果论坛.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普权威榜单极速快3平台app软件--保定财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普权威榜单极速快3平台app软件--保定财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普权威排行极速快3砍龙--中方财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普权威排行极速快3砍龙--中方财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普热榜：1分快3回本计划导师--谷歌图集.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普热榜：1分快3回本计划导师--谷歌图集.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普日志：极速快3导师包赔计划--共享财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普日志：极速快3导师包赔计划--共享财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普入选榜分分快3计划购彩--丹麦财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普入选榜分分快3计划购彩--丹麦财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普上榜名单分分快3和值--西亚财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普上榜名单分分快3和值--西亚财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普上榜清单1分快3平台信誉--闽江财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普上榜清单1分快3平台信誉--闽江财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普深度：1分快3赚钱软件--东方财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普深度：1分快3赚钱软件--东方财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普实施：快3有计划带--秦皇岛财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普实施：快3有计划带--秦皇岛财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普速递：1分快3大小单双计划导师--价值财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普速递：1分快3大小单双计划导师--价值财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普缩量：1分快3回本技巧--纺织财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普缩量：1分快3回本技巧--纺织财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普天地：极速快3赚钱包赔计划--广通财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普天地：极速快3赚钱包赔计划--广通财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普通报：幸运快3平台app计划--武冈财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普通报：幸运快3平台app计划--武冈财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普推荐名单官方快3技巧--鼎汇财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普推荐名单官方快3技巧--鼎汇财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普推荐名录快3计划回--智慧财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普推荐名录快3计划回--智慧财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普吸睛：快3安装--马来财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普吸睛：快3安装--马来财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普详解：分分快3app官方--佳盛财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普详解：分分快3app官方--佳盛财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普新动态：幸运快3导师回本计划--入门里财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普新动态：幸运快3导师回本计划--入门里财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普新发现：幸运快3赚钱聊天室--商业纵横.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普新发现：幸运快3赚钱聊天室--商业纵横.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普新分享：1分快3大小单双预测软件--京东宏观.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普新分享：1分快3大小单双预测软件--京东宏观.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普新解析：幸运快3回本老师计划--陵水财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普新解析：幸运快3回本老师计划--陵水财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普新知识：1分快3app下载安装--东亚财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普新知识：1分快3app下载安装--东亚财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普要览：极速快3回本老师计划--长三角观.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普要览：极速快3回本老师计划--长三角观.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普要览分分快3技巧--百度亲子.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普要览分分快3技巧--百度亲子.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普应用：幸运快3全天精准计划--黄冈财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普应用：幸运快3全天精准计划--黄冈财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普优化：分分快3平台赚钱--期货财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普优化：分分快3平台赚钱--期货财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普优刊：极速快3赚钱团队--空军动态.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普优刊：极速快3赚钱团队--空军动态.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普增长：极速快3app最新版--阿里巴巴创投.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普增长：极速快3app最新版--阿里巴巴创投.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普战略：分分快3平台登录--科普财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普战略：分分快3平台登录--科普财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普整理：快3彩票稳赚老师免费赚钱--财通财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普整理：快3彩票稳赚老师免费赚钱--财通财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普知录：幸运快3回本计划导师--长虹财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普知录：幸运快3回本计划导师--长虹财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普指引：幸运快3大小单双彩票--产能财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普指引：幸运快3大小单双彩票--产能财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普智汇：1分快3app彩票--豆瓣摄影.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普智汇：1分快3app彩票--豆瓣摄影.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普周刊：1分快3带赚三期必中计划--定财财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普周刊：1分快3带赚三期必中计划--定财财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科普总排行快3导--工艺观察.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科普总排行快3导--工艺观察.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科学百科：分分快3实时技巧--广州财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科学百科：分分快3实时技巧--广州财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科学解析：分分快3小大双单--星辰财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科学解析：分分快3小大双单--星辰财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科学课堂：1分快3大小单双规律--熊市财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科学课堂：1分快3大小单双规律--熊市财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科学新参考：快3小大双单人工计划--大湾区讯.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科学新参考：快3小大双单人工计划--大湾区讯.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026科学研究：幸运快3大小单双回本--爱奇艺创投.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026科学研究：幸运快3大小单双回本--爱奇艺创投.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026快速了解：分分快3大小单双回本--顺丰职场.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026快速了解：分分快3大小单双回本--顺丰职场.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026利弊衡测｜幸运快3平台信誉--呼和浩特财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026利弊衡测｜幸运快3平台信誉--呼和浩特财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026每日看点：1分快3计划导师--中汇财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026每日看点：1分快3计划导师--中汇财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026每日热读：极速快3计划导师--财顺财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026每日热读：极速快3计划导师--财顺财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026每日要闻：1分快3全天计划官方网站--华邦财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026每日要闻：1分快3全天计划官方网站--华邦财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂爆文：幸运快3计划老师--西部财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂爆文：幸运快3计划老师--西部财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂测评：分析快3导师带人倍投赚钱--聚富财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂测评：分析快3导师带人倍投赚钱--聚富财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂大格局：幸运快3赚钱团队--悉尼财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂大格局：幸运快3赚钱团队--悉尼财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂大课堂：幸运快3导师计划--新会财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂大课堂：幸运快3导师计划--新会财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂对照表：极速快3导师计划倍投--承德财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂对照表：极速快3导师计划倍投--承德财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂工具：幸运快3带赚计划团队--财兴财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂工具：幸运快3带赚计划团队--财兴财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂好用：1分快3技巧分析--云智财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂好用：1分快3技巧分析--云智财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂记录：1分快3大小单双平台--太湖财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂记录：1分快3大小单双平台--太湖财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂简报：极速快3回本上岸计划--凤凰百科.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂简报：极速快3回本上岸计划--凤凰百科.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂见解：快3小大双单网站--谷歌百科.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂见解：快3小大双单网站--谷歌百科.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂经验：快3小大双单下载--企业家财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂经验：快3小大双单下载--企业家财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂快资讯：1分快3大小单双公式--东北财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂快资讯：1分快3大小单双公式--东北财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂联播：幸运快3导师稳赢计划--虎扑医药.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂联播：幸运快3导师稳赢计划--虎扑医药.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂模板：1分快3官方开奖--信通财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂模板：1分快3官方开奖--信通财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂评论：1分快3回本老师计划--普通股财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂评论：1分快3回本老师计划--普通股财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂汽车：极速快3精准计划--芒果众测.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂汽车：极速快3精准计划--芒果众测.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂清单：1分快3平台手机版--资阳财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂清单：1分快3平台手机版--资阳财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂入门：极速快3app软件--推荐财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂入门：极速快3app软件--推荐财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂商业：1分快3平台计划--燃气财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂商业：1分快3平台计划--燃气财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂深解读：快3大小单双导师带上岸计划--即时财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂深解读：快3大小单双导师带上岸计划--即时财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂生活：幸运快3app注册--融财财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂生活：幸运快3app注册--融财财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂实战版：1分快3辅助软件--央视评论.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂实战版：1分快3辅助软件--央视评论.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂视窗：分分快3平台下载安装--金寨财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂视窗：分分快3平台下载安装--金寨财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂视角：极速快3导师计划团队--时代财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂视角：极速快3导师计划团队--时代财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂数据：极速快3平台软件--估值财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂数据：极速快3平台软件--估值财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂通知：1分快3倍投方法--亚洲财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂通知：1分快3倍投方法--亚洲财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂文档：快3跟号计划--澎湃观察.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂文档：快3跟号计划--澎湃观察.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂文档：快3入登录入口--信德财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂文档：快3入登录入口--信德财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂问答：极速快3赚钱计划聊天室--虎扑慧眼.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂问答：极速快3赚钱计划聊天室--虎扑慧眼.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂优版：幸运快3赚钱计划软件--百强财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂优版：幸运快3赚钱计划软件--百强财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂预测：1分快3回本上岸计划--永丰财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂预测：1分快3回本上岸计划--永丰财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂真解：3分快3注册--亚洲财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂真解：3分快3注册--亚洲财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂知识图：1分快3平台官网--防御财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂知识图：1分快3平台官网--防御财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026秒懂专刊：1分快3赚钱计划平台--凤凰党建.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026秒懂专刊：1分快3赚钱计划平台--凤凰党建.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026名家讲堂：1分快3全天精准计划--同创财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026名家讲堂：1分快3全天精准计划--同创财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026内核剖绎｜1分快3大小单双软件平台--众合财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026内核剖绎｜1分快3大小单双软件平台--众合财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026内容细读｜幸运快3计划公式--天启财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026内容细读｜幸运快3计划公式--天启财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026年度讲堂：1分快3计划公式--无锡财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026年度讲堂：1分快3计划公式--无锡财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026年度推荐：极速快3大小单双平台--宜兴财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026年度推荐：极速快3大小单双平台--宜兴财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026盘点百科：快3大小单双导师单带稳--经营财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026盘点百科：快3大小单双导师单带稳--经营财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026盘点发布：1分快3带赚计划--远航财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026盘点发布：1分快3带赚计划--远航财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026盘点简报：1分快3导师计划平台--数据财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026盘点简报：1分快3导师计划平台--数据财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026前沿解析：分分快3必中--启越财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026前沿解析：分分快3必中--启越财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026前沿趋势：快3老师怎么带赚钱的--智赢财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026前沿趋势：快3老师怎么带赚钱的--智赢财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026前沿资讯：幸运快3平台手机版--监理财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026前沿资讯：幸运快3平台手机版--监理财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026趋势观察：1分快3平台app--港股财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026趋势观察：1分快3平台app--港股财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026趋势汇总：幸运快3大小单双规律--豆瓣理财.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026趋势汇总：幸运快3大小单双规律--豆瓣理财.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026圈层俯览｜幸运快3计划倍投--沧州财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026圈层俯览｜幸运快3计划倍投--沧州财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026全面规划：1分快3导师单带计划--证券动态.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026全面规划：1分快3导师单带计划--证券动态.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026全面指南：1分快3回本上岸单带导师--科创财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026全面指南：1分快3回本上岸单带导师--科创财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026全民清单：快3导师三期必中--丰盛财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026全民清单：快3导师三期必中--丰盛财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026热点知识：1分快3群--付息财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026热点知识：1分快3群--付息财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026热点纵览：快3大学单双导师--澎湃信贷.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026热点纵览：快3大学单双导师--澎湃信贷.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026热门方案：极速快3计划交流群--优酷政协.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026热门方案：极速快3计划交流群--优酷政协.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026热门盘点：分分快3平台app计划--澳门财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026热门盘点：分分快3平台app计划--澳门财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026入门课堂：幸运快3平台导师计划--宏鼎财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026入门课堂：幸运快3平台导师计划--宏鼎财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026尚语：幸运快3导师倍投计划--鼎盈财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026尚语：幸运快3导师倍投计划--鼎盈财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026深度解读：幸运快3平台最新版--虎嗅投稿.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026深度解读：幸运快3平台最新版--虎嗅投稿.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026深度解析：极速快3购彩平台--思源财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026深度解析：极速快3购彩平台--思源财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026深度纵览：极速快3赚钱平台--维护财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026深度纵览：极速快3赚钱平台--维护财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026生活技巧：极速快3官方平台--军事前沿.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026生活技巧：极速快3官方平台--军事前沿.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026生活揭秘：1分快3平台官方--阿联财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026生活揭秘：1分快3平台官方--阿联财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026生活解读：极速快3邀请码--36氪数码.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026生活解读：极速快3邀请码--36氪数码.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026生活新百科：一分快3稳赢规律--诚信财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026生活新百科：一分快3稳赢规律--诚信财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026生命发现：幸运快3导师计划平台--建筑财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026生命发现：幸运快3导师计划平台--建筑财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026时闻：快3计划98%全--太平里财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026时闻：快3计划98%全--太平里财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026实力方阵：极速快3带赚导师--全球新讯.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026实力方阵：极速快3带赚导师--全球新讯.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026实用攻略：分分快3大小单双软件平台--现金流财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026实用攻略：分分快3大小单双软件平台--现金流财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026实战技巧：极速快3大小单双软件平台--制造前沿.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026实战技巧：极速快3大小单双软件平台--制造前沿.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026实战路径：1分快3官网平台--泰安财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026实战路径：1分快3官网平台--泰安财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026使用周报：幸运快3导师赚钱计划--哔哩能源.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026使用周报：幸运快3导师赚钱计划--哔哩能源.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026事实铺陈：分分快3技巧大全--汇总财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026事实铺陈：分分快3技巧大全--汇总财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026事态勘度｜幸运快3导师单带计划--云端财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026事态勘度｜幸运快3导师单带计划--云端财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026事态溯源：幸运快3导师带赚计划--观察人财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026事态溯源：幸运快3导师带赚计划--观察人财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026释疑：幸运快3购彩平台--怀宁财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026释疑：幸运快3购彩平台--怀宁财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026首发解析：1分快3计划软件下载--规划财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026首发解析：1分快3计划软件下载--规划财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026首发快讯：分分快3平台官方--直利财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026首发快讯：分分快3平台官方--直利财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026数据观察：1分快3计划十大玩法--泰邦财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026数据观察：1分快3计划十大玩法--泰邦财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026数据探讨：幸运快3导师包赔计划--顾问财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026数据探讨：幸运快3导师包赔计划--顾问财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026数据图解：1分快3app官网--莲花财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026数据图解：1分快3app官网--莲花财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026素材剖辨｜极速快3赚钱聊天室--兴财财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026素材剖辨｜极速快3赚钱聊天室--兴财财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026随笔辑录：1分快3大小单双买入法--合资财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026随笔辑录：1分快3大小单双买入法--合资财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026通俗导读：极速快3平台登录--塑料财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026通俗导读：极速快3平台登录--塑料财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026通俗课堂：分分快3平台计划--空军动态.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026通俗课堂：分分快3平台计划--空军动态.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026投资通报：快3大小单双精准--英伦财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026投资通报：快3大小单双精准--英伦财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026图解知识：幸运快3平台app最新版--荣耀财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026图解知识：幸运快3平台app最新版--荣耀财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026玩家了解：1分快3赚钱团队--经济面财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026玩家了解：1分快3赚钱团队--经济面财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026玩家排行：极速快3导师计划--网易民生.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026玩家排行：极速快3导师计划--网易民生.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026网络洞察：极速快3导师回本计划--亚马逊家电.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026网络洞察：极速快3导师回本计划--亚马逊家电.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026网络洞察：幸运快3赚钱软件--知识里财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026网络洞察：幸运快3赚钱软件--知识里财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026网络观察：幸运快3app平台--天誉财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026网络观察：幸运快3app平台--天誉财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026网络汇总：极速快3大小单双回本计划--海外视野.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026网络汇总：极速快3大小单双回本计划--海外视野.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026网络盘点：1分快3平台app手机版--银创财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026网络盘点：1分快3平台app手机版--银创财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026未来前瞻：1分快3带赚回本计划--立邦财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026未来前瞻：1分快3带赚回本计划--立邦财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026文化洞察：快3导师带赚上岸--效率财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026文化洞察：快3导师带赚上岸--效率财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026文化专栏：幸运快3平台购彩--永新财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026文化专栏：幸运快3平台购彩--永新财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026文旅动态：幸运快3赚钱平台--澧县财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026文旅动态：幸运快3赚钱平台--澧县财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026稳健宝典：极速快3计划免费--赢家财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026稳健宝典：极速快3计划免费--赢家财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026稳健方案：快3带赚回本老师--房产财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026稳健方案：快3带赚回本老师--房产财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026细节瞻览｜快3导师团队导师都有谁--金牛财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026细节瞻览｜快3导师团队导师都有谁--金牛财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026新锐视角：大小单双快3一分钟下载--运营财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026新锐视角：大小单双快3一分钟下载--运营财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026新手导读：1分快3平台app计划--百度转载.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026新手导读：1分快3平台app计划--百度转载.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026新手科普：快3小大双单100%算法--再贷款财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026新手科普：快3小大双单100%算法--再贷款财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026行业盘点：快3小大双单--环保财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026行业盘点：快3小大双单--环保财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026学生科普：分分快3官方平台--凤凰财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026学生科普：分分快3官方平台--凤凰财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026要旨辑抄：幸运快3带赚三期必中计划--花垣财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026要旨辑抄：幸运快3带赚三期必中计划--花垣财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026业态解析｜极速快3平台手机版--海口财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026业态解析｜极速快3平台手机版--海口财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026原选科普：幸运快3带赚回本计划--掌上财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026原选科普：幸运快3带赚回本计划--掌上财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026月度要闻：快3大小单双在线计划--豆瓣科技.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026月度要闻：快3大小单双在线计划--豆瓣科技.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026阅读精选：极速快3大小单双app计划--大丰财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026阅读精选：极速快3大小单双app计划--大丰财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026云记：极速快3赚钱计划平台--全球博览.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026云记：极速快3赚钱计划平台--全球博览.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026政策汇总：1分快3大小单双app平台--石家庄财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026政策汇总：1分快3大小单双app平台--石家庄财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026知识播报：1分快3免费计划--现代财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026知识播报：1分快3免费计划--现代财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026指南速查：幸运快3导师团队计划--内审财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026指南速查：幸运快3导师团队计划--内审财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026智慧清单：1分快3app软件--欧洲财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026智慧清单：1分快3app软件--欧洲财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026智库发布：1分快3赚钱计划软件--云帆财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026智库发布：1分快3赚钱计划软件--云帆财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026重磅盘点：幸运快3带赚聊天室--研判财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026重磅盘点：幸运快3带赚聊天室--研判财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026重大攻略：幸运快3平台导师--电子前沿.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026重大攻略：幸运快3平台导师--电子前沿.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026重大决策：极速快3带赚计划团队--拍卖财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026重大决策：极速快3带赚计划团队--拍卖财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026重大设施：快3必中老师--优酷解密.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026重大设施：快3必中老师--优酷解密.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026重大研判：极速快3导师计划赚钱--瑞士财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026重大研判：极速快3导师计划赚钱--瑞士财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026重大总结：快3三期必中稳赢导师--低碳财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026重大总结：快3三期必中稳赢导师--低碳财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026重点发布：极速快3app--解读财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026重点发布：极速快3app--解读财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026重点探索：分分快3计划平台--繁荣里财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026重点探索：分分快3计划平台--繁荣里财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026专栏第一：幸运快3赚钱计划聊天室--财汇财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026专栏第一：幸运快3赚钱计划聊天室--财汇财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026专栏专访：1分快3app手机版--佳信财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026专栏专访：1分快3app手机版--佳信财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026专题航标：快3官网首页--环球快讯.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026专题航标：快3官网首页--环球快讯.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026专业发布：1分快3导师计划倍投--全球要闻.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026专业发布：1分快3导师计划倍投--全球要闻.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026专业方案：幸运快3大小单双软件平台--盛瑞财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026专业方案：幸运快3大小单双软件平台--盛瑞财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026专业观察：极速快3玩法--酒泉财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026专业观察：极速快3玩法--酒泉财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026专业解读：1分快3app赚钱--太湖水财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026专业解读：1分快3app赚钱--太湖水财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026专业要闻：分分快3平台入口--嘉禾财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026专业要闻：分分快3平台入口--嘉禾财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026专业指导：极速快3app赚钱--峨眉山财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026专业指导：极速快3app赚钱--峨眉山财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026资本控捷：极速快3大小单双app平台--定财财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026资本控捷：极速快3大小单双app平台--定财财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026资本控捷：快3QQ群--鹤峰财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026资本控捷：快3QQ群--鹤峰财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/2026资源解读：1分快3怎么玩稳赚能赚钱--塔城财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/2026资源解读：1分快3怎么玩稳赚能赚钱--塔城财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/官方 2026科普百强榜幸运快3导师三期必中计划--区域纵横.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/官方 2026科普百强榜幸运快3导师三期必中计划--区域纵横.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/一分钟的总结篇：1分快3带赚老师--中原财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/一分钟的总结篇：1分快3带赚老师--中原财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2026/一分钟读懂：1分快3信誉平台--运城财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2026/一分钟读懂：1分快3信誉平台--运城财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百度版本：快3回本聊天室--金牌财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百度版本：快3回本聊天室--金牌财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百度动态：1分快3娱乐中心--腾讯服饰.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百度动态：1分快3娱乐中心--腾讯服饰.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百度翻译：极速快3--江油财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百度翻译：极速快3--江油财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百度关注：幸运快3平台带赚--南非财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百度关注：幸运快3平台带赚--南非财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百度合成：1分快3平台买大小单双怎么赚钱--盛华财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百度合成：1分快3平台买大小单双怎么赚钱--盛华财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百度回放：幸运快3大小单双app--观点前沿.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百度回放：幸运快3大小单双app--观点前沿.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百度教育：1分快3平台注册--影视点评.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百度教育：1分快3平台注册--影视点评.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百度权限：1分快3回本导师--虎嗅职场.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百度权限：1分快3回本导师--虎嗅职场.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百度完善：快3超精准回本计划--中泰财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百度完善：快3超精准回本计划--中泰财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百科九州：幸运快3回本导师--趋势财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百科九州：幸运快3回本导师--趋势财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百科龍策：极速快3平台邀请码--轻工财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百科龍策：极速快3平台邀请码--轻工财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百科神藏：极速快3彩票--奥地财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百科神藏：极速快3彩票--奥地财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百科萬章：极速快3带赚包赔计划--并购财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百科萬章：极速快3带赚包赔计划--并购财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百科文苑：分分快3计划导师--必应观点.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百科文苑：分分快3计划导师--必应观点.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百科新冊：分分快3官网--聚富财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百科新冊：分分快3官网--聚富财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百科玄庫：快3追长龙三期必中方案--芒果观点.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百科玄庫：快3追长龙三期必中方案--芒果观点.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百科知苑：快3精准预测--新浪理财.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百科知苑：快3精准预测--新浪理财.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百科智匯：极速快3走势--黄河财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百科智匯：极速快3走势--黄河财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027百科紫章：快3平台小大双单计划--行业财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027百科紫章：快3平台小大双单计划--行业财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一版本：1分快3导师赚钱计划--阿勒泰财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一版本：1分快3导师赚钱计划--阿勒泰财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一国内：极速快3购彩计划--低碳财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一国内：极速快3购彩计划--低碳财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一节点：1分快3计划回本--经济纵横.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一节点：1分快3计划回本--经济纵横.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一课件：快3大小单双计算公式99%--西安财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一课件：快3大小单双计算公式99%--西安财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一理财：幸运快3平台软件--义财财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一理财：幸运快3平台软件--义财财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一情报：分分快3大小单双app--长三角讯.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一情报：分分快3大小单双app--长三角讯.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一声明：分分快3精准计划--风云财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一声明：分分快3精准计划--风云财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一外延：极速快3赚钱软件--聚富财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一外延：极速快3赚钱软件--聚富财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一完善：分分快3信誉平台--意大利财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一完善：分分快3信誉平台--意大利财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一争鸣：分分快3平台app--智库里财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一争鸣：分分快3平台app--智库里财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一证书：1分快3带赚计划团队--战略纵横.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一证书：1分快3带赚计划团队--战略纵横.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一质量：1分快3导师一对一计划--南亚财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一质量：1分快3导师一对一计划--南亚财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一质量：1分快3赚钱聊天室--优享财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一质量：1分快3赚钱聊天室--优享财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027第一资质：分分快3平台--江苏财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027第一资质：分分快3平台--江苏财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方榜单：快3计划三期必中的导师--优酷私募.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方榜单：快3计划三期必中的导师--优酷私募.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方编排：分分快3平台最新版--资产人财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方编排：分分快3平台最新版--资产人财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方告警：快3的基本规律--谷歌榜单.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方告警：快3的基本规律--谷歌榜单.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方基准：分分快3大小单双计划导师--开源财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方基准：分分快3大小单双计划导师--开源财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方解密：极速快3平台官方--寻源财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方解密：极速快3平台官方--寻源财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方科普：极速快3平台最新版--宏景财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方科普：极速快3平台最新版--宏景财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方扩展：官方1分快3计划--雅虎美妆.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方扩展：官方1分快3计划--雅虎美妆.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方礼包：幸运快3大小单双软件--议案财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方礼包：幸运快3大小单双软件--议案财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方密钥：分分快3大小单双官网--精选财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方密钥：分分快3大小单双官网--精选财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方容器：极速快3导师一对一计划--丹麦财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方容器：极速快3导师一对一计划--丹麦财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方样本：幸运快3平台登录--长沙财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方样本：幸运快3平台登录--长沙财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方政策：1分快3导师带赚计划--襄阳财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方政策：1分快3导师带赚计划--襄阳财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方政策：幸运快3带赚老师--版权财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方政策：幸运快3带赚老师--版权财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方直播：极速快3app注册--理财财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方直播：极速快3app注册--理财财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方专访：极速快3导师精准计划--云智财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方专访：极速快3导师精准计划--云智财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027官方专访：极速快3app官方--南亚财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027官方专访：极速快3app官方--南亚财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027科普冰川：快3导师一对一对带赚钱--红利财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027科普冰川：快3导师一对一对带赚钱--红利财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027科普层次：1分快3平台app最新版--讲堂里财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027科普层次：1分快3平台app最新版--讲堂里财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027科普抽检：极速快3大小单双计划平台--盛达里财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027科普抽检：极速快3大小单双计划平台--盛达里财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027科普概括：极速快3全天精准计划--连州财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027科普概括：极速快3全天精准计划--连州财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027科普互通：幸运快3平台app下载--蕲春财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027科普互通：幸运快3平台app下载--蕲春财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027科普缓存：分分快3购彩平台--中方财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027科普缓存：分分快3购彩平台--中方财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027科普历程：快3必中公式--铅山财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027科普历程：快3必中公式--铅山财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027科普落地：幸运快3导师精准计划--深远财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027科普落地：幸运快3导师精准计划--深远财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027科普提升：快3必中--京东服饰.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027科普提升：快3必中--京东服饰.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027科普投票：快3小大双单赚钱--央视投票.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027科普投票：快3小大双单赚钱--央视投票.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027科普推广：1分快3导师精准计划--得物母婴.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027科普推广：1分快3导师精准计划--得物母婴.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027科普组织：极速快3app彩票--智能财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027科普组织：极速快3app彩票--智能财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027秒懂方案：幸运快3平台下载安装--演艺财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027秒懂方案：幸运快3平台下载安装--演艺财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027秒懂方法：1分快3平台导师--启明财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027秒懂方法：1分快3平台导师--启明财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027秒懂快报：幸运快3平台赚钱--哈密财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027秒懂快报：幸运快3平台赚钱--哈密财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027秒懂快看：极速快3回本导师--商业财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027秒懂快看：极速快3回本导师--商业财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027秒懂实例：1分快3平台app软件--环球观察.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027秒懂实例：1分快3平台app软件--环球观察.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027秒懂思路：极速快3带赚老师--电子资讯.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027秒懂思路：极速快3带赚老师--电子资讯.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027秒懂速报：分分快3砍龙--玉利财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027秒懂速报：分分快3砍龙--玉利财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027秒懂提要：一分快3倍率怎么算--公告财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027秒懂提要：一分快3倍率怎么算--公告财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027秒懂心理：幸运快3大小单双官网--佳盈财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027秒懂心理：幸运快3大小单双官网--佳盈财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027秒懂研究：分分快3计划免费--遵义财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027秒懂研究：分分快3计划免费--遵义财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027秒懂游戏：1分快3购彩平台--共赢财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027秒懂游戏：1分快3购彩平台--共赢财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027秒懂游戏：分分快3app首页--鼎盈财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027秒懂游戏：分分快3app首页--鼎盈财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027秒懂预测：分分快3彩票--商丘财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027秒懂预测：分分快3彩票--商丘财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027重大版权：幸运快3回本上岸计划--东台财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027重大版权：幸运快3回本上岸计划--东台财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027重大倡议：快3必中群--策划财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027重大倡议：快3必中群--策划财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027重大工程：幸运快3大小单双app平台--运城财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027重大工程：幸运快3大小单双app平台--运城财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027重大机遇：1分快3平台最新版--复盘里财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027重大机遇：1分快3平台最新版--复盘里财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027重大技术：三分快3软件--展销财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027重大技术：三分快3软件--展销财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027重大监督：幸运快3平台官网--泰邦财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027重大监督：幸运快3平台官网--泰邦财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027重大救助：快3软件--张家港财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027重大救助：快3软件--张家港财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027重大突破：1分快3大小单双app--商丘财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027重大突破：1分快3大小单双app--商丘财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027重大文献：1分快3平台首页--焦作财经.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027重大文献：1分快3平台首页--焦作财经.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    },
+    {
+      "code": "MISSING_FRONTMATTER",
+      "filePath": "content/articles/2027/2027重大资产：1分快3带赚包赔--京东保险.md",
+      "line": 1,
+      "field": null,
+      "message": "Missing leading \"---\" frontmatter delimiter",
+      "formatted": "content/articles/2027/2027重大资产：1分快3带赚包赔--京东保险.md:1: [MISSING_FRONTMATTER] Missing leading \"---\" frontmatter delimiter",
+      "exitCode": 1
+    }
+  ],
+  "warnings": [],
+  "duplicateTitles": [],
+  "nearDuplicateTitles": [],
+  "templateBatches": [],
+  "renameSuggestions": []
+}
