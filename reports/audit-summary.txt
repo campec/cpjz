@@ -1,0 +1,14 @@
+Content Link & Duplicate Audit Summary
+Generated at: 2026-12-26T00:00:00.000Z
+Articles: 500
+
+Links: 2500 total (0 internal, 2500 external, 0 fragment)
+  Valid internal: 0
+  Broken internal: 0
+  Invalid targets: 0
+
+Duplicates: 0 error(s), 0 warning(s)
+  Exact title collisions: 0
+  Near-duplicate title pairs: 0
+  Same-source template batches: 0 (0 members)
+  Safe rename suggestions: 0
