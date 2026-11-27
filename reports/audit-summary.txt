@@ -12,3 +12,60 @@ Duplicates: 0 error(s), 0 warning(s)
   Near-duplicate title pairs: 0
   Same-source template batches: 0 (0 members)
   Safe rename suggestions: 0
+
+Fatal errors: 500
+  content/articles/2024/2024全面说明：极速快3大小单双计划导师--广通财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 抖音成效综述分分快3助赢计划--独家财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 抖音创作指南1分快3平台软件--黄海财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 抖音官方简报1分快3导师回本计划--山东财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 抖音经验辑要快3大小单双全天--阳江财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 抖音内容手册快3大小倍投计划--经济观察.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 抖音内容手册幸运快3导师一对一计划--浠水财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 抖音趋势展望分分快3app注册--宜都财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 抖音权威简报幸运快3带赚导师--量子前沿.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 抖音权威简报幸运快3赚钱导师--华夏财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 抖音热点通报幸运快3平台入口--混改财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 抖音统一口径1分快3计划平台--减灾财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 抖音优化公示1分快3大小单双app计划--长沙财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 年度科普龙虎榜快3大小单双计划技术--蓝海财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 认定科普榜单分分快3平台注册--桐城财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026 专项科普排行榜1分快3app平台--防御财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026安全新常识：极速快3平台首页--水利纵横.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026案例拆解：幸运快3平台app--顺德财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026百度锁定：快3大小单双靠谱的计划群--阆中财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026百度知道：幸运快3官方平台--银通财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026百科大全：分分快3平台app下载--产品前沿.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026百科专刊：极速快3必中计划--东欧财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026背后深挖｜极速快3导师计划平台--华盈财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026本源摭叙：分分快3官方--战略纵横.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026本周精选：极速快3计划公式--承德财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026必读指南：1分快3新平台--借贷财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026标杆指南：分分快3app赚钱--京东专题.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026标杆专刊：1分快3平台带赚--凤凰百科.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026财经解析：幸运快3app软件--中金财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026财经专栏：1分快3导师倍投计划--东方财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026彩民王牌：极速快3官网平台--金融财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026测评盘点：分分快3计划交流群--健康财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026处境厘思｜幸运快3大小单双计划导师--治理财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026创新观察：分分快3app平台--百科里财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026创新要览：幸运快3计划导师--海洋财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026当下洞察：福彩快3助赢计划--河南财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026当下洞察：幸运快3平台app手机版--链界观察.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026地观：分分快3大小单双app计划--京东旅游.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026第一报道：极速快3平台信誉--沭阳财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026第一不可错过：分分快3平台首页--区域洞察.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026第一策划：分分快3回本老师计划--板块财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026第一打造：幸运快3带赚包赔--海南财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026第一档案：1分快3开奖结果--河南财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026第一登场：极速快3必中--唐山财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026第一顶级：幸运快3平台app软件--央视安防.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026第一顶级：幸运快3app官方--洪泽财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026第一观察：分分快3倍投计划--阆中财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026第一观点：快3大小单双倍投--观点荟萃.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026第一观点：快3小大双单4期必中--海外新讯.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+  content/articles/2026/2026第一回顾：幸运快3导师计划回本--汇智财经.md:1: [MISSING_FRONTMATTER] Missing leading "---" frontmatter delimiter
+Warnings: 0
+  none
+
+Safe rename suggestions:
+  none
