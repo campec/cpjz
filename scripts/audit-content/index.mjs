@@ -31,3 +31,62 @@ export const DEFAULT_AUDIT_DATE = '2026-12-08';
  * @param {{ write?: boolean, generatedAt?: string }} [options]
  * @returns {{ summary: object, report: object, exitCode: number, jsonPath: string|null, textPath: string|null }}
  */
+export function auditContent(root = DEFAULT_ROOT, options = {}) {
+  const { articles, pathErrors } = readArticleFiles(root);
+  const corpus = validateCorpus(root);
+  const links = checkInternalLinks(articles);
+  const duplicates = detectDuplicateContent(articles);
+
+  const fatal = [
+    ...pathErrors,
+    ...corpus.errors,
+    ...links.broken,
+    ...links.invalid,
+    ...duplicates.errors,
+  ].map((error) => (error instanceof ContentError ? error.toJSON() : toContentError(error).toJSON()));
+  const warnings = duplicates.warnings.map((warning) => (
+    warning instanceof ContentWarning ? warning.toJSON() : toContentError(warning).toJSON()
+  ));
+
+  const summary = {
+    generatedAt: options.generatedAt ?? `${DEFAULT_AUDIT_DATE}T00:00:00.000Z`,
+    root,
+    counts: {
+      articles: articles.length,
+      fatalErrors: fatal.length,
+      warnings: warnings.length,
+      brokenLinks: links.summary.broken,
+      invalidLinks: links.summary.invalid,
+      duplicateTitles: duplicates.summary.exactTitlePairs,
+      nearDuplicateTitles: duplicates.summary.nearTitlePairs,
+      templateBatches: duplicates.summary.templateBatches,
+      renameSuggestions: duplicates.renameSuggestions.length,
+    },
+    links: links.summary,
+    duplicates: duplicates.summary,
+    fatal,
+    warnings,
+    duplicateTitles: duplicates.duplicateTitles,
+    nearDuplicateTitles: duplicates.nearDuplicateTitles,
+    templateBatches: duplicates.templateBatches,
+    renameSuggestions: duplicates.renameSuggestions,
+  };
+
+  let jsonPath = null;
+  let textPath = null;
+  if (options.write !== false) {
+    jsonPath = path.join(root, SUMMARY_JSON_PATH);
+    textPath = path.join(root, SUMMARY_TEXT_PATH);
+    fs.mkdirSync(path.dirname(jsonPath), { recursive: true });
+    fs.writeFileSync(jsonPath, `${JSON.stringify(summary, null, 2)}\n`, 'utf8');
+    fs.writeFileSync(textPath, `${formatTextSummary(summary)}\n`, 'utf8');
+  }
+
+  return {
+    summary,
+    report: { links, duplicates },
+    exitCode: fatal.length === 0 ? CONTENT_EXIT_CODES.OK : CONTENT_EXIT_CODES.VALIDATION_FAILED,
+    jsonPath,
+    textPath,
+  };
+}
