@@ -135,6 +135,18 @@ export class ContentValidationError extends ContentError {
   }
 }
 
+/** Non-fatal audit diagnostic sharing the location/code formatting of errors. */
+export class ContentWarning extends ContentError {
+  constructor(message, options = {}) {
+    super(message, {
+      code: CONTENT_WARNING_CODES.NEAR_DUPLICATE_TITLE,
+      ...options,
+    });
+    this.name = 'ContentWarning';
+    this.severity = 'warning';
+  }
+}
+
 /** Aggregate of multiple content errors, preserving per-file diagnostics. */
 export class ContentErrorList extends Error {
   constructor(errors = []) {
