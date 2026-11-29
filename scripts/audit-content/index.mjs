@@ -90,3 +90,35 @@ export function auditContent(root = DEFAULT_ROOT, options = {}) {
     textPath,
   };
 }
+
+/** Render the plain-text audit digest. */
+export function formatTextSummary(summary) {
+  const { counts, links, duplicates } = summary;
+  const lines = [
+    'Content Link & Duplicate Audit Summary',
+    `Generated at: ${summary.generatedAt}`,
+    `Articles: ${counts.articles}`,
+    '',
+    `Links: ${links.total} total (${links.internal} internal, ${links.external} external, ${links.fragment} fragment)`,
+    `  Valid internal: ${links.validInternal}`,
+    `  Broken internal: ${links.broken}`,
+    `  Invalid targets: ${links.invalid}`,
+    '',
+    `Duplicates: ${duplicates.errors} error(s), ${duplicates.warnings} warning(s)`,
+    `  Exact title collisions: ${duplicates.exactTitlePairs}`,
+    `  Near-duplicate title pairs: ${duplicates.nearTitlePairs}`,
+    `  Same-source template batches: ${duplicates.templateBatches} (${duplicates.templateMembers} members)`,
+    `  Safe rename suggestions: ${counts.renameSuggestions}`,
+    '',
+    `Fatal errors: ${counts.fatalErrors}`,
+    ...counts.fatalErrors === 0 ? ['  none'] : fatalLines(summary.fatal),
+    `Warnings: ${counts.warnings}`,
+    ...counts.warnings === 0 ? ['  none'] : warningLines(summary.warnings, summary.templateBatches),
+    '',
+    'Safe rename suggestions:',
+    ...summary.renameSuggestions.length === 0
+      ? ['  none']
+      : summary.renameSuggestions.map((item) => `  ${item.from} -> ${item.to}`),
+  ];
+  return lines.join('\n');
+}
