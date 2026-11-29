@@ -122,3 +122,17 @@ export function formatTextSummary(summary) {
   ];
   return lines.join('\n');
 }
+
+function fatalLines(fatal) {
+  return fatal.slice(0, 50).map((item) => `  ${item.formatted}`);
+}
+
+function warningLines(warnings, batches) {
+  const lines = batches.slice(0, 20).map((batch) => (
+    `  [${batch.code}] source="${batch.source}" seed=${batch.seedPath} members=${batch.members.length} similarity=${batch.avgSimilarity}`
+  ));
+  for (const warning of warnings.slice(0, 30)) {
+    if (warning.code === 'NEAR_DUPLICATE_TITLE') lines.push(`  ${warning.formatted}`);
+  }
+  return lines;
+}
