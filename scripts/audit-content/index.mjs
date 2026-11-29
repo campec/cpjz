@@ -136,3 +136,28 @@ function warningLines(warnings, batches) {
   }
   return lines;
 }
+
+/**
+ * CLI entry point. Returns the process exit code without calling process.exit.
+ * @param {string[]} argv
+ * @returns {number}
+ */
+export function runAuditContent(argv = process.argv.slice(2)) {
+  const write = !argv.includes('--no-write');
+  const positional = argv.filter((arg) => !arg.startsWith('--'));
+  const root = path.resolve(positional[0] ?? DEFAULT_ROOT);
+  try {
+    return auditContent(root, { write }).exitCode;
+  } catch (error) {
+    const classified = toContentError(error);
+    console.error(`  ${classified.format()}`);
+    return exitCodeForError(classified);
+  }
+}
+
+const invokedDirectly = process.argv[1]
+  && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url));
+
+if (invokedDirectly) {
+  process.exitCode = runAuditContent();
+}
