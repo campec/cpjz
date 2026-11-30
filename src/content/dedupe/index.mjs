@@ -126,3 +126,58 @@ export function describeArticle(article) {
  * @param {{ suffix?: string, maxAttempts?: number }} [options]
  * @returns {{ from: string, to: string, suffix: string, attempts: number }}
  */
+export function suggestSafeRename(relativePath, reservedPaths = [], options = {}) {
+  const normalized = validateRelativePath(relativePath);
+  const reserved = new Set(reservedPaths);
+  for (const item of reserved) validateRelativePath(item);
+  reserved.add(normalized);
+
+  const suffix = typeof options.suffix === 'string' && options.suffix.trim() !== ''
+    ? options.suffix.trim().replace(/[\\/:*?"<>|\s]+/g, '-')
+    : 'revised';
+  const maxAttempts = Number.isInteger(options.maxAttempts) && options.maxAttempts > 0
+    ? options.maxAttempts
+    : MAX_RENAME_ATTEMPTS;
+  const ext = '.md';
+  const stem = normalized.slice(0, -ext.length);
+  const cleanedStem = stem.replace(/--(?:revised|v\d+)(?:-\d+)?$/, '');
+  const candidates = [`${cleanedStem}--${suffix}`];
+  for (let i = 2; i <= maxAttempts; i += 1) {
+    candidates.push(`${cleanedStem}--${suffix}-${i}`);
+  }
+
+  for (let i = 0; i < candidates.length; i += 1) {
+    const candidate = `${candidates[i]}${ext}`;
+    try {
+      validateRelativePath(candidate);
+    } catch {
+      continue;
+    }
+    if (!reserved.has(candidate)) {
+      return { from: normalized, to: candidate, suffix, attempts: i + 1 };
+    }
+  }
+  throw new ContentError(
+    `Cannot find a safe rename candidate for ${normalized} after ${maxAttempts} attempts`,
+    {
+      code: CONTENT_ERROR_CODES.UNSAFE_RENAME,
+      filePath: normalized,
+      line: 1,
+    },
+  );
+}
+
+/**
+ * Detect duplicate titles, near-duplicate titles, and same-source template batches.
+ * @param {Array<object>} articles
+ * @param {{ nearTitleThreshold?: number, templateSimilarityThreshold?: number, minBatchSize?: number }} [options]
+ * @returns {{
+ *   errors: ContentError[],
+ *   warnings: ContentWarning[],
+ *   duplicateTitles: object[],
+ *   nearDuplicateTitles: object[],
+ *   templateBatches: object[],
+ *   renameSuggestions: object[],
+ *   summary: { total: number, exactTitlePairs: number, nearTitlePairs: number, templateBatches: number, templateMembers: number, errors: number, warnings: number },
+ * }}
+ */
