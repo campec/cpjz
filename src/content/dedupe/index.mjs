@@ -181,3 +181,168 @@ export function suggestSafeRename(relativePath, reservedPaths = [], options = {}
  *   summary: { total: number, exactTitlePairs: number, nearTitlePairs: number, templateBatches: number, templateMembers: number, errors: number, warnings: number },
  * }}
  */
+export function detectDuplicateContent(articles, options = {}) {
+  if (!Array.isArray(articles)) {
+    throw new TypeError('Articles must be an array');
+  }
+  const nearTitleThreshold = options.nearTitleThreshold ?? DEFAULT_NEAR_TITLE_THRESHOLD;
+  const templateThreshold = options.templateSimilarityThreshold
+    ?? DEFAULT_TEMPLATE_SIMILARITY_THRESHOLD;
+  const minBatchSize = options.minBatchSize ?? MIN_TEMPLATE_BATCH_SIZE;
+  for (const [name, value] of Object.entries({
+    nearTitleThreshold, templateSimilarityThreshold: templateThreshold,
+  })) {
+    if (typeof value !== 'number' || !Number.isFinite(value) || value < 0 || value > 1) {
+      throw new TypeError(`${name} must be a finite number between 0 and 1`);
+    }
+  }
+
+  const described = articles.map(describeArticle);
+  const reservedPaths = described.map((item) => item.relativePath);
+  const errors = [];
+  const warnings = [];
+  const duplicateTitles = [];
+  const nearDuplicateTitles = [];
+  const renameSuggestions = [];
+  const issuedSuggestions = new Set(reservedPaths);
+
+  const byNormalizedTitle = new Map();
+  for (const item of described) {
+    const key = normalizeTitle(item.title);
+    if (!key) continue;
+    const peers = byNormalizedTitle.get(key) ?? [];
+    peers.push(item);
+    byNormalizedTitle.set(key, peers);
+  }
+  for (const peers of byNormalizedTitle.values()) {
+    if (peers.length < 2) continue;
+    const sorted = [...peers].sort((a, b) => a.relativePath.localeCompare(b.relativePath, 'zh-Hans-CN'));
+    const [first, ...rest] = sorted;
+    for (const item of rest) {
+      const suggestion = suggestSafeRename(item.relativePath, issuedSuggestions);
+      issuedSuggestions.add(suggestion.to);
+      renameSuggestions.push(suggestion);
+      duplicateTitles.push({
+        code: CONTENT_ERROR_CODES.DUPLICATE_TITLE,
+        path: item.relativePath,
+        title: item.title,
+        conflictsWith: first.relativePath,
+        severity: 'error',
+        suggestion,
+      });
+      errors.push(new ContentError(
+        `Duplicate title "${item.title}" (first seen in ${first.relativePath}); suggested rename: ${suggestion.to}`,
+        {
+          code: CONTENT_ERROR_CODES.DUPLICATE_TITLE,
+          filePath: item.relativePath,
+          line: item.line,
+          field: 'title',
+        },
+      ));
+    }
+  }
+
+  const tokenSets = described.map((item) => titleTokens(item.title));
+  const exactPairs = new Set(duplicateTitles.map((item) => `${item.conflictsWith}|${item.path}`));
+  for (let i = 0; i < described.length; i += 1) {
+    for (let j = i + 1; j < described.length; j += 1) {
+      const a = described[i];
+      const b = described[j];
+      const pairKey = `${a.relativePath}|${b.relativePath}`;
+      if (exactPairs.has(pairKey)) continue;
+      const similarity = jaccardSimilarity(tokenSets[i], tokenSets[j]);
+      if (similarity < nearTitleThreshold) continue;
+      const suggestion = suggestSafeRename(b.relativePath, issuedSuggestions);
+      issuedSuggestions.add(suggestion.to);
+      nearDuplicateTitles.push({
+        code: CONTENT_WARNING_CODES.NEAR_DUPLICATE_TITLE,
+        path: b.relativePath,
+        title: b.title,
+        conflictsWith: a.relativePath,
+        similarity: Number(similarity.toFixed(4)),
+        severity: 'warning',
+        suggestion,
+      });
+      warnings.push(new ContentWarning(
+        `Near-duplicate title "${b.title}" vs "${a.title}" (similarity ${similarity.toFixed(2)}); suggested rename: ${suggestion.to}`,
+        {
+          code: CONTENT_WARNING_CODES.NEAR_DUPLICATE_TITLE,
+          filePath: b.relativePath,
+          line: b.line,
+          field: 'title',
+        },
+      ));
+    }
+  }
+
+  const bySource = new Map();
+  for (const item of described) {
+    if (!item.source) continue;
+    const peers = bySource.get(item.source) ?? [];
+    peers.push(item);
+    bySource.set(item.source, peers);
+  }
+  const fingerprints = new Map(described.map((item) => [item.relativePath, bodyFingerprint(item.body)]));
+  const templateBatches = [];
+  for (const [source, peers] of bySource) {
+    if (peers.length < minBatchSize) continue;
+    const sorted = [...peers].sort((a, b) => a.relativePath.localeCompare(b.relativePath, 'zh-Hans-CN'));
+    for (let i = 0; i <= sorted.length - minBatchSize; i += 1) {
+      const seed = sorted[i];
+      const seedFingerprint = fingerprints.get(seed.relativePath);
+      if (seedFingerprint.size === 0) continue;
+      const members = [seed];
+      for (let j = i + 1; j < sorted.length; j += 1) {
+        const candidate = sorted[j];
+        const similarity = jaccardSimilarity(seedFingerprint, fingerprints.get(candidate.relativePath));
+        if (similarity >= templateThreshold) members.push(candidate);
+      }
+      if (members.length < minBatchSize) continue;
+      const avgSimilarity = (members.slice(1).reduce((sum, member) => (
+        sum + jaccardSimilarity(seedFingerprint, fingerprints.get(member.relativePath))
+      ), 0) / (members.length - 1));
+      const batch = {
+        code: CONTENT_WARNING_CODES.DUPLICATE_TEMPLATE_BATCH,
+        source,
+        seedPath: seed.relativePath,
+        members: members.map((member) => member.relativePath),
+        avgSimilarity: Number(avgSimilarity.toFixed(4)),
+        severity: 'warning',
+      };
+      templateBatches.push(batch);
+      for (const member of members.slice(1)) {
+        const suggestion = suggestSafeRename(member.relativePath, issuedSuggestions);
+        issuedSuggestions.add(suggestion.to);
+        renameSuggestions.push(suggestion);
+        warnings.push(new ContentWarning(
+          `Same-source template batch from "${source}" (${members.length} articles, similarity ${avgSimilarity.toFixed(2)}): ${member.relativePath}; suggested rename: ${suggestion.to}`,
+          {
+            code: CONTENT_WARNING_CODES.DUPLICATE_TEMPLATE_BATCH,
+            filePath: member.relativePath,
+            line: 1,
+            field: 'body',
+          },
+        ));
+      }
+      i += members.length - 1;
+    }
+  }
+
+  return {
+    errors,
+    warnings,
+    duplicateTitles,
+    nearDuplicateTitles,
+    templateBatches,
+    renameSuggestions,
+    summary: {
+      total: described.length,
+      exactTitlePairs: duplicateTitles.length,
+      nearTitlePairs: nearDuplicateTitles.length,
+      templateBatches: templateBatches.length,
+      templateMembers: templateBatches.reduce((sum, batch) => sum + batch.members.length, 0),
+      errors: errors.length,
+      warnings: warnings.length,
+    },
+  };
+}
