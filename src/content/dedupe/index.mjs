@@ -68,3 +68,61 @@ function addBigrams(run, tokens) {
     if (!STOPWORDS.has(bigram)) tokens.add(bigram);
   }
 }
+
+/** Jaccard similarity between two token sets; 0 when both are empty. */
+export function jaccardSimilarity(left, right) {
+  if (!left || !right || left.size === 0 || right.size === 0) return 0;
+  let intersection = 0;
+  for (const token of left) {
+    if (right.has(token)) intersection += 1;
+  }
+  return intersection / (left.size + right.size - intersection);
+}
+
+/** Build a bounded shingle fingerprint of an article body for template detection. */
+export function bodyFingerprint(body) {
+  if (typeof body !== 'string') return new Set();
+  const compact = normalizeForDetection(body.replace(BODY_NOISE, ' ')).compact.toLowerCase();
+  if (compact.length === 0) return new Set();
+  const shingles = new Set();
+  const size = Math.min(24, compact.length);
+  for (let i = 0; i + size <= compact.length; i += 1) {
+    shingles.add(compact.slice(i, i + size));
+  }
+  return shingles;
+}
+
+/**
+ * Derive title and source from an article path, falling back to frontmatter.
+ * @param {object} article
+ * @returns {{ relativePath: string, title: string, source: string, body: string, line: number }}
+ */
+export function describeArticle(article) {
+  const relativePath = validateRelativePath(article.relativePath);
+  const filename = relativePath.split('/').pop();
+  let parsed = { title: '', source: '' };
+  try {
+    parsed = parseTitleAndSource(filename);
+  } catch {
+    // Filename may not follow the legacy convention; frontmatter or stem is used.
+  }
+  const fields = article.fields ?? {};
+  const title = typeof fields.title === 'string' && fields.title.trim() !== ''
+    ? fields.title.trim()
+    : parsed.title || filename.replace(/\.md$/, '');
+  const source = typeof fields.source === 'string' && fields.source.trim() !== ''
+    ? fields.source.trim()
+    : parsed.source;
+  return { relativePath, title, source, body: articleBody(article), line: 1 };
+}
+
+/**
+ * Generate a collision-free rename suggestion for an article path.
+ * The original path is reserved (so no suggestion matches the source), and all
+ * existing paths plus previously issued suggestions are reserved as well.
+ *
+ * @param {string} relativePath
+ * @param {Iterable<string>} reservedPaths
+ * @param {{ suffix?: string, maxAttempts?: number }} [options]
+ * @returns {{ from: string, to: string, suffix: string, attempts: number }}
+ */
