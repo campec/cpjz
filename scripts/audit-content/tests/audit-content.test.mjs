@@ -85,3 +85,41 @@ test('checkInternalLinks reports broken and invalid links with exact locations',
   assert.equal(result.invalid[0].code, CONTENT_ERROR_CODES.INVALID_LINK_TARGET);
   assert.equal(result.invalid[0].line, 2);
 });
+
+test('articleBody strips frontmatter when given raw bytes', () => {
+  const bytes = Buffer.from('---\ntitle: 甲\n---\n[link](../2026乙指南--来源B.md)\n', 'utf8');
+  assert.equal(articleBody({ relativePath: A, bytes }), '\n[link](../2026乙指南--来源B.md)\n');
+  assert.equal(checkInternalLinks([
+    { relativePath: A, bytes },
+    makeArticle(B, 'body'),
+  ]).summary.validInternal, 1);
+});
+
+test('title normalization and token similarity handle CJK and punctuation', () => {
+  assert.equal(normalizeTitle('2026 抖音指南：快3--来源A'), '2026抖音指南快3来源a');
+  assert.deepEqual([...titleTokens('抖音指南')].sort(), ['抖音', '音指', '指南']);
+  assert.equal(jaccardSimilarity(new Set(['a', 'b']), new Set(['a', 'b'])), 1);
+  assert.equal(jaccardSimilarity(new Set(), new Set(['a'])), 0);
+  assert.ok(jaccardSimilarity(titleTokens('抖音权威简报'), titleTokens('抖音权威简报1')) >= 0.75);
+});
+
+test('bodyFingerprint ignores volatile URLs and timestamps', () => {
+  const base = '导师带赚计划免费技巧，稳定可控，欢迎交流。';
+  const a = bodyFingerprint(`${base} 更新时间：2026年09月06日15时28分20秒 https://a.example.com/x`);
+  const b = bodyFingerprint(`${base} 更新时间：2026年11月11日08时00分00秒 https://b.example.com/y`);
+  assert.ok(a.size > 0);
+  assert.equal(jaccardSimilarity(a, b), 1);
+});
+
+test('suggestSafeRename avoids existing paths, traversal and collisions', () => {
+  const first = suggestSafeRename(A, [B]);
+  assert.equal(first.from, A);
+  assert.equal(first.to, 'content/articles/2026/2026甲指南--来源A--revised.md');
+  const second = suggestSafeRename(A, [B, first.to]);
+  assert.equal(second.to, 'content/articles/2026/2026甲指南--来源A--revised-2.md');
+  assert.throws(() => suggestSafeRename('../escape.md', []), ContentError);
+  assert.throws(
+    () => suggestSafeRename(A, [], { maxAttempts: 1 }),
+    (error) => error.code === CONTENT_ERROR_CODES.UNSAFE_RENAME,
+  );
+});
