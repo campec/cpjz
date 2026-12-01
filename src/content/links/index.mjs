@@ -50,3 +50,60 @@ export function articleBody(article) {
  * @param {string} sourcePath POSIX relative article path
  * @returns {{ kind: string, targetPath: string|null, reason: string|null, anchor: string, query: string }}
  */
+export function resolveInternalLink(rawHref, sourcePath) {
+  if (typeof rawHref !== 'string') {
+    return {
+      kind: LINK_KINDS.INVALID, targetPath: null, reason: 'Link target must be a string',
+      anchor: '', query: '',
+    };
+  }
+  const href = rawHref.trim().replace(/^<|>$/g, '');
+  if (href === '') {
+    return {
+      kind: LINK_KINDS.INVALID, targetPath: null, reason: 'Empty link target',
+      anchor: '', query: '',
+    };
+  }
+  const hashIndex = href.indexOf('#');
+  const anchor = hashIndex === -1 ? '' : href.slice(hashIndex + 1);
+  const withoutHash = hashIndex === -1 ? href : href.slice(0, hashIndex);
+  const queryIndex = withoutHash.indexOf('?');
+  const query = queryIndex === -1 ? '' : withoutHash.slice(queryIndex + 1);
+  const pathPart = queryIndex === -1 ? withoutHash : withoutHash.slice(0, queryIndex);
+
+  if (pathPart === '') {
+    return { kind: LINK_KINDS.FRAGMENT, targetPath: null, reason: null, anchor, query };
+  }
+  if (ALLOWED_PROTOCOLS.test(pathPart) || pathPart.startsWith('//')) {
+    return { kind: LINK_KINDS.EXTERNAL, targetPath: null, reason: null, anchor, query };
+  }
+  if (UNSAFE_SCHEME.test(pathPart)) {
+    return {
+      kind: LINK_KINDS.INVALID,
+      targetPath: null,
+      reason: `Unsafe link scheme: ${pathPart.slice(0, pathPart.indexOf(':'))}`,
+      anchor,
+      query,
+    };
+  }
+
+  let candidate;
+  if (pathPart.startsWith('/')) {
+    candidate = pathPart.replace(/^\/+/, '');
+  } else {
+    const dir = path.posix.dirname(sourcePath);
+    candidate = path.posix.normalize(path.posix.join(dir, pathPart));
+  }
+  try {
+    const targetPath = validateRelativePath(candidate);
+    return { kind: LINK_KINDS.INTERNAL, targetPath, reason: null, anchor, query };
+  } catch (error) {
+    return {
+      kind: LINK_KINDS.INVALID,
+      targetPath: null,
+      reason: error.rawMessage ?? error.message,
+      anchor,
+      query,
+    };
+  }
+}
