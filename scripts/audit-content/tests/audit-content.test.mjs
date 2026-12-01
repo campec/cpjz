@@ -158,3 +158,46 @@ test('detectDuplicateContent detects same-source template batches', () => {
   assert.equal(result.templateBatches[0].members.length, 3);
   assert.equal(result.warnings.filter((w) => w.code === CONTENT_WARNING_CODES.DUPLICATE_TEMPLATE_BATCH).length, 2);
 });
+
+test('detectDuplicateContent validates thresholds and array input', () => {
+  assert.throws(() => detectDuplicateContent(null), TypeError);
+  assert.throws(() => detectDuplicateContent([], { nearTitleThreshold: 1.5 }), TypeError);
+  assert.throws(() => detectDuplicateContent([], { templateSimilarityThreshold: -0.1 }), TypeError);
+});
+
+test('auditContent writes JSON + text summary and returns failure exit code for broken links', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'cpjz-audit-'));
+  try {
+    const dir = path.join(root, 'content/articles/2026');
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, '2026甲指南--来源A.md'), '[断链](../不存在--来源B.md)\n', 'utf8');
+    fs.writeFileSync(path.join(dir, '2026乙指南--来源B.md'), '[反向](../2026甲指南--来源A.md)\n', 'utf8');
+
+    const result = auditContent(root);
+    assert.equal(result.exitCode, 1);
+    assert.equal(result.summary.counts.brokenLinks, 1);
+    assert.equal(result.summary.counts.validInternal, 1);
+    assert.ok(fs.existsSync(result.jsonPath));
+    assert.match(fs.readFileSync(result.textPath, 'utf8'), /Broken internal: 1/);
+    assert.match(formatTextSummary(result.summary), /Content Link & Duplicate Audit Summary/);
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('auditContent stays clean when all internal links resolve', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'cpjz-audit-clean-'));
+  try {
+    const dir = path.join(root, 'content/articles/2026');
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, '2026甲指南--来源A.md'), '[乙](../2026乙指南--来源B.md)\n', 'utf8');
+    fs.writeFileSync(path.join(dir, '2026乙指南--来源B.md'), '[官网](https://example.com)\n', 'utf8');
+    const result = auditContent(root, { write: false });
+    assert.equal(result.exitCode, 0);
+    assert.equal(result.summary.counts.fatalErrors, 0);
+    assert.equal(result.summary.counts.warnings, 0);
+    assert.equal(result.jsonPath, null);
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+});
