@@ -162,3 +162,17 @@ export function extractLinks(body, sourcePath) {
   }
   return found;
 }
+
+/**
+ * Check internal links across a corpus of articles.
+ * @param {Array<{ relativePath: string, body?: string, bytes?: Buffer }>} articles
+ * @param {{ targets?: string[], strict?: boolean }} [options]
+ * @returns {{
+ *   links: object[],
+ *   broken: ContentError[],
+ *   invalid: ContentError[],
+ *   external: object[],
+ *   summary: { total: number, internal: number, external: number, fragment: number, validInternal: number, broken: number, invalid: number },
+ *   targetCount: number,
+ * }}
+ */
