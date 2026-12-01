@@ -107,3 +107,58 @@ export function resolveInternalLink(rawHref, sourcePath) {
     };
   }
 }
+
+/**
+ * Extract all links from a Markdown body with 1-based line numbers.
+ * Fenced code blocks are ignored so example snippets do not create false alarms.
+ * @param {string} body
+ * @param {string} sourcePath
+ * @returns {Array<object>}
+ */
+export function extractLinks(body, sourcePath) {
+  if (typeof body !== 'string') {
+    throw new TypeError('Article body must be a string');
+  }
+  if (typeof sourcePath !== 'string' || sourcePath.trim() === '') {
+    throw new TypeError('Source path must be a non-empty string');
+  }
+  const lines = body.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').split('\n');
+  const found = [];
+  let inFence = false;
+
+  for (let i = 0; i < lines.length; i += 1) {
+    const line = lines[i];
+    if (FENCE.test(line)) {
+      inFence = !inFence;
+      continue;
+    }
+    if (inFence) continue;
+    const lineNumber = i + 1;
+
+    for (const match of line.matchAll(MARKDOWN_LINK)) {
+      const [, isImage, text, href] = match;
+      found.push({
+        sourcePath,
+        line: lineNumber,
+        raw: match[0],
+        href,
+        text,
+        isImage: isImage === '!',
+        ...resolveInternalLink(href, sourcePath),
+      });
+    }
+    for (const match of line.matchAll(HTML_ATTR)) {
+      const href = match[1] ?? match[2] ?? match[3] ?? '';
+      found.push({
+        sourcePath,
+        line: lineNumber,
+        raw: match[0],
+        href,
+        text: '',
+        isImage: /^src=/i.test(match[0]),
+        ...resolveInternalLink(href, sourcePath),
+      });
+    }
+  }
+  return found;
+}
