@@ -176,3 +176,73 @@ export function extractLinks(body, sourcePath) {
  *   targetCount: number,
  * }}
  */
+export function checkInternalLinks(articles, options = {}) {
+  if (!Array.isArray(articles)) {
+    throw new TypeError('Articles must be an array');
+  }
+  const knownTargets = new Set(options.targets ?? articles.map((article) => (
+    validateRelativePath(article.relativePath)
+  )));
+  const links = [];
+  const broken = [];
+  const invalid = [];
+  const external = [];
+  let validInternal = 0;
+  let fragment = 0;
+
+  for (const article of articles) {
+    const sourcePath = validateRelativePath(article.relativePath);
+    for (const link of extractLinks(articleBody(article), sourcePath)) {
+      links.push(link);
+      if (link.kind === LINK_KINDS.EXTERNAL) {
+        external.push(link);
+        continue;
+      }
+      if (link.kind === LINK_KINDS.FRAGMENT) {
+        fragment += 1;
+        continue;
+      }
+      if (link.kind === LINK_KINDS.INVALID) {
+        invalid.push(new ContentError(link.reason, {
+          code: CONTENT_ERROR_CODES.INVALID_LINK_TARGET,
+          filePath: sourcePath,
+          line: link.line,
+          field: 'href',
+        }));
+        continue;
+      }
+      if (!knownTargets.has(link.targetPath)) {
+        broken.push(new ContentError(
+          `Broken internal link to "${link.targetPath}" (href: "${link.href}")`,
+          {
+            code: CONTENT_ERROR_CODES.BROKEN_INTERNAL_LINK,
+            filePath: sourcePath,
+            line: link.line,
+            field: 'href',
+          },
+        ));
+        continue;
+      }
+      validInternal += 1;
+    }
+  }
+
+  return {
+    links,
+    broken,
+    invalid,
+    external,
+    summary: {
+      total: links.length,
+      internal: validInternal + broken.length,
+      external: external.length,
+      fragment,
+      validInternal,
+      broken: broken.length,
+      invalid: invalid.length,
+    },
+    targetCount: knownTargets.size,
+  };
+}
+
+export { ContentError, ContentWarning };
