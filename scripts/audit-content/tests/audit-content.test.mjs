@@ -123,3 +123,38 @@ test('suggestSafeRename avoids existing paths, traversal and collisions', () => 
     (error) => error.code === CONTENT_ERROR_CODES.UNSAFE_RENAME,
   );
 });
+
+test('detectDuplicateContent flags exact titles as errors and near titles as warnings', () => {
+  const articles = [
+    makeArticle(A, 'unique body one'),
+    makeArticle(B, 'unique body two'),
+    makeArticle('content/articles/2026/2026甲指南--来源C.md', 'unique body three'),
+    makeArticle('content/articles/2026/2026甲指南修订--来源A.md', 'unique body four'),
+  ];
+  const result = detectDuplicateContent(articles, { nearTitleThreshold: 0.7 });
+  assert.equal(result.errors.length, 1);
+  assert.equal(result.errors[0].code, CONTENT_ERROR_CODES.DUPLICATE_TITLE);
+  assert.ok(result.warnings.some((w) => w.code === CONTENT_WARNING_CODES.NEAR_DUPLICATE_TITLE));
+  assert.equal(result.renameSuggestions.length, result.duplicateTitles.length + result.nearDuplicateTitles.length);
+  const suggested = new Set(result.renameSuggestions.map((item) => item.to));
+  assert.equal(suggested.size, result.renameSuggestions.length);
+  for (const suggestion of result.renameSuggestions) {
+    assert.ok(!articles.some((article) => article.relativePath === suggestion.to));
+    assert.ok(suggestion.to.startsWith('content/articles/2026/'));
+  }
+});
+
+test('detectDuplicateContent detects same-source template batches', () => {
+  const template = '导师计划免费技巧，一对一交流，欢迎点击了解，稳定可控，轻松上手。'.repeat(3);
+  const articles = [
+    makeArticle('content/articles/2026/2026甲解读--同源财经.md', `${template} 更新时间：2026年01月01日`),
+    makeArticle('content/articles/2026/2026乙解读--同源财经.md', `${template} 更新时间：2026年02月02日`),
+    makeArticle('content/articles/2026/2026丙解读--同源财经.md', `${template} 更新时间：2026年03月03日`),
+    makeArticle('content/articles/2026/2026丁解读--其他财经.md', '完全不同的原创正文内容。'),
+  ];
+  const result = detectDuplicateContent(articles, { nearTitleThreshold: 0.99 });
+  assert.equal(result.templateBatches.length, 1);
+  assert.equal(result.templateBatches[0].source, '同源财经');
+  assert.equal(result.templateBatches[0].members.length, 3);
+  assert.equal(result.warnings.filter((w) => w.code === CONTENT_WARNING_CODES.DUPLICATE_TEMPLATE_BATCH).length, 2);
+});
