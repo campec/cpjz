@@ -35,3 +35,30 @@ export function readGolden(name) {
  * @param {Record<string, string>} [overrides]
  * @returns {{ relativePath: string, bytes: Buffer }}
  */
+export function makeArticle(relativePath, body = '正文内容', overrides = {}) {
+  const meta = parseArticleFilename(relativePath);
+  const bytes = Buffer.from(body, 'utf8');
+  const fields = {
+    ...buildFrontmatter({ relativePath, bytes }),
+    canonicalSlug: buildCanonicalSlug(meta, relativePath),
+    ...overrides,
+  };
+  return {
+    relativePath,
+    bytes: Buffer.from(serializeFrontmatter(fields, body), 'utf8'),
+  };
+}
+
+/** Create a temporary directory with an automatic cleanup callback. */
+export function createTempRoot(prefix = 'cpjz-tests-') {
+  const root = fs.mkdtempSync(path.join(requireTempDir(), prefix));
+  return {
+    root,
+    cleanup: () => fs.rmSync(root, { recursive: true, force: true }),
+  };
+}
+
+function requireTempDir() {
+  // Lazy import avoids needing os at module evaluation time in bundlers.
+  return fs.realpathSync(process.env.TMPDIR || process.env.TEMP || '/tmp');
+}
