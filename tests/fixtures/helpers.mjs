@@ -19,3 +19,19 @@ export function readFilenameFixture(name) {
 }
 
 /** Read a raw-byte fixture verbatim (used for invalid UTF-8 / CRLF / BOM cases). */
+export function readArticleFixture(name) {
+  return fs.readFileSync(path.join(ARTIFACT_FIXTURE_DIR, name));
+}
+
+/** Read a golden JSON file and return the parsed object. */
+export function readGolden(name) {
+  return JSON.parse(fs.readFileSync(path.join(GOLDEN_DIR, name), 'utf8'));
+}
+
+/**
+ * Build a deterministic valid article (frontmatter + body) for a corpus fixture.
+ * @param {string} relativePath must follow `content/articles/<year>/<title>--<source>.md`
+ * @param {string} body
+ * @param {Record<string, string>} [overrides]
+ * @returns {{ relativePath: string, bytes: Buffer }}
+ */
