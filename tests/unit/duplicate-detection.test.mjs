@@ -80,3 +80,26 @@ test('detectDuplicateContent detects same-source template batches', () => {
   assert.ok(result.summary.templateMembers >= 3);
   assert.ok(result.warnings.some((warning) => warning.code === CONTENT_ERROR_CODES.DUPLICATE_TEMPLATE_BATCH));
 });
+
+test('detectDuplicateContent validates threshold options', () => {
+  assert.throws(() => detectDuplicateContent(null), TypeError);
+  assert.throws(() => detectDuplicateContent([], { nearTitleThreshold: -0.1 }), TypeError);
+  assert.throws(() => detectDuplicateContent([], { templateSimilarityThreshold: 1.5 }), TypeError);
+  assert.throws(() => detectDuplicateContent([], { nearTitleThreshold: Number.NaN }), TypeError);
+});
+
+test('suggestSafeRename avoids reserved paths and clamps attempted suffixes', () => {
+  const first = suggestSafeRename(A, [B]);
+  assert.equal(first.to, A.replace(/\.md$/, '--revised.md'));
+  const second = suggestSafeRename(A, [B, first.to]);
+  assert.equal(second.to, A.replace(/\.md$/, '--revised-2.md'));
+  const custom = suggestSafeRename(A, [], { suffix: '中文 名称' });
+  assert.equal(custom.to, A.replace(/\.md$/, '--中文-名称.md'));
+  assert.throws(
+    () => suggestSafeRename(A, [], { maxAttempts: 1 }),
+    (error) => error.code === CONTENT_ERROR_CODES.UNSAFE_RENAME,
+  );
+  assert.throws(() => suggestSafeRename('../outside.md', []), (error) => (
+    error.code === CONTENT_ERROR_CODES.PATH_TRAVERSAL
+  ));
+});
