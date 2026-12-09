@@ -138,3 +138,29 @@ test('buildEntry validates path, UTF-8, directory year and hashes raw bytes', ()
     (error) => error.code === CONTENT_ERROR_CODES.INVALID_YEAR,
   );
 });
+
+test('ContentError formatting, JSON conversion, exit codes and wrapping are stable', () => {
+  const error = new ContentError('bad payload', {
+    code: CONTENT_ERROR_CODES.INVALID_YEAR,
+    filePath: 'content/articles/2026/a.md',
+    line: 4,
+    field: 'year',
+  });
+  assert.equal(error.location, 'content/articles/2026/a.md:4');
+  assert.equal(error.format(), 'content/articles/2026/a.md:4: [INVALID_YEAR] bad payload');
+  assert.deepEqual(error.toJSON(), {
+    code: 'INVALID_YEAR',
+    filePath: 'content/articles/2026/a.md',
+    line: 4,
+    field: 'year',
+    message: 'bad payload',
+    formatted: error.format(),
+    exitCode: CONTENT_EXIT_CODES.VALIDATION_FAILED,
+  });
+  assert.equal(exitCodeForError(error), CONTENT_EXIT_CODES.VALIDATION_FAILED);
+  assert.equal(exitCodeForError(new Error('boom')), CONTENT_EXIT_CODES.INPUT_ERROR);
+  const wrapped = toContentError(Object.assign(new Error('missing'), { code: 'ENOENT' }), { filePath: 'p' });
+  assert.equal(wrapped.code, CONTENT_ERROR_CODES.UNREADABLE_FILE);
+  assert.equal(wrapped.exitCode, CONTENT_EXIT_CODES.IO_ERROR);
+  assert.equal(toContentError(error), error);
+});
