@@ -66,3 +66,17 @@ test('detectDuplicateContent emits non-fatal near-duplicate warnings for repeate
   assert.ok(result.warnings.some((warning) => warning instanceof ContentWarning
     || warning.code === CONTENT_ERROR_CODES.NEAR_DUPLICATE_TITLE));
 });
+
+test('detectDuplicateContent detects same-source template batches', () => {
+  const base = 'content/articles/2026/2026';
+  const articles = [
+    makeArticle(`${base} 抖音内容手册快3大小倍投计划--经济观察.md`, TEMPLATE_BODY),
+    makeArticle(`${base} 抖音权威简报幸运快3带赚导师--量子前沿.md`, TEMPLATE_BODY),
+    makeArticle(`${base} 年度科普龙虎榜快3大小单双计划技术--蓝海财经.md`, TEMPLATE_BODY),
+    makeArticle(D, '完全不同的正文内容'),
+  ];
+  const result = detectDuplicateContent(articles);
+  assert.ok(result.summary.templateBatches >= 1);
+  assert.ok(result.summary.templateMembers >= 3);
+  assert.ok(result.warnings.some((warning) => warning.code === CONTENT_ERROR_CODES.DUPLICATE_TEMPLATE_BATCH));
+});
