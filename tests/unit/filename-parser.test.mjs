@@ -62,3 +62,47 @@ test('parseArticleFilename strips BOM before reading the year', () => {
   assert.equal(parsed.channel, 'baidu');
   assert.equal(parsed.source, '阆中财经');
 });
+
+test('normalizeTitle collapses whitespace, full-width ASCII and decorative brackets', () => {
+  assert.equal(normalizeTitle(fixtures.fullWidth), '抖音权威简报LUCKY快3');
+  assert.equal(normalizeTitle('【2026　抖音　指南】'), '抖音 指南');
+  assert.equal(normalizeTitle('2024全面说明：极速快3'), '全面说明：极速快3');
+  assert.throws(() => normalizeTitle(null), FrontmatterError);
+  assert.throws(() => normalizeTitle('2026'), FrontmatterError);
+  assert.throws(() => normalizeTitle('【】'), FrontmatterError);
+});
+
+test('titleComparisonKey ignores all separators, casing and punctuation', () => {
+  assert.equal(titleComparisonKey('2026 抖音内容手册：快3 计划'), titleComparisonKey('抖音内容手册快3计划'));
+  assert.equal(
+    titleComparisonKey('2024全面说明：极速快3大小单双计划导师'),
+    titleComparisonKey('全面说明，极速快3大小单双计划导师'),
+  );
+  assert.notEqual(titleComparisonKey('抖音内容手册快3大小倍投计划'), titleComparisonKey('抖音热点通报幸运快3平台入口'));
+});
+
+test('inferChannel applies ordered channel rules and falls back to web', () => {
+  assert.equal(inferChannel('2026 抖音创作指南'), 'douyin');
+  assert.equal(inferChannel('2026 百度锁定：快3'), 'baidu');
+  assert.equal(inferChannel('2026 百家号专刊'), 'baijiahao');
+  assert.equal(inferChannel('2026 抖音与百度联名'), 'douyin');
+  assert.equal(inferChannel('2026 年度科普榜单'), 'web');
+  assert.throws(() => inferChannel(123), FrontmatterError);
+});
+
+test('parseArticleFilename rejects malformed fixtures with stable errors', () => {
+  const cases = [
+    [readFilenameFixture('missing-year.md'), /missing a leading year/],
+    [readFilenameFixture('empty-source.md'), /Empty source/],
+    [readFilenameFixture('empty-title.md'), /Empty title/],
+    [readFilenameFixture('no-separator.md'), /must follow/],
+    [readFilenameFixture('wrong-extension.txt'), /\.md filename/],
+    ['', /\.md filename/],
+    [null, /\.md filename/],
+  ];
+  for (const [input, pattern] of cases) {
+    assert.throws(() => parseArticleFilename(input), (error) => (
+      error instanceof FrontmatterError && pattern.test(error.rawMessage)
+    ));
+  }
+});
