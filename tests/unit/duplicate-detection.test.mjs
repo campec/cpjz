@@ -38,3 +38,31 @@ test('bodyFingerprint normalizes whitespace, emoji and punctuation', () => {
   assert.equal(bodyFingerprint('导师带赚，两期必中 📢'), bodyFingerprint('导师带赚 两期必中'));
   assert.notEqual(bodyFingerprint('正文A'), bodyFingerprint('正文B'));
 });
+
+test('detectDuplicateContent reports exact duplicate titles and safe rename suggestions', () => {
+  const articles = [
+    makeArticle(A, '正文A', { title: '重复标题：快3指南' }),
+    makeArticle(B, '正文B', { title: '重复标题：快3指南' }),
+    makeArticle(C, '正文C', { title: '独立标题' }),
+  ];
+  const result = detectDuplicateContent(articles);
+  assert.equal(result.summary.exactTitlePairs, 1);
+  assert.equal(result.errors.length, 1);
+  assert.equal(result.errors[0].code, CONTENT_ERROR_CODES.DUPLICATE_TITLE);
+  assert.equal(result.renameSuggestions.length, 1);
+  assert.equal(result.renameSuggestions[0].from, B);
+  assert.ok(result.renameSuggestions[0].to.endsWith('.md'));
+  assert.notEqual(result.renameSuggestions[0].to, B);
+});
+
+test('detectDuplicateContent emits non-fatal near-duplicate warnings for repeated prefixes', () => {
+  const articles = [
+    makeArticle(A, '内容A', { title: '抖音内容手册快3大小倍投计划' }),
+    makeArticle(B, '内容B', { title: '抖音内容手册幸运快3导师一对一计划' }),
+    makeArticle(C, '内容C', { title: '抖音权威简报幸运快3带赚导师' }),
+  ];
+  const result = detectDuplicateContent(articles);
+  assert.ok(result.summary.nearTitlePairs >= 1);
+  assert.ok(result.warnings.some((warning) => warning instanceof ContentWarning
+    || warning.code === CONTENT_ERROR_CODES.NEAR_DUPLICATE_TITLE));
+});
