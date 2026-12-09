@@ -107,3 +107,34 @@ test('validateArticle collects multiple field errors in a ContentErrorList', () 
     && error.errors.some((e) => e.code === CONTENT_ERROR_CODES.EMPTY_BODY)
   ));
 });
+
+test('validateArticles never silently skips invalid files', () => {
+  const good = makeArticle('content/articles/2026/2026 指南--来源.md', '正文');
+  const report = validateArticles([good, { relativePath: 'bad.txt', bytes: Buffer.from('x') }, null]);
+  assert.equal(report.total, 3);
+  assert.equal(report.valid, 1);
+  assert.equal(report.errors.length, 2);
+});
+
+test('buildEntry validates path, UTF-8, directory year and hashes raw bytes', () => {
+  const bytes = Buffer.from('内容', 'utf8');
+  const entry = buildEntry('content/articles/2026/2026 测试--来源.md', bytes);
+  assert.equal(entry.charCount, 2);
+  assert.equal(entry.byteCount, bytes.length);
+  assert.equal(entry.sha256.length, 64);
+  assert.equal(inferYear('2026 测试--来源.md'), '2026');
+
+  assert.throws(() => buildEntry('../outside.md', bytes), (error) => error.code === CONTENT_ERROR_CODES.PATH_TRAVERSAL);
+  assert.throws(
+    () => buildEntry('content/articles/2026/2026 测试--来源.md', Buffer.alloc(0)),
+    (error) => error.code === CONTENT_ERROR_CODES.UNREADABLE_FILE,
+  );
+  assert.throws(
+    () => buildEntry('content/articles/2026/2026 测试--来源.md', readArticleFixture('invalid-utf8-truncated.md')),
+    (error) => error.code === CONTENT_ERROR_CODES.INVALID_UTF8,
+  );
+  assert.throws(
+    () => buildEntry('content/articles/2024/2026 测试--来源.md', bytes),
+    (error) => error.code === CONTENT_ERROR_CODES.INVALID_YEAR,
+  );
+});
