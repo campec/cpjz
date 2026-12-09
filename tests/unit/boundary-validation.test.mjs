@@ -62,3 +62,48 @@ test('decodeUtf8 strictly rejects truncated multi-byte sequences', () => {
   assert.equal(decodeUtf8(Buffer.from('中文 📢', 'utf8'), 'a.md'), '中文 📢');
   assert.throws(() => decodeUtf8('string', 'a.md'), /Buffer/);
 });
+
+test('validateYear enforces range and directory agreement', () => {
+  assert.equal(validateYear(String(MIN_YEAR), 'p', 1, String(MIN_YEAR)), String(MIN_YEAR));
+  assert.equal(validateYear(String(MAX_YEAR), 'p', 1, String(MAX_YEAR)), String(MAX_YEAR));
+  assert.throws(() => validateYear('1899', 'p', 1, '2026'), (error) => error.code === CONTENT_ERROR_CODES.INVALID_YEAR);
+  assert.throws(() => validateYear('2101', 'p', 1, '2026'), (error) => error.code === CONTENT_ERROR_CODES.INVALID_YEAR);
+  assert.throws(() => validateYear('26', 'p', 1), (error) => error.code === CONTENT_ERROR_CODES.INVALID_YEAR);
+  assert.throws(() => validateYear('2026', 'p', 1, '2024'), (error) => error.code === CONTENT_ERROR_CODES.INVALID_YEAR);
+});
+
+test('parseFrontmatterWithLines reports duplicate keys and malformed lines accurately', () => {
+  const duplicate = '---\ntitle: A\ntitle: B\n---\n正文';
+  assert.throws(() => parseFrontmatterWithLines(duplicate, 'p'), (error) => (
+    error.code === CONTENT_ERROR_CODES.DUPLICATE_FRONTMATTER_KEY
+    && error.line === 3
+    && error.field === 'title'
+  ));
+  const malformed = '---\ntitle: A\nbad line\n---\n正文';
+  assert.throws(() => parseFrontmatterWithLines(malformed, 'p'), (error) => (
+    error.code === CONTENT_ERROR_CODES.INVALID_FRONTMATTER_LINE && error.line === 3
+  ));
+});
+
+test('validateArticle collects multiple field errors in a ContentErrorList', () => {
+  const doc = [
+    '---',
+    'year: 1800',
+    'channel: unknown-channel',
+    'canonicalSlug: Invalid_Slug!',
+    '---',
+    '',
+  ].join('\n');
+  const article = {
+    relativePath: 'content/articles/2026/2026 测试--来源.md',
+    bytes: Buffer.from(doc, 'utf8'),
+  };
+  assert.throws(() => validateArticle(article), (error) => (
+    error instanceof ContentErrorList
+    && error.errors.some((e) => e.code === CONTENT_ERROR_CODES.MISSING_REQUIRED_FIELD)
+    && error.errors.some((e) => e.code === CONTENT_ERROR_CODES.INVALID_YEAR)
+    && error.errors.some((e) => e.code === CONTENT_ERROR_CODES.INVALID_ENUM_VALUE)
+    && error.errors.some((e) => e.code === CONTENT_ERROR_CODES.INVALID_CANONICAL_SLUG)
+    && error.errors.some((e) => e.code === CONTENT_ERROR_CODES.EMPTY_BODY)
+  ));
+});
