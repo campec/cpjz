@@ -66,3 +66,40 @@ test('buildFrontmatter preserves traceability fields when re-normalizing existin
   assert.equal(fields.originalSource, '旧来源');
   assert.equal(fields.sourceHash, 'a'.repeat(64));
 });
+
+test('normalizeArticle round-trips the body without mutating content', () => {
+  const body = '正文含空格、中文标点：与 emoji 📢\n第二行';
+  const bytes = Buffer.from(body, 'utf8');
+  const result = normalizeArticle({ relativePath: PATH_C, bytes });
+  assert.equal(result.body, body);
+  const parsed = parseFrontmatter(result.document);
+  assert.ok(parsed);
+  assert.equal(parsed.body, body);
+  assert.equal(parsed.fields.title, '全面说明：极速快3大小单双计划导师');
+});
+
+test('planNormalization keeps identical slugs unique for repeated title prefixes', () => {
+  const plan = planNormalization([
+    { relativePath: PATH_A, bytes: Buffer.from('正文A', 'utf8') },
+    { relativePath: PATH_B, bytes: Buffer.from('正文B', 'utf8') },
+  ]);
+  assert.equal(plan.length, 2);
+  assert.ok(isSameNormalizedTitle(plan[0].fields.title, plan[1].fields.title));
+  assert.notEqual(plan[0].fields.canonicalSlug, plan[1].fields.canonicalSlug);
+  assert.ok(plan[0].collisionGroup !== null);
+  assert.equal(plan[0].collisionGroup, plan[1].collisionGroup);
+  for (const item of plan) assert.doesNotThrow(() => assertValidFrontmatter(item.fields));
+});
+
+test('inferRiskLevel and inferCategory cover high, medium and low signals', () => {
+  assert.equal(inferRiskLevel('导师带赚必中包赔'), 'high');
+  assert.equal(inferRiskLevel('点击注册即可'), 'medium');
+  assert.equal(inferRiskLevel('普通科普内容'), 'low');
+  assert.throws(() => inferRiskLevel(null), FrontmatterError);
+  assert.equal(inferCategory('抖音创作指南', ''), 'guide');
+  assert.equal(inferCategory('抖音热点通报', ''), 'news');
+  assert.equal(inferCategory('抖音趋势展望', '普通正文'), 'analysis');
+  assert.equal(inferCategory('抖音权威简报app下载', ''), 'promotion');
+  assert.equal(inferCategory('普通标题', '普通正文'), 'general');
+  assert.throws(() => inferCategory(null, ''), FrontmatterError);
+});
