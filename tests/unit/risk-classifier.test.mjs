@@ -52,3 +52,15 @@ test('classifyRisk assigns medium for solicitation without gambling claims', () 
   assert.ok(result.ruleIds.includes('EXTERNAL_SOLICITATION'));
   assert.equal(result.ruleIds.includes('GAMBLING_TERMS'), false);
 });
+
+test('classifyRisk assigns low for neutral content and handles missing fields', () => {
+  const clean = classifyRisk({ title: '年度科普说明', body: '本文仅介绍基础概念与参考资料。' });
+  assert.equal(clean.riskLevel, 'low');
+  assert.equal(clean.requiresReview, false);
+  assert.equal(clean.score, 0);
+  assert.deepEqual(clean.ruleIds, []);
+  assert.equal(classifyRisk().riskLevel, 'low');
+  assert.equal(classifyRisk({ title: '仅标题', body: null }).riskLevel, 'low');
+  assert.throws(() => classifyRisk({ title: 123 }), RiskPolicyError);
+  assert.throws(() => classifyRisk({ body: [] }), RiskPolicyError);
+});
