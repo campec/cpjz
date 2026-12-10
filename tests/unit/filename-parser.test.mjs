@@ -138,3 +138,29 @@ test('buildCanonicalSlug is ASCII-only, bounded, and disambiguates collisions', 
   );
   assert.throws(() => buildCanonicalSlug({ year: '26', title: 'a', source: 'b' }), FrontmatterError);
 });
+
+test('detectTitleCollisions groups repeated title prefixes and exact duplicates', () => {
+  const metas = [
+    parseArticleFilename(fixtures.prefixA),
+    parseArticleFilename(fixtures.prefixB),
+    parseArticleFilename(fixtures.collisionA),
+    parseArticleFilename(fixtures.collisionB),
+    parseArticleFilename(fixtures.cjk),
+  ];
+  const groups = detectTitleCollisions(metas);
+  assert.equal(groups.get(0), groups.get(1));
+  assert.equal(groups.get(2), groups.get(3));
+  assert.notEqual(groups.get(1), groups.get(2));
+  assert.equal(groups.has(4), false);
+});
+
+test('fixture directory contains the documented regression cases', () => {
+  const files = ['spaces-and-ascii.md', 'cjk-punctuation.md', 'repeated-title-prefix-a.md',
+    'repeated-title-prefix-b.md', 'exact-collision-a.md', 'exact-collision-b.md',
+    'full-width-alnum.md', 'multiple-separators.md', 'missing-year.md', 'empty-source.md',
+    'empty-title.md', 'no-separator.md', 'wrong-extension.txt', 'bom-prefix.md'];
+  for (const name of files) {
+    assert.ok(FIXTURE_ROOT.endsWith('fixtures'));
+    assert.ok(readFilenameFixture(name).length > 0, `fixture ${name} is empty`);
+  }
+});
