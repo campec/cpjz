@@ -140,3 +140,36 @@ test('parseFrontmatterWithLines handles BOM and CRLF with exact line numbers', (
   assert.equal(parsed.body, '正文📢');
   assert.equal(parsed.bodyLine, 4);
 });
+
+test('parseFrontmatterWithLines reports unclosed frontmatter at the last line', () => {
+  const text = decodeUtf8(readArticleFixture('unclosed-frontmatter.md'), PATH_A, 1);
+  assert.throws(() => parseFrontmatterWithLines(text, PATH_A), (error) => (
+    error.code === CONTENT_ERROR_CODES.UNCLOSED_FRONTMATTER && error.line === 3
+  ));
+});
+
+test('validateArticle accepts a generated article and reports exact diagnostics for bad ones', () => {
+  const valid = validateArticle(makeArticle(PATH_A, '正文'));
+  assert.equal(valid.relativePath, PATH_A);
+  assert.equal(valid.fields.year, '2026');
+
+  const noFrontmatter = { relativePath: PATH_A, bytes: Buffer.from('正文') };
+  assert.throws(() => validateArticle(noFrontmatter), (error) => (
+    error.code === CONTENT_ERROR_CODES.MISSING_FRONTMATTER && error.line === 1
+      && error.exitCode === CONTENT_EXIT_CODES.VALIDATION_FAILED
+  ));
+
+  const badUtf8 = { relativePath: PATH_A, bytes: readArticleFixture('invalid-utf8-truncated.md') };
+  assert.throws(() => validateArticle(badUtf8), (error) => (
+    error.code === CONTENT_ERROR_CODES.INVALID_UTF8 && error.line === 1
+  ));
+});
+
+test('validateArticles detects duplicate canonicalSlug across articles', () => {
+  const first = makeArticle(PATH_A, '正文A');
+  const second = makeArticle(PATH_A, '正文B', { canonicalSlug: '2026-dup-slug' });
+  const third = makeArticle(PATH_B, '正文C', { canonicalSlug: '2026-dup-slug' });
+  const report = validateArticles([first, second, third]);
+  assert.equal(report.total, 3);
+  assert.ok(report.errors.some((error) => error.code === CONTENT_ERROR_CODES.DUPLICATE_CANONICAL_SLUG));
+});
