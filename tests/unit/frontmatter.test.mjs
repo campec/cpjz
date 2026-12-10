@@ -103,3 +103,40 @@ test('inferRiskLevel and inferCategory cover high, medium and low signals', () =
   assert.equal(inferCategory('普通标题', '普通正文'), 'general');
   assert.throws(() => inferCategory(null, ''), FrontmatterError);
 });
+
+test('buildFrontmatter rejects directory/year mismatch, bad UTF-8 and empty bytes', () => {
+  assert.throws(
+    () => buildFrontmatter({ relativePath: 'content/articles/2026/2024旧文--来源.md', bytes: Buffer.from('正文') }),
+    /Year mismatch/,
+  );
+  assert.throws(
+    () => buildFrontmatter({ relativePath: PATH_A, bytes: readArticleFixture('invalid-utf8-truncated.md') }),
+    FrontmatterError,
+  );
+  assert.throws(() => buildFrontmatter({ relativePath: PATH_A, bytes: Buffer.alloc(0) }), FrontmatterError);
+});
+
+test('serializeFrontmatter and parseFrontmatter round-trip CJK punctuation and escapes', () => {
+  const fields = {
+    title: '含 "引号" 与：中文标点',
+    year: '2026',
+    source: '测试来源',
+    canonicalSlug: '2026-test',
+  };
+  const document = serializeFrontmatter(fields, '正文 📢\n第二行');
+  const parsed = parseFrontmatter(document);
+  assert.equal(parsed.fields.title, fields.title);
+  assert.equal(parsed.body, '正文 📢\n第二行');
+  assert.equal(serializeFrontmatter({ 'bad-key': 'x' }, ''), serializeFrontmatter({ 'bad-key': 'x' }, ''));
+  assert.throws(() => serializeFrontmatter({ 'bad-key': 'x' }, ''), FrontmatterError);
+});
+
+test('parseFrontmatterWithLines handles BOM and CRLF with exact line numbers', () => {
+  const bytes = readArticleFixture('bom-frontmatter.md');
+  const text = decodeUtf8(bytes, PATH_A, 1);
+  const parsed = parseFrontmatterWithLines(text, PATH_A);
+  assert.equal(parsed.fields.title, '含空格 与：中文标点');
+  assert.equal(parsed.fieldLines.title, 2);
+  assert.equal(parsed.body, '正文📢');
+  assert.equal(parsed.bodyLine, 4);
+});
