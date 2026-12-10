@@ -106,3 +106,35 @@ test('parseArticleFilename rejects malformed fixtures with stable errors', () =>
     ));
   }
 });
+
+test('parseTitleAndSource and inferYear agree with the filename parser on valid fixtures', () => {
+  for (const [key, filename] of Object.entries(fixtures)) {
+    if (key === 'collisionB') continue;
+    const fromParser = parseArticleFilename(filename);
+    assert.equal(parseTitleAndSource(filename).title, fromParser.title);
+    assert.equal(parseTitleAndSource(filename).source, fromParser.source);
+    assert.equal(inferYear(filename), fromParser.year);
+  }
+  assert.throws(() => parseTitleAndSource(fixtures.bom), ArticleMetadataError);
+});
+
+test('shortHash is deterministic and distinguishes distinct paths', () => {
+  assert.equal(shortHash(fixtures.collisionA), shortHash(fixtures.collisionA));
+  assert.match(shortHash(fixtures.collisionA), /^[0-9a-f]{8}$/);
+  assert.notEqual(shortHash(fixtures.collisionA), shortHash(fixtures.collisionB));
+});
+
+test('buildCanonicalSlug is ASCII-only, bounded, and disambiguates collisions', () => {
+  const metaA = parseArticleFilename(fixtures.collisionA);
+  const metaB = parseArticleFilename(fixtures.collisionB);
+  const base = buildCanonicalSlug(metaA);
+  assert.equal(base, buildCanonicalSlug(metaB));
+  assert.match(base, /^[a-z0-9][a-z0-9-]*$/);
+  assert.ok(base.length <= 96);
+  assert.notEqual(buildCanonicalSlug(metaA, fixtures.collisionA), buildCanonicalSlug(metaB, fixtures.collisionB));
+  assert.equal(
+    buildCanonicalSlug(metaA, fixtures.collisionA),
+    `${base}-${shortHash(fixtures.collisionA)}`,
+  );
+  assert.throws(() => buildCanonicalSlug({ year: '26', title: 'a', source: 'b' }), FrontmatterError);
+});
