@@ -29,3 +29,26 @@ test('normalizeForDetection strips combining marks, variation selectors and full
   assert.equal(result.normalized, 'HF336.CC ｜ 快3');
   assert.equal(result.compact, 'HF336CC快3');
 });
+
+test('classifyRisk assigns high level for obfuscated gambling and guaranteed-win content', () => {
+  const result = classifyRisk({ title: HIGH_TITLE, body: HIGH_BODY });
+  assert.equal(result.riskLevel, 'high');
+  assert.equal(result.requiresReview, true);
+  assert.ok(result.score >= 3);
+  assert.ok(result.ruleIds.includes('GAMBLING_TERMS'));
+  assert.ok(result.ruleIds.includes('GUARANTEED_WIN'));
+  assert.ok(result.ruleIds.includes('DEPOSIT_INCENTIVE'));
+  assert.ok(result.ruleIds.includes('EXTERNAL_SOLICITATION'));
+  for (const rule of result.matchedRules) {
+    assert.ok(rule.evidence.length <= 60);
+  }
+  assert.equal(result.ruleIds.length, new Set(result.ruleIds).size);
+});
+
+test('classifyRisk assigns medium for solicitation without gambling claims', () => {
+  const result = classifyRisk({ title: '普通使用说明', body: '欢迎点击注册或联系客服了解更多' });
+  assert.equal(result.riskLevel, 'medium');
+  assert.equal(result.requiresReview, true);
+  assert.ok(result.ruleIds.includes('EXTERNAL_SOLICITATION'));
+  assert.equal(result.ruleIds.includes('GAMBLING_TERMS'), false);
+});
