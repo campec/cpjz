@@ -64,3 +64,22 @@ test('classifyRisk assigns low for neutral content and handles missing fields', 
   assert.throws(() => classifyRisk({ title: 123 }), RiskPolicyError);
   assert.throws(() => classifyRisk({ body: [] }), RiskPolicyError);
 });
+
+test('deriveReviewStatus enforces review policy and archived override', () => {
+  assert.equal(deriveReviewStatus('high'), REVIEW_PENDING_STATUS);
+  assert.equal(deriveReviewStatus('medium'), REVIEW_PENDING_STATUS);
+  assert.equal(deriveReviewStatus('low'), PUBLISHABLE_STATUS);
+  assert.equal(deriveReviewStatus('low', { status: REVIEW_PENDING_STATUS }), REVIEW_PENDING_STATUS);
+  assert.equal(deriveReviewStatus('high', { status: ARCHIVED_STATUS }), ARCHIVED_STATUS);
+  assert.throws(() => deriveReviewStatus('critical'), (error) => (
+    error instanceof RiskPolicyError && error.code === CLASSIFIER_ERROR_CODES.INVALID_RISK_LEVEL
+  ));
+});
+
+test('legacy inferRiskLevel agrees on high-risk corpus fixtures', () => {
+  const article = makeArticle(
+    'content/articles/2026/2026 抖音内容手册快3大小倍投计划--经济观察.md',
+    HIGH_BODY,
+  );
+  assert.equal(inferRiskLevel(article.bytes.toString('utf8')), 'high');
+});
