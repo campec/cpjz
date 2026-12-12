@@ -30,8 +30,9 @@ export function normalizeTitle(rawTitle) {
   let title = rawTitle.replace(/^\uFEFF/, '').trim();
   // Remove a leading standalone year prefix (with or without trailing whitespace).
   title = title.replace(/^\d{4}(?=\s|[^\d])/, '').trim();
-  // Normalize full-width ASCII alphanumerics and whitespace.
-  title = title.replace(/[\uFF01-\uFF5E]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0xFEE0));
+  // Normalize full-width ASCII alphanumerics (including the full-width colon)
+  // while preserving CJK punctuation such as "：" and "｜" in display titles.
+  title = title.replace(/[！-～]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0xFEE0));
   title = title.replace(/[\u3000\s]+/g, ' ').trim();
   // Remove decorative bracket/punctuation wrappers around the title.
   title = title.replace(/^[【\[『《<「]+|[】\]』》>」]+$/g, '').trim();
