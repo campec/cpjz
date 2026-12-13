@@ -34,8 +34,8 @@ export function normalizeTitle(rawTitle) {
   // while preserving CJK punctuation such as "：" and "｜" in display titles.
   title = title.replace(/[！-～]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0xFEE0));
   title = title.replace(/[\u3000\s]+/g, ' ').trim();
-  // Remove decorative bracket/punctuation wrappers around the title.
-  title = title.replace(/^[【\[『《<「]+|[】\]』》>」]+$/g, '').trim();
+  // Remove decorative bracket/punctuation wrappers around the title (both ends).
+  title = title.replace(/^[【\[『《<「]+/, '').replace(/[】\]』》>」]+$/, '').trim();
   if (!title) {
     throw new FrontmatterError(`Title normalized to empty string: ${JSON.stringify(rawTitle)}`);
   }
